@@ -1,7 +1,7 @@
 # Guatemala by shuttle, bus and boat · 13–31 December 2026
 ### Two hikers, no car, lots of swimming
 
-> **Version 3.5.1, 2 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
+> **Version 3.5.2, 2 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
 > Photos load from Wikimedia Commons; once you've opened the guide online, they're saved for [offline use](#keep-the-guide-on-your-phones-offline).
 > 📅 [Add the trip to your calendar](#16-add-the-trip-to-your-calendar).
 
@@ -185,6 +185,13 @@ The daily departures each operator lists, for every shuttle on this route. **Non
 - [ ] **Tikal ticket for 28 Dec** at [Ministry of Culture ticket portal](https://boletos.culturaguate.gob.gt/en/) (foreigner category) ([§2.5](#25-flores--tikal-2729-dec))
 - [ ] **Semuc / K'anba** with your Lanquín hostel ([§2.4](#24-lanquín--semuc-champey-2427-dec))
 - [ ] **Day room near the airport, afternoon and evening of 30 Dec** (Option 1 or 2; [Wed 30 Dec](#wed-30-dec--río-dulce--guatemala-city-by-pullman-fly-at-0230))
+
+**Ask ahead** (nothing to book, but the hours are uncertain), by WhatsApp a few days before:
+- [ ] **Las Cumbres, Zunil** (18 Dec, only if you pick it over Fuentes Georginas): phone for its day-visit hours, which aren't published ([18 Dec](#fri-18-dec--an-easy-day-in-xela-and-the-trek-briefing-at-1800)). Fuentes Georginas' ~09:00–18:00 comes only from unofficial listings, so the shuttle agency can confirm it too.
+- [ ] **Your San Juan lodge** (23 Dec): whether the Mirador Kaqasiiwaan gate is still staffed at 16:30 ([23 Dec](#wed-23-dec--san-juan-at-your-own-pace-or-one-more-climb)).
+- [ ] **Your Lanquín lodge** (25 Dec): whether the Grutas de Lanquín open on Christmas Day, and whether visitors can stay past the official 17:00 closing to see the bats (or where to watch from outside); also whether tubing runs and the lodge serves meals that day ([25 Dec](#fri-25-dec--christmas-in-lanquín-caves-and-river-tubing-)).
+- [ ] **Your Flores hotel** (28 Dec, Option 2): whether the Tayasal lookout on San Miguel has reopened before you cross ([28 Dec](#mon-28-dec--tikal-with-or-without-yaxhá)).
+- [ ] **Your Río Dulce lodge** (29 Dec): whether Finca El Paraíso closes at 16:00 or 17:00 (plan on 16:00) and when the last colectivo back passes ([29 Dec](#tue-29-dec--flores--río-dulce-by-shuttle--hot-waterfall-)).
 
 **Pay on the spot, in cash (Spanish helps):**
 
@@ -443,7 +450,7 @@ The shuttle takes the CA-1 west across the highlands, past Chimaltenango, Los En
 **The day's plan**
 - **Morning, choose one** (keep it gentle: Acatenango was two days ago, and tomorrow starts 46 km with a 12 kg pack):
   - **Option 1:** ⛰ **Laguna Chicabal** (2,712 m), ~06:45–13:30: a 🐔 chicken bus or colectivo towards Colomba / Coatepeque (~45–60 min, Q5–Q15 (€0.6–€1.8) each; ask for *la parada de la laguna*), or a 🚕 taxi that waits (≈ Q300–Q400 (€36–€47) return, my estimate). Open 08:00–13:00.
-  - **Option 2:** ♨ **Fuentes Georginas by shuttle**, ~09:00–12:30: the collectivo leaves Xela at **09:00** for about US$25 (≈ Q191, €23) each, entry included ([Living in Guatemala: Fuentes Georginas](https://livinginguatemala.com/activities/fuentes-georginas/)). **Hours:** about 09:00–18:00 (unofficial listings). Or the Las Cumbres private steam sauna, by bus to Zunil; its day-visit hours aren't published, so phone ahead.
+  - **Option 2:** ♨ **Fuentes Georginas by shuttle**, ~09:00–12:30: the collectivo leaves Xela at **09:00** for about US$25 (≈ Q191, €23) each, entry included ([Living in Guatemala: Fuentes Georginas](https://livinginguatemala.com/activities/fuentes-georginas/)). **Hours:** about 09:00–18:00 (unofficial listings). Or the Las Cumbres private steam sauna, by bus to Zunil; its day-visit hours aren't published, so phone ahead ([checklist](#14-booking-checklist)).
   - **Option 3:** 🛌 a slow morning in Xela: coffee, the market, nothing planned.
   - **Option 4:** ⛪ **San Andrés Xecul**, ~08:30–12:00, the easiest outing: a 🐔 chicken bus signed "San Andrés" from the Minerva terminal (35–60 min, about Q10–Q15 each; it leaves when full; the village is just off the road near Cuatro Caminos), or a 🚕 taxi that waits (≈ Q150–Q250 return, my estimate) ([Living in Guatemala: Xela transport](https://livinginguatemala.com/xela/transportation/), [Nomadic Backpacker: Salcajá and San Andrés Xecul](https://www.nomadicbackpacker.com/backpacking-salcaja-and-san-andres-xecul.html)). The draw is the village church, whose canary-yellow façade is covered in folk-art angels, vines, flowers and little doll-like figures sitting on the ledges with their legs dangling, one of the most singular churches in the country (guidebook). An hour there is plenty, and it's flat. **Hours:** usually open in the daytime, but exact hours aren't published, and sightseeing pauses during Mass ([Sacred Destinations](https://www.sacred-destinations.com/guatemala/san-andres-xecul-church)).
 - **13:30–17:30** 🛌 Free: lunch, rest, pack the trek bag (list below), and buy snacks.
@@ -1025,6 +1032,7 @@ Naturist-specific sites such as [Naturist BnB](https://naturistbnb.com) list few
 
 Versions follow [semantic versioning](https://semver.org): the **first number** changes when the plan or the shape of the guide changes, the **second** when content is added, the **third** for corrections and clarifications.
 
+- **3.5.2** · An "Ask ahead" list in the booking checklist for the uncertain hours: Las Cumbres, Mirador Kaqasiiwaan, the Grutas de Lanquín on Christmas Day, the Tayasal lookout and Finca El Paraíso.
 - **3.5.1** · Opening hours for every sight on the route, or a note that they aren't published. Semuc Champey is closed on Mondays (the 26th is a Saturday); the Grutas de Lanquín officially close at 17:00, before the bats come out; the Tayasal lookout in Flores may still be closed for works; Finca El Paraíso may close at 16:00.
 - **3.5.0** · Chicken buses: a chicken-bus option for Antigua → Xela (17 Dec, Option 4) with a warning, the public pullman as an alternative on 29 Dec and the public minibus to Tikal on 28 Dec (both with why I'd still take the shuttle), notes on why 24 and 27 Dec have no realistic bus option, and a chicken-bus column in the cost tables (it saves about €36 each).
 - **3.4.1** · The Acatenango operator's pre-trip meeting, 14 Dec at 17:00 (calendar too); Cerro de la Cruz moves earlier, to 15:30.

@@ -130,7 +130,7 @@ TIMED = [
     ("2026-12-18", "09:00", "12:30", "Option 2: ♨ Fuentes Georginas by shuttle",
      "Fuentes Georginas, Zunil",
      "Open ~09:00–18:00. Collectivo leaves Xela at 09:00, ~US$25 each incl. entry. "
-     "Or Las Cumbres steam sauna by bus to Zunil.", D18),
+     "Or Las Cumbres steam sauna by bus to Zunil (hours unpublished: phone ahead).", D18),
     ("2026-12-18", "08:00", "13:30", "Option 3: 🛌 Free: slow morning in Xela",
      "Parque Centro América, Quetzaltenango", "Coffee, the market, nothing planned.", D18),
     ("2026-12-18", "08:30", "09:30", "Option 4: 🐔 Bus or 🚕 taxi Xela → San Andrés Xecul",
