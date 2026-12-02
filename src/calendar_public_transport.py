@@ -107,6 +107,14 @@ TIMED = [
      "Iglesia de Santo Tomás, Chichicastenango",
      "Large, loud crowds; mid-Dec fiesta with processions, bands and fireworks. "
      "Watch your pockets.", D17),
+    ("2026-12-17", "08:00", "09:00", "Option 4: 🐔 Chicken bus Antigua → Chimaltenango",
+     "Chimaltenango",
+     "Last choice. From the terminal behind the market, ≈ Q5–Q10 each. "
+     "Bags on your lap or in sight; phones away.", D17),
+    ("2026-12-17", "09:00", "13:00", "Option 4: 🐔 Chicken bus Chimaltenango → Xela (~3–4 h)",
+     "Quetzaltenango",
+     "Q25–Q40 each on the CA-1; change at Los Encuentros or Cuatro Caminos if no direct bus. "
+     "Busy roadside change: watch the bags. Taxi to the hotel.", D17),
     ("2026-12-17", "13:00", "16:30", "Option 3: 🚗 Driver Chichicastenango → Xela (~3 h)",
      "Quetzaltenango", "Arrive before dark; check in.", D17),
     ("2026-12-17", "18:30", "21:00", "🍽 Dinner in Xela", "Quetzaltenango", "Taxi after ~21:00.", D17),
@@ -261,7 +269,8 @@ TIMED = [
     # Tue 29
     ("2026-12-29", "06:00", "10:00", "🚐 Shuttle Flores → Río Dulce (~4 h)",
      "Río Dulce, Izabal",
-     "Daily 06:00 (one listing says 12:00). US$23–36 each. Drop-off: Colifato, Mirador del Río mall.", D29),
+     "Daily 06:00 (one listing says 12:00). US$23–36 each. Drop-off: Colifato, Mirador del Río mall. "
+     "Alternative: a Petén–capital pullman from the Santa Elena terminal, US$12–24 each, times unconfirmed.", D29),
     ("2026-12-29", "10:00", "10:30", "Option 1: ⛵ Boat or tuk-tuk to the lodge", "Río Dulce, Izabal", "", D29),
     ("2026-12-29", "10:30", "12:00", "Option 1: 🛏 Check in, lunch", "Río Dulce, Izabal", "", D29),
     ("2026-12-29", "12:00", "12:30", "Option 1: 🎫 Buy tomorrow's Litegua ticket in town",
