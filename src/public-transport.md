@@ -1,7 +1,7 @@
 # Guatemala by shuttle, bus and boat · 13–31 December 2026
 ### Two hikers, no car, lots of swimming
 
-> **Version 3.2.0, 2 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
+> **Version 3.2.1, 2 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
 > Photos load from Wikimedia Commons; once you've opened the guide online, they're saved for [offline use](#keep-the-guide-on-your-phones-offline).
 > 📅 [Add the trip to your calendar](#16-add-the-trip-to-your-calendar).
 
@@ -188,7 +188,7 @@ The daily departures each operator lists, for every shuttle on this route. **Non
 **Pay on the spot, in cash (Spanish helps):**
 
 - Xela and the trek ([§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec)): the trek balance if you haven't paid online; gear deposit Q100 (€12, returned); bag drop Q110 (€13) per bag; poles Q20 (€2.4) each; Laguna Chicabal Q20 (€2.4); Fuentes Georginas Q60 (€7.1) if you go by bus (the shuttle includes it)
-- Lake Atitlán ([§2.3](#23-lake-atitlán-2124-dec)): lanchas Q20–Q35 (€2.4–€4.2) each per ride; kayak (optional, 22 Dec) about US$10–20 (≈ Q76–Q153, €9.1–€18) an hour; zipline at the Reserva Natural Atitlán (optional, 22 Dec) Q310–Q450 (€37–€53) each, entry included; Cerro Tzankujil Q20 (€2.4); Mirador Kaqasiiwaan Q20–Q30 (€2.4–€3.6); San Pedro volcano (optional, 23 Dec) Q100 (€12) each + guide Q150–Q200 (€18–€24); Rostro Maya (optional) Q25–Q50 (€3.0–€5.9) each + guide Q50–Q100 (€5.9–€12)
+- Lake Atitlán ([§2.3](#23-lake-atitlán-2124-dec)): lanchas Q20–Q35 (€2.4–€4.2) each per ride; kayak (optional, 22 Dec) about US$10–20 (≈ Q76–Q153, €9.1–€18) an hour; zipline at the Reserva Natural Atitlán (optional, 22 Dec) Q310–Q450 (€37–€53) each, entry included; Cerro Tzankujil Q20 (€2.4); Mirador Kaqasiiwaan Q20–Q30 (€2.4–€3.6); San Pedro volcano (optional, 23 Dec) Q100 (€12) each + guide Q150–Q200 (€18–€24); Rostro Maya, also called Indian Nose (optional) Q25–Q50 (€3.0–€5.9) each + guide Q50–Q100 (€5.9–€12)
 - Lanquín ([§2.4](#24-lanquín--semuc-champey-2427-dec)): tubing ~Q65–Q100 (€7.7–€12); Grutas de Lanquín Q30 (€3.6); Semuc Champey Q110 (€13); K'anba cave Q100 (€12)
 - Petén ([§2.5](#25-flores--tikal-2729-dec)): Tikal guide Q150–Q300 (€18–€36) per group if you go without a tour; Yaxhá entry Q80 (€9.5)
 - Río Dulce ([§2.6](#26-río-dulce--back-to-the-airport-2931-dec)): Finca El Paraíso Q15–Q20 (€1.8–€2.4)
@@ -452,7 +452,7 @@ The shuttle takes the CA-1 west across the highlands, past Chimaltenango, Los En
 
 **At the meeting** (from the trek page): you pay any balance **in quetzales, cash** (cards carry a 3 % surcharge), leave a **Q100 deposit** for borrowed gear (sleeping bag, mat, backpack and more are lent free), rent **trekking poles** at Q20 each or Q40 a pair, and collect your share of the communal gear and food. **Book the bag drop here**: Q110 (€13) per bag takes your big bags from the Xela office to Restaurante El Fondeadero in San Pedro La Laguna, where they arrive **between 14:00 and 15:00 on the 21st**. Otherwise the office stores them in a locked room, which only helps if you come back to Xela, and you won't.
 
-**Ask at the meeting:** whether the route passes near **Nahualá or Santa Catarina Ixtahuacán**, where a long-running land dispute has led to states of emergency ([§3.5](#35-road-blockades-and-the-holidays)), and whether day 3's sunrise viewpoint is the Rostro Maya (if not, you could add it on the 23rd).
+**Ask at the meeting:** whether the route passes near **Nahualá or Santa Catarina Ixtahuacán**, where a long-running land dispute has led to states of emergency ([§3.5](#35-road-blockades-and-the-holidays)), and whether day 3's sunrise viewpoint is the Rostro Maya, also called Indian Nose (if not, you could add it on the 23rd).
 
 #### Sat 19 Dec — the trek, day 1: leave Xela on foot ⛰️
 **The day's plan**
@@ -561,7 +561,7 @@ The shuttle takes the CA-1 west across the highlands, past Chimaltenango, Los En
 - **16:30–17:30** 🌅 Climb to the **[Mirador Kaqasiiwaan](https://nomadsbeyond.com/san-juan-la-laguna-mirador/)** above the village (10–20 min up; Q20–Q30 (€2.4–€3.6), sources disagree) for sunset over the volcanoes.
 - **Evening:** dinner, settle the lodge bill in cash, pack, and confirm tomorrow's transport (an early lancha with Option 1). Early night.
 
-If the trek's sunrise viewpoint on the 21st wasn't the **[Rostro Maya](https://www.google.com/maps/search/?api=1&query=Rostro+Maya+mirador+Santa+Clara+La+Laguna)** (2,550 m; its older English name, "Indian Nose", is now widely considered offensive), you can add it before breakfast: start around 04:00 with a community guide (community fee Q25–Q50 (€3.0–€5.9), guide Q50–Q100 (€5.9–€12)); it's 30–45 minutes up a short, steep path, and the trailhead is a tuk-tuk ride above San Juan. The path crosses farmland, and the landowners' fee is a fair toll, not a shakedown; a local guide pays it for you. **A gentler version** (a local geologist's tip in the guidebook): set off around 08:00, when the sunrise groups have gone, the glare is softer and the lake is bluer, and be back by lunch, before the clouds build. Go only with a guide or a tour ([§3.4](#34-safety--where-to-be-careful-at-night)).
+If the trek's sunrise viewpoint on the 21st wasn't the **[Rostro Maya](https://www.google.com/maps/search/?api=1&query=Rostro+Maya+mirador+Santa+Clara+La+Laguna)** (2,550 m), also known as **Indian Nose**, a name now considered offensive, which is why the guide uses "Rostro Maya" ("Maya face") first, you can add it before breakfast: start around 04:00 with a community guide (community fee Q25–Q50 (€3.0–€5.9), guide Q50–Q100 (€5.9–€12)); it's 30–45 minutes up a short, steep path, and the trailhead is a tuk-tuk ride above San Juan. The path crosses farmland, and the landowners' fee is a fair toll, not a shakedown; a local guide pays it for you. **A gentler version** (a local geologist's tip in the guidebook): set off around 08:00, when the sunrise groups have gone, the glare is softer and the lake is bluer, and be back by lunch, before the clouds build. Go only with a guide or a tour ([§3.4](#34-safety--where-to-be-careful-at-night)).
 
 **Volcán San Pedro:** the climb gains about 1,200 m through coffee farms and cloud forest. You register at the [park office](https://www.google.com/maps/search/?api=1&query=Parque+Ecol%C3%B3gico+Volc%C3%A1n+San+Pedro+La+Laguna) on the north-west edge of [San Pedro La Laguna](https://en.wikipedia.org/wiki/San_Pedro_La_Laguna). **Entry is Q100 (€12) and a guide is Q150–Q200 (€18–€24)** (the office assigns you one).
 
@@ -598,7 +598,7 @@ If the trek's sunrise viewpoint on the 21st wasn't the **[Rostro Maya](https://w
 > -   - Zipline at the Reserva Natural Atitlán (optional, 22 Dec morning): Q310 (€37) or Q450 (€53) each, entry included
 > -   - Cerro Tzankujil: Q20 (€2.4) each
 > -   - San Pedro volcano (optional, 23 Dec): Q100 (€12) each, plus a guide at Q150–Q200 (€18–€24)
-> -   - Rostro Maya (optional): Q25–Q50 (€3.0–€5.9) each, plus a guide at Q50–Q100 (€5.9–€12)
+> -   - Rostro Maya / Indian Nose (optional): Q25–Q50 (€3.0–€5.9) each, plus a guide at Q50–Q100 (€5.9–€12)
 > -   - Tuk-tuks: Q5–Q20 (€0.6–€2.4) a ride
 > - 🏊 **Swimming:** the lake from your lodge (21–23 Dec) and Cerro Tzankujil (22 Dec). Use designated spots away from village docks ([§3.6](#36-swimming-spots-on-the-route)).
 > - 🌙 **After dark:** San Juan and the centre of San Pedro are fine in the early evening. **Don't walk the lakeside trails between villages**, by day or night; take the boats. The last lanchas run at about 17:00–18:00 ([§3.2](#32-what-to-avoid), [§3.4](#34-safety--where-to-be-careful-at-night)).
@@ -925,7 +925,7 @@ Guatemala has high violent-crime rates overall, but most of it is gang-related a
 | **Antigua** centre ([§2.1](#21-antigua--acatenango-1317-dec)) | 🟢 Early evening is fine on busy, lit streets | Police say most muggings happen **22:00–03:00**. After 22:00, take a tuk-tuk or Uber, even for short trips. Tourist police patrol Cerro de la Cruz by day only. |
 | **Guatemala City** Zones 9, 10, 13 (airport) ([§2.6](#26-río-dulce--back-to-the-airport-2931-dec)) | 🟡 Inside venues or cars only | Don't walk around at night. **Avoid Zone 18, Zone 3 and Villa Nueva entirely.** The bus terminals are in Zona 1: go straight from the bus to an Uber. |
 | **Lake Atitlán** villages ([§2.3](#23-lake-atitlán-2124-dec)) | 🟢 San Juan / centre of San Pedro, early evening | 🔴 **No walking on trails between villages, especially after dark.** Unlit lanes, few people. The last lanchas run at about 17:00–18:00. |
-| **Rostro Maya** (pre-dawn) ([§2.3](#23-lake-atitlán-2124-dec)) | 🟡 Go with a community guide or tour | Robberies on the trail have been reported in the past. Guided groups are the norm now. |
+| **Rostro Maya** (Indian Nose; pre-dawn) ([§2.3](#23-lake-atitlán-2124-dec)) | 🟡 Go with a community guide or tour | Robberies on the trail have been reported in the past. Guided groups are the norm now. |
 | **Xela** centre ([§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec)) | 🟢 Around Parque Centro América, early evening | Take a taxi after about 21:00. |
 | **Lanquín / Semuc** ([§2.4](#24-lanquín--semuc-champey-2427-dec)) | 🟡 Stay at your lodge | Dark, unlit roads; nothing to walk to. |
 | **Flores** ([§2.5](#25-flores--tikal-2729-dec)) | 🟢 The island is lively and fine in the evening | Use a tuk-tuk to and from Santa Elena at night. |
@@ -998,6 +998,7 @@ Naturist-specific sites such as [Naturist BnB](https://naturistbnb.com) list few
 
 Versions follow [semantic versioning](https://semver.org): the **first number** changes when the plan or the shape of the guide changes, the **second** when content is added, the **third** for corrections and clarifications.
 
+- **3.2.1** · The Rostro Maya is also given its other name, Indian Nose, with a note that that name is considered offensive.
 - **3.2.0** · Notes from the Lonely Planet guidebook: a warning against the Fuego ridge add-on, the Rostro Maya by its current name (with a later, calmer start), Tikal's real closing time and cloudy sunrises, lake-water advice for Atitlán, Lanquín lodges and the street-tour scams, an afternoon at San Miguel and Jorge's Rope Swing from Flores, what to expect at Finca El Paraíso, restaurant and hotel picks in Antigua, Xela and Flores, and Guatemala's real emergency numbers (110, 122, 123; not 911). The 16 Dec cash stop moves to 16:00, before the banks close, and Cerro de la Cruz ends by dusk.
 - **3.1.2** · The Acatenango tour (15–16 Dec) is booked, and booked items in the checklist now show a ticked box.
 - **3.1.1** · Map legends list only the symbols each map actually shows.
