@@ -10,9 +10,9 @@ mirror, so keep the two in step.
 GUIDE = "https://toldry.github.io/guatemala-trip-2026/public-transport/"
 
 S21 = "#21-antigua--acatenango-1317-dec"
-S22 = "#22-lake-atitlán-1720-dec"
-S23 = "#23-xela--tajumulco-2024-dec"
-S24 = "#24-cobán-lanquín--semuc-champey-2427-dec"
+S22 = "#22-xela--the-trek-to-lake-atitlán-1721-dec"
+S23 = "#23-lake-atitlán-2124-dec"
+S24 = "#24-lanquín--semuc-champey-2427-dec"
 S25 = "#25-flores--tikal-2729-dec"
 S26 = "#26-río-dulce--back-to-the-airport-2931-dec"
 
@@ -21,15 +21,15 @@ D13 = "#sun-13-dec--land-2125-transfer-to-antigua"
 D14 = "#mon-14-dec--antigua-with-a-morning-bike-ride-"
 D15 = "#tue-15-dec--acatenango-day-1-hike-up-to-camp-"
 D16 = "#wed-16-dec--acatenango-day-2-summit-at-sunrise-back-to-antigua-"
-D17 = "#thu-17-dec--shuttle-to-lake-atitlán-then-wander-san-juan"
-D18 = "#fri-18-dec--indian-nose-at-sunrise-then-swimming-"
-D19 = "#sat-19-dec--volcán-san-pedro-3020-m-"
-D20 = "#sun-20-dec--a-last-lake-morning-then-shuttle-to-xela"
-D21 = "#mon-21-dec--laguna-chicabal-by-bus-then-a-calm-afternoon-in-xela"
-D22 = "#tue-22-dec--tajumulco-day-1-hike-up-to-camp-"
-D23 = "#wed-23-dec--tajumulco-day-2-summit-at-sunrise-then-hot-springs-"
-D24 = "#thu-24-dec--xela--cobán-by-shuttle-or-two-buses"
-D25 = "#fri-25-dec--cobán--lanquín-by-microbus-"
+D17 = "#thu-17-dec--shuttle-from-antigua-to-xela"
+D18 = "#fri-18-dec--an-easy-day-in-xela-and-the-trek-briefing-at-1800"
+D19 = "#sat-19-dec--the-trek-day-1-leave-xela-on-foot-"
+D20 = "#sun-20-dec--the-trek-day-2-"
+D21 = "#mon-21-dec--the-trek-day-3-sunrise-over-the-lake-finish-in-san-pedro-"
+D22 = "#tue-22-dec--a-lake-day-kayak-or-zipline-then-swimming-"
+D23 = "#wed-23-dec--san-juan-at-your-own-pace-or-one-more-climb"
+D24 = "#thu-24-dec--lake-atitlán--lanquín-by-shuttle-or-driver"
+D25 = "#fri-25-dec--christmas-in-lanquín-caves-and-river-tubing-"
 D26 = "#sat-26-dec--semuc-champey-"
 D27 = "#sun-27-dec--lanquín--flores-by-driver-or-shuttle"
 D28 = "#mon-28-dec--tikal-with-or-without-yaxhá"
@@ -41,12 +41,10 @@ SLEEP = [
     ("2026-12-13", 2, "Antigua", "Antigua Guatemala", S21),
     ("2026-12-15", 1, "Acatenango camp (~3,600 m)", "Volcán Acatenango", S21),
     ("2026-12-16", 1, "Antigua", "Antigua Guatemala", S21),
-    ("2026-12-17", 3, "San Juan La Laguna", "San Juan La Laguna", S22),
-    ("2026-12-20", 2, "Xela", "Quetzaltenango", S23),
-    ("2026-12-22", 1, "Tajumulco camp (~4,000 m)", "Volcán Tajumulco", S23),
-    ("2026-12-23", 1, "Xela", "Quetzaltenango", S23),
-    ("2026-12-24", 1, "Cobán", "Cobán, Alta Verapaz", S24),
-    ("2026-12-25", 2, "Lanquín", "Lanquín, Alta Verapaz", S24),
+    ("2026-12-17", 2, "Xela", "Quetzaltenango", S22),
+    ("2026-12-19", 2, "Trek homestays (Quetzaltrekkers)", "", S22),
+    ("2026-12-21", 3, "San Juan La Laguna", "San Juan La Laguna", S23),
+    ("2026-12-24", 3, "Lanquín", "Lanquín, Alta Verapaz", S24),
     ("2026-12-27", 2, "Flores", "Flores, Petén", S25),
     ("2026-12-29", 1, "Río Dulce", "Río Dulce, Izabal", S26),
 ]
@@ -82,133 +80,118 @@ TIMED = [
      "Volcán Acatenango", "", D16),
     ("2026-12-16", "13:00", "17:00", "🛌 Free: rest in Antigua (shower, nap, lunch)",
      "Antigua Guatemala", "Nothing planned.", D16),
-    ("2026-12-16", "17:00", "18:00", "💵 ATM: cash for the lake; confirm tomorrow's shuttle",
-     "Antigua Guatemala", "No ATMs in San Juan or Santa Clara. Shuttle pickup 08:30.", D16),
+    ("2026-12-16", "17:00", "18:00", "💵 ATM: some cash; confirm tomorrow's shuttle to Xela",
+     "Antigua Guatemala", "Xela has ATMs too; San Juan and Santa Clara have none.", D16),
     ("2026-12-16", "18:30", "21:00", "🍽 Easy dinner, early night", "Antigua Guatemala", "", D16),
     # Thu 17
-    ("2026-12-17", "08:30", "12:00", "🚐 Shuttle Antigua → San Pedro La Laguna (~3–3.5 h)",
-     "San Pedro La Laguna",
-     "US$22–25 each. Hotel pickup. Daily: 08:30 and 14:00 (Turisteando: 09:00, 12:00).", D17),
-    ("2026-12-17", "12:00", "12:15", "🛺 Tuk-tuk San Pedro → San Juan", "San Juan La Laguna",
-     "≈ Q10–Q20. Agree the price first.", D17),
-    ("2026-12-17", "12:15", "13:30", "🛏 Check in, lunch", "San Juan La Laguna", "", D17),
-    ("2026-12-17", "13:30", "17:30", "🚶 Free: wander San Juan La Laguna, enjoy the lake",
-     "San Juan La Laguna",
-     "Nothing booked. Ideas: weaving cooperatives, painters' galleries, "
-     "coffee, Mirador Kaqasiiwaan at sunset, a first swim.", D17),
-    ("2026-12-17", "18:00", "21:00", "🍽 Dinner; book a 04:00 tuk-tuk for Indian Nose",
-     "San Juan La Laguna", "Early night.", D17),
-    # Fri 18
-    ("2026-12-18", "04:00", "08:00", "🌄 Indian Nose sunrise hike",
-     "Rostro Maya, Santa Clara La Laguna", "Only with a community guide or tour. Cash.", D18),
-    ("2026-12-18", "08:00", "12:30", "Option 1: 🛌 Free: breakfast, nap, slow morning",
-     "San Juan La Laguna", "Nothing planned.", D18),
-    ("2026-12-18", "09:00", "11:00", "Option 2: 🛶 Kayak or paddleboard on the lake",
-     "San Pedro La Laguna", "Mornings are calmer. ~US$10/h single, $20 double.", D18),
-    ("2026-12-18", "09:00", "09:45", "Option 3: ⛵ Lancha San Juan → Panajachel",
-     "Panajachel dock", "≈ Q25–Q35 each. Then a tuk-tuk (Q10 each) or 15 min walk.", D18),
-    ("2026-12-18", "10:30", "12:30", "Option 3: 🪢 Zipline + butterfly dome, Reserva Natural Atitlán",
-     "Reserva Natural Atitlán, Panajachel",
-     "Check in 10:30 for the 11:00 group. Q310 (1 h 30) or Q450 (2 h) each, entry included.", D18),
-    ("2026-12-18", "12:30", "13:30", "Option 3: 🍽 Lunch in Panajachel", "Panajachel", "", D18),
-    ("2026-12-18", "13:30", "14:00", "Option 3: ⛵ Lancha Panajachel → San Marcos",
-     "San Marcos La Laguna dock", "Then Cerro Tzankujil until 17:00.", D18),
-    ("2026-12-18", "12:30", "13:00", "⛵ Lancha San Juan → San Marcos",
-     "San Juan La Laguna dock", "Q20–Q25 each. With Option 3, from Panajachel at 13:30 instead.", D18),
-    ("2026-12-18", "13:00", "17:00", "🏊 Cerro Tzankujil, swim",
-     "Cerro Tzankujil, San Marcos La Laguna", "Q20 each, cash. Last lanchas ~17:00–18:00.", D18),
-    ("2026-12-18", "18:00", "21:00", "🍽 Dinner in San Juan", "San Juan La Laguna", "", D18),
-    # Sat 19
-    ("2026-12-19", "06:00", "15:00", "Option 1: ⛰ San Pedro volcano",
-     "Volcán San Pedro, San Pedro La Laguna",
-     "Tuk-tuk to the park office ~06:00. Q100 entry + guide Q150–Q200.", D19),
-    ("2026-12-19", "08:00", "14:00", "Option 2: 🚲 Lake-villages bike ride",
-     "San Juan La Laguna", "San Juan → San Pablo → San Marcos, swim stop.", D19),
-    ("2026-12-19", "15:30", "17:00", "🏊 Cool-down swim in the lake", "San Juan La Laguna", "", D19),
-    ("2026-12-19", "18:00", "21:00", "🧳 Dinner, pay the lodge in cash, pack",
-     "San Juan La Laguna", "Confirm tomorrow's shuttle time to Xela.", D19),
-    # Sun 20
-    ("2026-12-20", "08:00", "10:15", "Option 1: 🏊 Free: last lake morning, swim",
-     "San Juan La Laguna", "Or the kayak, if you skipped it on the 18th.", D20),
-    ("2026-12-20", "08:30", "09:45", "Option 2: 🧶 Free: weaving or coffee session",
-     "San Juan La Laguna", "MayAchik' workshops from Q65.", D20),
-    ("2026-12-20", "10:15", "10:45", "🛏 Check out (cash), tuk-tuk to San Pedro",
-     "San Pedro La Laguna", "", D20),
-    ("2026-12-20", "11:00", "13:30", "🚐 Shuttle San Pedro → Xela (~2–2.5 h)",
+    ("2026-12-17", "08:00", "12:30", "Option 1: 🚐 Morning shuttle Antigua → Xela (~4 h)",
      "Quetzaltenango",
-     "Monte Verde collectivo, 11:00, US$33–39 each. Others list 05:00, 09:00–09:30, "
-     "14:00–14:30 (unverified). Sunday: no chicken buses on this route.", D20),
-    ("2026-12-20", "13:30", "14:30", "🍽 Lunch, check in", "Quetzaltenango", "", D20),
-    ("2026-12-20", "14:30", "18:30", "🚶 Free: wander Xela's centre",
-     "Parque Centro América, Quetzaltenango", "Optional: visit your Tajumulco operator.", D20),
-    ("2026-12-20", "18:30", "21:00", "🍽 Dinner in Xela", "Quetzaltenango", "Taxi after ~21:00.", D20),
-    # Mon 21
-    ("2026-12-21", "06:45", "07:45", "Option 1: 🐔 Chicken bus Xela → Laguna Chicabal stop",
+     "~US$45 each. Morning departures from 07:00 listed on Bookaway; confirm with an agency.", D17),
+    ("2026-12-17", "08:00", "13:30", "Option 2: ☕ Free: slow breakfast, last walk in Antigua",
+     "Antigua Guatemala", "Check out; leave bags at the hotel until the 14:00 pickup.", D17),
+    ("2026-12-17", "14:00", "18:00", "Option 2: 🚐 Monte Verde shuttle Antigua → Xela (~4 h)",
+     "Quetzaltenango", "~US$30 each. Hotel pickup and drop-off; arrives just after dark.", D17),
+    ("2026-12-17", "12:30", "17:30", "Option 1: 🛏 Check in, lunch, first walk round Parque Centro América",
+     "Parque Centro América, Quetzaltenango", "", D17),
+    ("2026-12-17", "18:30", "21:00", "🍽 Dinner in Xela", "Quetzaltenango", "Taxi after ~21:00.", D17),
+    # Fri 18
+    ("2026-12-18", "06:45", "07:45", "Option 1: 🐔 Bus or 🚕 taxi Xela → Laguna Chicabal",
      "San Martín Sacatepéquez",
-     "Towards Colomba/Coatepeque, Q5–Q15. Ask for 'la parada de la laguna'.", D21),
-    ("2026-12-21", "07:15", "07:55", "Option 2: 🚕 Taxi Xela → Laguna Chicabal",
-     "San Martín Sacatepéquez", "≈ Q300–Q400 return with waiting (estimate).", D21),
-    ("2026-12-21", "08:00", "12:30", "⛰ Laguna Chicabal",
-     "Laguna Chicabal, San Martín Sacatepéquez", "Open 08:00–13:00. No swimming (sacred). Q20.", D21),
-    ("2026-12-21", "12:30", "13:30", "🚌 Back to Xela, lunch", "Quetzaltenango", "", D21),
-    ("2026-12-21", "13:30", "17:30", "🛌 Free: calm afternoon in Xela",
-     "Parque Centro América, Quetzaltenango", "Nothing planned. Hot springs are on the 23rd.", D21),
-    ("2026-12-21", "18:00", "19:00", "📋 Tajumulco briefing (Quetzaltrekkers)",
-     "Quetzaltenango", "Only if booked with Quetzaltrekkers.", D21),
-    ("2026-12-21", "19:00", "21:00", "🍽 Dinner; pack for Tajumulco",
-     "Quetzaltenango", "Leave the big bags at the hotel.", D21),
-    # Tue 22
-    ("2026-12-22", "05:00", "14:00", "Option 1: ⛰ Tajumulco: transport + hike up to camp",
-     "Volcán Tajumulco", "Operator transport. Departure time per operator.", D22),
-    ("2026-12-22", "14:00", "20:00", "Option 1: ⛺ Evening at Tajumulco camp",
-     "Volcán Tajumulco", "Nothing else planned. Early night.", D22),
-    ("2026-12-22", "09:00", "18:00", "Option 2: 🛌 Free day in Xela (Tajumulco off)",
-     "Quetzaltenango", "Rest; pack for the pre-dawn Santa María hike.", D22),
-    # Wed 23
-    ("2026-12-23", "04:00", "14:00", "Option 1: ⛰ Tajumulco summit at sunrise, back to Xela",
-     "Volcán Tajumulco", "", D23),
-    ("2026-12-23", "02:30", "11:00", "Option 2: ⛰ Volcán Santa María sunrise hike",
-     "Volcán Santa María, Quetzaltenango", "Start time per operator.", D23),
-    ("2026-12-23", "14:00", "14:30", "🚿 Quick shower at the hotel", "Quetzaltenango", "", D23),
-    ("2026-12-23", "14:30", "18:00", "Option 1: ♨ Fuentes Georginas by shuttle",
+     "Bus towards Colomba/Coatepeque, Q5–Q15; ask for 'la parada de la laguna'. "
+     "Or a taxi that waits, ≈ Q300–Q400 return.", D18),
+    ("2026-12-18", "08:00", "12:30", "Option 1: ⛰ Laguna Chicabal",
+     "Laguna Chicabal, San Martín Sacatepéquez",
+     "Open 08:00–13:00. No swimming (sacred). Q20 each. Keep it gentle.", D18),
+    ("2026-12-18", "12:30", "13:30", "Option 1: 🚌 Back to Xela", "Quetzaltenango", "", D18),
+    ("2026-12-18", "09:00", "12:30", "Option 2: ♨ Fuentes Georginas by shuttle",
      "Fuentes Georginas, Zunil",
-     "Collectivo shuttle, daily 09:00 and 14:30, ~US$25 each incl. entry.", D23),
-    ("2026-12-23", "14:30", "17:30", "Option 2: ♨ Las Cumbres steam sauna, by bus to Zunil",
-     "Las Cumbres, Zunil", "Bus Q5–Q10; sauna ~Q75 each per hour. Back before dark.", D23),
-    ("2026-12-23", "18:00", "21:00", "🍽 Dinner; confirm tomorrow's transport",
-     "Quetzaltenango", "Shuttle pickup 07:00 (Option 1) or bus at 05:00 (Option 2).", D23),
+     "Collectivo leaves Xela at 09:00, ~US$25 each incl. entry. "
+     "Or Las Cumbres steam sauna by bus to Zunil.", D18),
+    ("2026-12-18", "08:00", "13:30", "Option 3: 🛌 Free: slow morning in Xela",
+     "Parque Centro América, Quetzaltenango", "Coffee, the market, nothing planned.", D18),
+    ("2026-12-18", "13:30", "17:30", "🛌 Free: lunch, rest, pack the trek bag",
+     "Quetzaltenango", "Snacks, cash in quetzales for the meeting.", D18),
+    ("2026-12-18", "18:00", "19:00", "📋 Trek briefing (Quetzaltrekkers, mandatory)",
+     "Quetzaltrekkers, 6a Calle 15-57, Zona 1, Quetzaltenango",
+     "Pay the balance in cash, Q100 gear deposit, poles Q20 each, "
+     "book the bag drop to San Pedro (Q110 a bag).", D18),
+    ("2026-12-18", "19:00", "21:00", "🍽 Dinner, early night", "Quetzaltenango",
+     "Meet at the office at 06:00.", D18),
+    # Sat 19
+    ("2026-12-19", "06:00", "17:00", "⛰ Trek day 1: leave Xela on foot",
+     "Quetzaltrekkers, 6a Calle 15-57, Zona 1, Quetzaltenango",
+     "Meet 06:00 with your packed bag; big bags go in the bag drop. "
+     "+502 5258-2313.", D19),
+    ("2026-12-19", "17:00", "21:00", "🏠 Evening at the village homestay",
+     "", "Dinner included. Sleeping bag on the floor.", D19),
+    # Sun 20
+    ("2026-12-20", "07:00", "17:00", "⛰ Trek day 2: over the high ground (~3,050 m)",
+     "", "Breakfast and lunch included.", D20),
+    ("2026-12-20", "17:00", "21:00", "🏠 Evening at the homestay (temascal on one of the nights)",
+     "", "Early night: pre-dawn start for the sunrise.", D20),
+    # Mon 21
+    ("2026-12-21", "04:30", "07:00", "🌄 Trek day 3: sunrise over Lake Atitlán", "", "", D21),
+    ("2026-12-21", "07:00", "12:00", "⛰ Descend to San Juan and San Pedro; trek ends",
+     "Restaurante El Fondeadero, San Pedro La Laguna", "Tip the guides.", D21),
+    ("2026-12-21", "12:00", "14:00", "🍽 Lunch by the lake in San Pedro", "San Pedro La Laguna", "", D21),
+    ("2026-12-21", "14:00", "15:00", "🧳 Collect the bags at El Fondeadero",
+     "Restaurante El Fondeadero, San Pedro La Laguna", "Bag drop arrives 14:00–15:00.", D21),
+    ("2026-12-21", "15:00", "15:30", "🛺 Tuk-tuk to San Juan, check in", "San Juan La Laguna",
+     "≈ Q10–Q20. Agree the price first.", D21),
+    ("2026-12-21", "15:30", "17:30", "🏊 Free: shower, first swim from the dock",
+     "San Juan La Laguna", "", D21),
+    ("2026-12-21", "18:00", "21:00", "🍽 Dinner in San Juan", "San Juan La Laguna", "", D21),
+    # Tue 22
+    ("2026-12-22", "08:00", "12:30", "Option 1: 🛌 Free: long breakfast, slow morning",
+     "San Juan La Laguna", "Nothing planned.", D22),
+    ("2026-12-22", "09:00", "11:00", "Option 2: 🛶 Kayak or paddleboard on the lake",
+     "San Pedro La Laguna", "Mornings are calmer. ~US$10/h single, $20 double.", D22),
+    ("2026-12-22", "09:00", "09:45", "Option 3: ⛵ Lancha San Juan → Panajachel",
+     "Panajachel dock", "≈ Q25–Q35 each. Then a tuk-tuk (Q10 each) or 15 min walk.", D22),
+    ("2026-12-22", "10:30", "12:30", "Option 3: 🪢 Zipline + butterfly dome, Reserva Natural Atitlán",
+     "Reserva Natural Atitlán, Panajachel",
+     "Check in 10:30 for the 11:00 group. Q310 (1 h 30) or Q450 (2 h) each, entry included.", D22),
+    ("2026-12-22", "12:30", "13:30", "Option 3: 🍽 Lunch in Panajachel", "Panajachel", "", D22),
+    ("2026-12-22", "13:30", "14:00", "Option 3: ⛵ Lancha Panajachel → San Marcos",
+     "San Marcos La Laguna dock", "Then Cerro Tzankujil until 17:00.", D22),
+    ("2026-12-22", "12:30", "13:00", "⛵ Lancha San Juan → San Marcos",
+     "San Juan La Laguna dock", "Q20–Q25 each. With Option 3, from Panajachel at 13:30 instead.", D22),
+    ("2026-12-22", "13:00", "17:00", "🏊 Cerro Tzankujil, swim",
+     "Cerro Tzankujil, San Marcos La Laguna", "Q20 each, cash. Last lanchas ~17:00–18:00.", D22),
+    ("2026-12-22", "18:00", "21:00", "🍽 Dinner in San Juan", "San Juan La Laguna", "", D22),
+    # Wed 23
+    ("2026-12-23", "08:00", "16:00", "Option 1: 🚶 Free: wander San Juan La Laguna",
+     "San Juan La Laguna",
+     "Nothing booked. Ideas: weaving cooperatives, painters' galleries, murals, coffee.", D23),
+    ("2026-12-23", "08:00", "14:00", "Option 2: 🚲 Lake-villages bike ride",
+     "San Juan La Laguna", "San Juan → San Pablo → San Marcos, swim stop.", D23),
+    ("2026-12-23", "06:00", "15:00", "Option 3: ⛰ San Pedro volcano",
+     "Volcán San Pedro, San Pedro La Laguna",
+     "Only if your legs feel fresh. Tuk-tuk to the park office. Q100 entry + guide Q150–Q200.", D23),
+    ("2026-12-23", "16:30", "17:30", "🌅 Sunset at Mirador Kaqasiiwaan",
+     "Mirador Kaqasiiwaan, San Juan La Laguna", "Q20–Q30 each.", D23),
+    ("2026-12-23", "18:00", "21:00", "🧳 Dinner, pay the lodge in cash, pack",
+     "San Juan La Laguna", "Confirm tomorrow's transport. Early night.", D23),
     # Thu 24
-    ("2026-12-24", "07:00", "17:00", "Option 1: 🚐 Shuttle Xela → Cobán (~10 h)",
-     "Cobán",
-     "Adrenalina's Xela → Lanquín shuttle, daily 07:00, US$75 each; get off in Cobán. "
+    ("2026-12-24", "06:15", "07:00", "Option 1: ⛵ First lancha San Juan → Panajachel",
+     "Panajachel dock", "≈ Q25–Q35 each. Ask the lodge when it leaves.", D24),
+    ("2026-12-24", "07:30", "18:30", "Option 1: 🚐 Shuttle Panajachel → Lanquín (~9.5–12 h)",
+     "Lanquín, Alta Verapaz",
+     "US$40–50 each, via Guatemala City and Cobán. Arrives after dark. "
      "Ask whether it runs on 24 Dec.", D24),
-    ("2026-12-24", "05:00", "09:00", "Option 2: 🚌 Álamo bus Xela → Guatemala City",
-     "Guatemala City", "~Q105 each.", D24),
-    ("2026-12-24", "09:00", "10:00", "Option 2: 🚕 Uber to the Monja Blanca terminal",
-     "Monja Blanca terminal, Guatemala City", "≈ Q50–Q80.", D24),
-    ("2026-12-24", "10:00", "15:00", "Option 2: 🚌 Monja Blanca bus Guatemala City → Cobán",
-     "Cobán", "Q105–Q125 each, roughly hourly. Christmas Eve: be early.", D24),
-    ("2026-12-24", "15:30", "17:30", "Option 2: 🚶 Free: wander Cobán, El Calvario, ATM",
-     "Templo El Calvario, Cobán", "With Option 1, just draw cash on arrival.", D24),
-    ("2026-12-24", "07:00", "15:00", "Option 3: 🚗 Private driver Xela → Cobán (~8 h)",
-     "Cobán", "≈ US$250–400 for the car (estimate). Book a week ahead.", D24),
-    ("2026-12-24", "15:30", "17:30", "Option 3: 🚶 Free: wander Cobán, El Calvario, ATM",
-     "Templo El Calvario, Cobán", "", D24),
-    ("2026-12-24", "19:00", "23:59", "🎄 Nochebuena: tamales, midnight fireworks",
-     "Cobán", "Ask the hotel ahead about dinner; many places close.", D24),
+    ("2026-12-24", "07:00", "15:30", "Option 2: 🚗 Private driver San Juan → Lanquín (~8.5 h)",
+     "Lanquín, Alta Verapaz", "≈ US$250–400 for the car (estimate). Book a week ahead.", D24),
+    ("2026-12-24", "19:00", "23:59", "🎄 Nochebuena at the lodge: dinner, midnight fireworks",
+     "Lanquín, Alta Verapaz", "Book Christmas Eve dinner with the lodge ahead.", D24),
     # Fri 25
-    ("2026-12-25", "07:30", "09:00", "☕ Free: slow Christmas breakfast in Cobán",
-     "Cobán", "El Calvario if you arrived late yesterday.", D25),
-    ("2026-12-25", "09:00", "11:30", "Option 1: 🚐 Microbus Cobán → Lanquín (~2–2.5 h)",
-     "Lanquín", "From the market, Q40–Q50 each. Fewer on Christmas Day.", D25),
-    ("2026-12-25", "09:30", "11:30", "Option 2: 🚕 Lodge driver Cobán → Lanquín",
-     "Lanquín", "≈ Q500–Q700 for the car (estimate).", D25),
-    ("2026-12-25", "11:30", "13:00", "🛏 Check in, lunch", "Lanquín", "", D25),
+    ("2026-12-25", "08:00", "12:30", "🛌 Free: slow Christmas breakfast, hammock, river",
+     "Lanquín, Alta Verapaz", "No travel today.", D25),
+    ("2026-12-25", "12:30", "13:00", "🍽 Lunch", "Lanquín, Alta Verapaz", "", D25),
     ("2026-12-25", "13:00", "16:00", "🏊 River tubing",
      "Río Lanquín", "Via your lodge; ask if it runs on Christmas Day.", D25),
     ("2026-12-25", "17:00", "18:30", "🦇 Grutas de Lanquín: bats at dusk",
      "Grutas de Lanquín", "Q30 each.", D25),
-    ("2026-12-25", "18:30", "21:00", "🍽 Dinner at the lodge", "Lanquín", "", D25),
+    ("2026-12-25", "18:30", "21:00", "🍽 Dinner at the lodge", "Lanquín, Alta Verapaz", "", D25),
     # Sat 26
     ("2026-12-26", "07:30", "08:00", "🛻 Pickup truck Lanquín → Semuc", "Lanquín", "", D26),
     ("2026-12-26", "08:00", "16:00", "🏊 Semuc Champey + K'anba cave + El Mirador",

@@ -2,9 +2,10 @@
 (src/public-transport.md), written to maps/nocar-*.png.
 
 Reuses the helpers, data and styling of make_maps.py; only the route,
-the stops and the labels differ: no Chichicastenango, the lake to Xela by
-the CA-1, two nights in Flores instead of El Remate and Yaxhá, and the
-Tikal (+ Yaxhá) day tour from Flores.
+the stops and the labels differ: Antigua to Xela by the CA-1, the
+three-day Quetzaltrekkers trek from Xela to Lake Atitlán (drawn
+schematically), the lake straight to Lanquín on 24 Dec, two nights in
+Flores, and the Tikal (+ Yaxhá) day tour from Flores.
 
 Run from anywhere, with the data folders set as in make_maps.py:
     MAP_DATA_DIR=... MAP_DEM_DIR=... MAP_GLOBAL_MAP_DIR=... \
@@ -30,25 +31,29 @@ from make_maps import (  # noqa: E402
 
 PREFIX = "nocar-"
 COLOR_TOUR = "#15803d"
+COLOR_TREK = "#b45309"
 
 # Legs by shuttle, bus or transfer (solid lines)
 ROUTE_LEGS = [
     ("transfer", ["GUA", "San Lucas Sacatepéquez", "Antigua"]),
     ("highlands", ["Antigua", "Chimaltenango", "Los Encuentros",
-                   "Santa Clara turnoff", "Santa Clara La Laguna",
-                   "San Juan La Laguna"]),
-    ("highlands", ["San Juan La Laguna", "Santa Clara La Laguna",
                    "Santa Clara turnoff", "Cuatro Caminos", "Xela"]),
-    ("north", ["Xela", "Cuatro Caminos", "Los Encuentros", "Chimaltenango",
+    ("north", ["Panajachel", "Sololá", "Los Encuentros", "Chimaltenango",
                "Guatemala City", "Sanarate", "El Rancho",
-               "Santa Cruz Verapaz", "Cobán"]),
-    ("north", ["Cobán", "Pajal", "Lanquín"]),
+               "Santa Cruz Verapaz", "Cobán", "Pajal", "Lanquín"]),
     ("north", ["Lanquín", "Pajal", "Sebol", "Raxruhá", "Sayaxché",
                "Flores"]),
     ("return", ["Flores", "Poptún", "Río Dulce"]),
     ("return", ["Río Dulce", "La Ruidosa", "Teculután", "El Rancho",
                 "Sanarate", "Guatemala City", "GUA"]),
 ]
+# The 19–21 Dec trek, Xela → San Pedro La Laguna (schematic: the
+# operator doesn't publish the exact line)
+TREK_POINTS = ["Xela", (-91.455, 14.805), (-91.375, 14.760),
+               "Santa Clara La Laguna", "San Juan La Laguna",
+               "San Pedro La Laguna"]
+# The 24 Dec lancha, San Juan → Panajachel
+BOAT_24 = [(-91.287, 14.694), (-91.230, 14.715), (-91.157, 14.740)]
 # The 28 Dec day tour from Flores (dashed), each road drawn once
 TOUR_LEGS = [
     ["Flores", "Ixlú"],
@@ -58,7 +63,6 @@ TOUR_LEGS = [
 # Hikes and side trips with the operator, a bus or a taxi (dotted)
 SIDE_TRIPS = [
     ["Antigua", "Acatenango\n3,976 m"],
-    ["Xela", "Tuichán (trailhead)", "Tajumulco\n4,220 m"],
     ["Xela", "Laguna Chicabal"],
     ["Xela", "Zunil", "Fuentes Georginas"],
     ["Lanquín", "Semuc Champey"],
@@ -73,6 +77,23 @@ def routed(names):
     if key not in _ROUTE_CACHE:
         _ROUTE_CACHE[key] = road_route(names)
     return _ROUTE_CACHE[key]
+
+
+def _point(item):
+    return item if isinstance(item, tuple) else coordinates(item)
+
+
+def draw_trek(ax, line_width=3.2):
+    points = catmull_rom([_point(p) for p in TREK_POINTS])
+    ax.plot(points[:, 0], points[:, 1], color="white",
+            linewidth=line_width + 2.0, zorder=6.2)
+    ax.plot(points[:, 0], points[:, 1], color=COLOR_TREK,
+            linewidth=line_width * 0.8, linestyle=(0, (1.2, 1.0)),
+            solid_capstyle="round", zorder=6.6)
+    boat = catmull_rom(BOAT_24)
+    ax.plot(boat[:, 0], boat[:, 1], color="#0369a1",
+            linewidth=max(1.6, line_width * 0.5), linestyle=(0, (4, 2)),
+            zorder=6.6)
 
 
 def draw_routes(ax, line_width=3.2, side_trips=True, tour=True):
@@ -91,6 +112,7 @@ def draw_routes(ax, line_width=3.2, side_trips=True, tour=True):
             ax.plot(line[:, 0], line[:, 1], color=COLOR_TOUR,
                     linewidth=line_width * 0.7, linestyle=(0, (3, 1.6)),
                     zorder=6.55)
+    draw_trek(ax, line_width)
     if side_trips:
         for names in SIDE_TRIPS:
             points = catmull_rom([coordinates(n) for n in names])
@@ -111,22 +133,21 @@ def overview_map():
     fig, ax = plt.subplots(figsize=(11, 11.6), dpi=200)
     base_map(ax, bounds, layers, relief_alpha=0.55, detail_rivers=True)
     draw_routes(ax, line_width=3.0)
-    draw_volcanoes(ax, names={"Acatenango\n3,976 m", "Tajumulco\n4,220 m"},
-                   offsets={"Acatenango\n3,976 m": (-0.03, -0.03, "right"),
-                            "Tajumulco\n4,220 m": (-0.05, 0.02, "right")})
+    draw_volcanoes(ax, names={"Acatenango\n3,976 m"},
+                   offsets={"Acatenango\n3,976 m": (-0.03, -0.03, "right")})
     stops = [
         # name, label, badge, badge offset, kind, label offset
         ("GUA", "Guatemala City (GUA)\n✈ land 13 Dec 21:25\n✈ fly 31 Dec 02:30",
          "13 · 30", (0.30, -0.55), "airport", (0.07, -0.13, "left")),
         ("Antigua", "Antigua", "13–17", (-0.05, -0.42), "town",
          (-0.05, 0.06, "right")),
-        ("San Juan La Laguna", "Lake Atitlán", "17–20", (-0.55, -0.32),
+        ("San Juan La Laguna", "Lake Atitlán", "21–24", (-0.55, -0.32),
          "swim", (-0.06, -0.075, "right")),
-        ("Xela", "Xela", "20–24", (-0.35, 0.35), "town",
+        ("Xela", "Xela", "17–19", (-0.35, 0.35), "town",
          (0.05, 0.07, "left")),
-        ("Cobán", "Cobán", "24", (-0.35, 0.18), "town",
+        ("Cobán", "Cobán", None, (0, 0), "town",
          (0.06, -0.04, "left")),
-        ("Lanquín", "Lanquín &\nSemuc Champey", "25–27", (0.42, 0.13),
+        ("Lanquín", "Lanquín &\nSemuc Champey", "24–27", (0.42, 0.13),
          "swim", (0.06, -0.15, "left")),
         ("Flores", "Flores (Lake Petén Itzá)", "27–29", (-0.65, 0.05),
          "town", (0.06, -0.09, "left")),
@@ -140,8 +161,12 @@ def overview_map():
     for name, label, badge, (bdx, bdy), kind, (ldx, ldy, ha) in stops:
         lon, lat = coordinates(name)
         place_dot(ax, name, label, dx=ldx, dy=ldy, ha=ha, kind=kind,
-                  fontsize=9.5, bold=True)
-        day_badge(ax, lon, lat, badge, "#111827", dx=bdx, dy=bdy, size=9)
+                  fontsize=9.5, bold=badge is not None)
+        if badge:
+            day_badge(ax, lon, lat, badge, "#111827", dx=bdx, dy=bdy,
+                      size=9)
+    day_badge(ax, -91.40, 14.77, "19–21", COLOR_TREK, dx=0.05, dy=0.42,
+              size=9)
 
     for text, lon, lat, size in (
         ("PETÉN\nlowland rainforest", -90.55, 17.25, 12),
@@ -165,9 +190,13 @@ def overview_map():
               "/ days at each stop.")
     legend_items = [
         Line2D([0], [0], color=SEGMENT_COLORS["highlands"], lw=3.5,
-               label="Highlands by shuttle (13–24 Dec)"),
+               label="Antigua → Xela by shuttle (17 Dec)"),
+        Line2D([0], [0], color=COLOR_TREK, lw=2.8, ls=(0, (1.2, 1.0)),
+               label="Trek Xela → Lake Atitlán, on foot (19–21 Dec,\n"
+                     "route schematic)"),
         Line2D([0], [0], color=SEGMENT_COLORS["north"], lw=3.5,
-               label="North to Petén: shuttle, bus (24–27 Dec)"),
+               label="Lancha + shuttle north to Lanquín and Petén\n"
+                     "(24–27 Dec)"),
         Line2D([0], [0], color=COLOR_TOUR, lw=2.4, ls=(0, (3, 1.6)),
                label="Tikal + Yaxhá day tour (28 Dec)"),
         Line2D([0], [0], color=SEGMENT_COLORS["return"], lw=3.5,
@@ -260,28 +289,29 @@ def highlands_map():
         ("Antigua", "13–14 Dec · Antigua", (-0.02, 0.17)),
         ("Acatenango\n3,976 m", "15–16 · Acatenango overnight",
          (-0.30, -0.10)),
-        ("San Juan La Laguna", "17 · shuttle from Antigua, ~3.5 h\n"
-         "17–19 · swim, Indian Nose,\nSan Pedro volcano", (-0.36, -0.18)),
-        ("Santa Clara turnoff", "20 · shuttle San Pedro → Xela, ~2.5 h",
-         (0.25, 0.10)),
-        ("Laguna Chicabal", "21 · Chicabal by bus or taxi", (-0.10, -0.20)),
-        ("Fuentes Georginas", "23 · hot springs by shuttle",
-         (0.12, -0.17)),
-        ("Tajumulco\n4,220 m", "22–23 · Tajumulco overnight",
-         (0.33, -0.06)),
-        ("Xela", "24 · shuttle or buses to Cobán →", (0.45, 0.19)),
+        ("San Juan La Laguna", "21–23 · lake days in San Juan:\n"
+         "swim, kayak, Tzankujil", (-0.36, -0.18)),
+        ("Santa Clara turnoff", "17 · shuttle Antigua → Xela, ~4 h",
+         (0.25, 0.12)),
+        ("Laguna Chicabal", "18 · Chicabal, or hot springs", (-0.10, -0.20)),
+        ("Xela", "17–18 · Xela; trek briefing 18:00", (-0.05, 0.19)),
+        ("Panajachel", "24 · lancha + shuttle to Lanquín →",
+         (0.62, 0.05)),
     ]
     for name, text, (dx, dy) in badges:
         lon, lat = coordinates(name)
         day_badge(ax, lon, lat, text, "#9a3412", dx=dx, dy=dy, size=8.5)
+    day_badge(ax, -91.375, 14.760, "19–21 · trek to the lake on foot,\n"
+              "46 km, two homestay nights", COLOR_TREK, dx=0.0, dy=-0.30,
+              size=8.5)
     ax.text(-91.17, 14.665, "Lake\nAtitlán", fontsize=9, color="#1e5a85",
             ha="center", style="italic", zorder=8, path_effects=halo(2))
-    ax.text(-90.47, 14.98, "to Cobán →\n(24 Dec)", fontsize=9,
+    ax.text(-90.47, 14.98, "to Lanquín →\n(24 Dec)", fontsize=9,
             color=SEGMENT_COLORS["north"], fontweight="bold", ha="center",
             zorder=8, path_effects=halo(3))
     title_box(ax, "The Western Highlands · 13–24 December",
-              "By shuttle; altitude builds step by step: Antigua 1,530 m → "
-              "Atitlán 1,560 m → Xela 2,330 m → Tajumulco 4,220 m")
+              "By shuttle and on foot: Antigua 1,530 m → Xela 2,330 m → "
+              "trek over ~3,050 m → Atitlán 1,560 m (trek line schematic)")
     scale_bar(ax, bounds, 30, position=(0.03, 0.05))
     north_arrow(ax, position=(0.04, 0.32))
     credits(ax)
@@ -318,9 +348,9 @@ def north_map():
         place_dot(ax, name, label, dx=dx, dy=dy, ha=ha, kind=kind,
                   fontsize=9.5, bold=kind != "town" or name == "Flores")
     badges = [
-        ("Cobán", "24 · Xela → Cobán, shuttle ~10 h\nor 2 pullman buses",
-         (-0.42, 0.22)),
-        ("Lanquín", "25 · microbus from Cobán", (-0.55, 0.42)),
+        ("Cobán", "24 · Lake Atitlán → Lanquín, shuttle\n~11 h via "
+         "Cobán, or a driver", (-0.42, 0.22)),
+        ("Lanquín", "25 · Christmas: tubing, bat cave", (-0.55, 0.42)),
         ("Semuc Champey", "26 · Semuc by pickup truck", (0.30, -0.38)),
         ("Sayaxché", "27 · shuttle → Flores, ~8 h", (-0.45, 0.22)),
         ("Tikal", "28 · Tikal (+ Yaxhá) tour", (-0.60, 0.06)),
@@ -338,7 +368,7 @@ def north_map():
     ):
         ax.text(lon, lat, text, fontsize=9, color="#1e5a85", ha="center",
                 style="italic", zorder=8, path_effects=halo(2))
-    ax.text(-91.0, 14.95, "← from Xela\n(24 Dec)", fontsize=9,
+    ax.text(-91.0, 14.95, "← from Lake Atitlán\n(24 Dec)", fontsize=9,
             color=SEGMENT_COLORS["north"], fontweight="bold", ha="left",
             zorder=8, path_effects=halo(3))
     for text, lon, lat in (("MEXICO", -90.85, 17.3),
@@ -420,6 +450,10 @@ def atitlan_map():
     layers = load_layers(bounds)
     fig, ax = plt.subplots(figsize=(10, 8.4), dpi=200)
     base_map(ax, bounds, layers, relief_alpha=0.4, contours=(100, 500))
+    trek = catmull_rom([_point(p) for p in TREK_POINTS])
+    ax.plot(trek[:, 0], trek[:, 1], color="white", lw=4.4, zorder=6.2)
+    ax.plot(trek[:, 0], trek[:, 1], color=COLOR_TREK, lw=2.6,
+            ls=(0, (1.2, 1.0)), zorder=6.6)
     draw_volcanoes(ax, names={"San Pedro\n3,020 m", "Tolimán\n3,158 m",
                               "Atitlán\n3,537 m"},
                    fontsize=10,
@@ -429,7 +463,7 @@ def atitlan_map():
     villages = [
         ("San Juan La Laguna", "San Juan La Laguna\n(your base)", "town",
          (-0.006, -0.01, "right"), True),
-        ("San Pedro La Laguna", "San Pedro\n(shuttle stop)", "town",
+        ("San Pedro La Laguna", "San Pedro\n(trek finish)", "town",
          (0.006, -0.010, "left"), False),
         ("San Marcos La Laguna", "San Marcos", "town",
          (0.004, 0.009, "left"), False),
@@ -467,11 +501,13 @@ def atitlan_map():
     ax.text(-91.215, 14.728, "lancha ~30–40 min", fontsize=8,
             color="#0369a1", ha="center", zorder=8, path_effects=halo(2))
     badges = [
-        ("Indian Nose", "18 Dec · 04:00 start", (-0.05, 0.03)),
-        ("San Pedro\n3,020 m", "19 Dec · 4–6 h hike", (-0.06, -0.035)),
-        ("Cerro Tzankujil", "18 Dec · afternoon swim", (0.06, 0.04)),
-        ("Santa Clara La Laguna", "17 Dec ↓ shuttle in · 20 Dec ↑ out",
+        ("Indian Nose", "optional sunrise", (-0.05, 0.03)),
+        ("San Pedro\n3,020 m", "23 Dec · optional climb", (-0.06, -0.035)),
+        ("Cerro Tzankujil", "22 Dec · afternoon swim", (0.06, 0.04)),
+        ("Santa Clara La Laguna", "21 Dec ↓ trek arrives on foot",
          (-0.02, 0.05)),
+        ("Panajachel", "24 Dec · first lancha →\nshuttle to Lanquín",
+         (0.0, -0.045)),
     ]
     for name, text, (dx, dy) in badges:
         lon, lat = coordinates(name)
@@ -479,9 +515,9 @@ def atitlan_map():
     ax.text(-91.19, 14.67, "Lake Atitlán\n1,560 m · up to ~340 m deep",
             fontsize=11, color="#1e5a85", ha="center", style="italic",
             zorder=8, path_effects=halo(2))
-    title_box(ax, "Lake Atitlán · 17–20 December",
-              "Your base for three nights; on foot, by tuk-tuk and by "
-              "boat; trails schematic")
+    title_box(ax, "Lake Atitlán · 21–24 December",
+              "Your base for three nights after the trek; on foot, by "
+              "tuk-tuk and by boat; trails schematic")
     scale_bar(ax, bounds, 5, position=(0.05, 0.05))
     north_arrow(ax, position=(0.95, 0.86))
     credits(ax)
@@ -507,10 +543,9 @@ def xela_map():
             fontsize=9.5, color="#991b1b", fontweight="bold", ha="center",
             zorder=8, path_effects=halo(3))
     draw_routes(ax, line_width=3.4, tour=False)
-    draw_volcanoes(ax, names={"Tajumulco\n4,220 m", "Santa María\n3,772 m",
+    draw_volcanoes(ax, names={"Santa María\n3,772 m",
                               "Chicabal\n2,712 m"}, fontsize=9.5,
-                   offsets={"Tajumulco\n4,220 m": (0.012, 0.035, "left"),
-                            "Santa María\n3,772 m": (-0.01, 0.035, "right"),
+                   offsets={"Santa María\n3,772 m": (-0.01, 0.035, "right"),
                             "Chicabal\n2,712 m": (-0.012, -0.012, "right")})
     for name, label, kind, (dx, dy, ha) in (
         ("Xela", "Xela (2,330 m)", "town", (0.012, 0.02, "left")),
@@ -520,8 +555,6 @@ def xela_map():
          (-0.012, 0.016, "right")),
         ("Zunil", "Zunil", "town", (0.012, 0.0, "left")),
         ("San Marcos", "San Marcos", "town", (0.012, -0.012, "left")),
-        ("Tuichán (trailhead)", "Tuichán\ntrailhead", "town",
-         (0.012, -0.01, "left")),
         ("Cuatro Caminos", "Cuatro Caminos", "town", (0.0, 0.022, "center")),
         ("Santiaguito", "Santiaguito\n(active dome)", "town",
          (-0.012, -0.02, "right")),
@@ -529,23 +562,25 @@ def xela_map():
         place_dot(ax, name, label, dx=dx, dy=dy, ha=ha, kind=kind,
                   fontsize=9.5, bold=name == "Xela")
     for name, text, (dx, dy) in (
-        ("Laguna Chicabal", "21 Dec · bus or taxi, 08:00–13:00 only",
-         (-0.05, 0.10)),
-        ("Fuentes Georginas", "23 Dec · 14:30 shuttle, afternoon soak",
-         (0.02, -0.08)),
-        ("Tajumulco\n4,220 m", "22–23 Dec · Plan A: Tajumulco", (0.30, 0.03)),
-        ("Santa María\n3,772 m", "Plan B: Santa María\n(Quetzaltenango Dept.)",
-         (-0.17, -0.07)),
+        ("Laguna Chicabal", "18 Dec · Option 1: bus or taxi,\n"
+         "open 08:00–13:00", (-0.05, 0.10)),
+        ("Fuentes Georginas", "18 Dec · Option 2: 09:00 shuttle",
+         (0.0, -0.07)),
+        ("Xela", "17–18 Dec · Xela; briefing 18:00", (-0.10, 0.20)),
     ):
         lon, lat = coordinates(name)
         day_badge(ax, lon, lat, text, "#9a3412", dx=dx, dy=dy, size=8.8)
+    day_badge(ax, -91.455, 14.805, "19 Dec · trek leaves Xela at 06:00\n"
+              "→ Lake Atitlán (line schematic)", COLOR_TREK, dx=0.05,
+              dy=0.15, size=8.8)
     caution(ax, -91.505, 14.86, "Xela: city traffic, asphalt", kind="traffic",
             dx=0.08, dy=-0.09)
     caution(ax, -91.442, 14.905, "Cuatro Caminos: busy\nhighway junction",
             kind="traffic", dx=-0.16, dy=0.08, ha="center")
     caution_legend(ax, loc="upper right", anchor=(0.995, 0.86))
-    title_box(ax, "Around Xela · 20–24 December",
-              "Hatched area: San Marcos Department, where Tajumulco stands")
+    title_box(ax, "Around Xela · 17–19 December",
+              "Hatched area: San Marcos Department (US Level 4); the plan "
+              "stays east of it")
     scale_bar(ax, bounds, 10, position=(0.04, 0.035))
     north_arrow(ax, position=(0.97, 0.97))
     credits(ax)
@@ -649,13 +684,15 @@ def izabal_map():
 # ------------------------------------------------------------ altitude
 def altitude_chart():
     days = list(range(13, 31))
-    sleep = [1530, 1530, 3600, 1530, 1560, 1560, 1560, 2330, 2330, 4000,
-             2330, 1320, 400, 400, 120, 120, 10, 1500]
-    high = [1530, 1530, 3600, 3976, 2000, 2550, 3020, 2330, 2712, 4000,
-            4220, 2330, 1320, 400, 400, 250, 220, 1500]
+    # Trek homestay heights and the day-1 high point are rough guesses;
+    # the operator gives only the 3,050 m top.
+    sleep = [1530, 1530, 3600, 1530, 2330, 2330, 2500, 2500, 1560, 1560,
+             1560, 400, 400, 400, 120, 120, 10, 1500]
+    high = [1530, 1530, 3600, 3976, 2330, 2712, 2900, 3050, 2550, 1560,
+            3020, 2400, 400, 400, 400, 250, 220, 1500]
     labels = ["Antigua", "Antigua", "Acatenango camp", "Antigua",
-              "Atitlán", "Atitlán", "Atitlán", "Xela", "Xela",
-              "Tajumulco camp", "Xela", "Cobán", "Lanquín", "Lanquín",
+              "Xela", "Xela", "Trek homestay", "Trek homestay", "Atitlán",
+              "Atitlán", "Atitlán", "Lanquín", "Lanquín", "Lanquín",
               "Flores", "Flores", "Río Dulce", "GUA"]
     fig, ax = plt.subplots(figsize=(12, 5.2), dpi=200)
     ax.bar(days, high, color="#d6d3d1", width=0.7,
