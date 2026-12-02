@@ -65,7 +65,7 @@ TIMED = [
      "Arco de Santa Catalina, Antigua", "Pick up any rented Acatenango gear.", D14),
     ("2026-12-14", "15:30", "16:40", "⛰ Cerro de la Cruz viewpoint",
      "Cerro de la Cruz, Antigua",
-     "Go while others are about. Down in time for the 17:00 meeting.", D14),
+     "Open ~07:00–18:00 (or 08:00–17:00). Go while others are about. Down in time for the 17:00 meeting.", D14),
     ("2026-12-14", "17:00", "18:00", "📋 Acatenango pre-trip meeting",
      "Antigua Guatemala",
      "Place and length per the booking. Confirm pick-up time and place, gear, "
@@ -105,7 +105,7 @@ TIMED = [
      "Chichicastenango", "≈ US$150–250 for the car for the day (estimate).", D17),
     ("2026-12-17", "09:30", "13:00", "Option 3: 🛍 Chichicastenango Thursday market",
      "Iglesia de Santo Tomás, Chichicastenango",
-     "Large, loud crowds; mid-Dec fiesta with processions, bands and fireworks. "
+     "Market Thu & Sun ~06:00–18:00, busiest 09:00–14:00. Large, loud crowds; mid-Dec fiesta with processions, bands and fireworks. "
      "Watch your pockets.", D17),
     ("2026-12-17", "08:00", "09:00", "Option 4: 🐔 Chicken bus Antigua → Chimaltenango",
      "Chimaltenango",
@@ -129,7 +129,7 @@ TIMED = [
     ("2026-12-18", "12:30", "13:30", "Option 1: 🚌 Back to Xela", "Quetzaltenango", "", D18),
     ("2026-12-18", "09:00", "12:30", "Option 2: ♨ Fuentes Georginas by shuttle",
      "Fuentes Georginas, Zunil",
-     "Collectivo leaves Xela at 09:00, ~US$25 each incl. entry. "
+     "Open ~09:00–18:00. Collectivo leaves Xela at 09:00, ~US$25 each incl. entry. "
      "Or Las Cumbres steam sauna by bus to Zunil.", D18),
     ("2026-12-18", "08:00", "13:30", "Option 3: 🛌 Free: slow morning in Xela",
      "Parque Centro América, Quetzaltenango", "Coffee, the market, nothing planned.", D18),
@@ -138,7 +138,7 @@ TIMED = [
      "Chicken bus signed 'San Andrés' from Minerva, Q10–Q15, leaves when full. "
      "Or a taxi that waits, ≈ Q150–Q250 return.", D18),
     ("2026-12-18", "09:30", "11:00", "Option 4: ⛪ San Andrés Xecul church",
-     "Iglesia de San Andrés Xecul", "The yellow folk-art façade. Flat and easy.", D18),
+     "Iglesia de San Andrés Xecul", "The yellow folk-art façade. Usually open by day; exact hours unknown; not during Mass.", D18),
     ("2026-12-18", "11:00", "12:00", "Option 4: 🚌 Back to Xela", "Quetzaltenango", "", D18),
     ("2026-12-18", "13:30", "17:30", "🛌 Free: lunch, rest, pack the trek bag",
      "Quetzaltenango", "Snacks, cash in quetzales for the meeting.", D18),
@@ -200,7 +200,7 @@ TIMED = [
      "Volcán San Pedro, San Pedro La Laguna",
      "Only if your legs feel fresh. Tuk-tuk to the park office. Q100 entry + guide Q150–Q200.", D23),
     ("2026-12-23", "16:30", "17:30", "🌅 Sunset at Mirador Kaqasiiwaan",
-     "Mirador Kaqasiiwaan, San Juan La Laguna", "Q20–Q30 each.", D23),
+     "Mirador Kaqasiiwaan, San Juan La Laguna", "Q20–Q30 each. Hours unknown: check the gate is staffed.", D23),
     ("2026-12-23", "18:00", "21:00", "🧳 Dinner, pay the lodge in cash, pack",
      "San Juan La Laguna", "Confirm tomorrow's transport. Early night.", D23),
     # Thu 24
@@ -222,12 +222,12 @@ TIMED = [
     ("2026-12-25", "13:00", "16:00", "🏊 River tubing",
      "Río Lanquín", "Via your lodge, not a street seller; ask if it runs on Christmas Day.", D25),
     ("2026-12-25", "17:00", "18:30", "🦇 Grutas de Lanquín: bats at dusk",
-     "Grutas de Lanquín", "Q30 each.", D25),
+     "Grutas de Lanquín", "Q30 each. Officially open 08:00–17:00; bats come out ~18:00–18:30. Ask the lodge about staying, and about Christmas Day.", D25),
     ("2026-12-25", "18:30", "21:00", "🍽 Dinner at the lodge", "Lanquín, Alta Verapaz", "", D25),
     # Sat 26
     ("2026-12-26", "07:30", "08:00", "🛻 Pickup truck Lanquín → Semuc", "Lanquín", "", D26),
     ("2026-12-26", "08:00", "16:00", "🏊 Semuc Champey + K'anba cave + El Mirador",
-     "Semuc Champey", "Bring Q110 each for entry. Pools before 10:30 or after 15:00.", D26),
+     "Semuc Champey", "Open Tue–Sun 08:00–16:00. Bring Q110 each for entry. Pools before 10:30 or after 15:00.", D26),
     ("2026-12-26", "16:00", "21:00", "🛌 Free: evening at the lodge, pack",
      "Lanquín", "Shuttle to Flores at 08:00 tomorrow.", D26),
     # Sun 27
@@ -263,7 +263,8 @@ TIMED = [
      "Return times unconfirmed: agree yours when you book.", D28),
     ("2026-12-28", "14:00", "17:30", "Option 2: 🏊 Free: San Miguel, Tayasal lookout, rope swing",
      "San Miguel, Petén",
-     "Lancha ~10 min from Flores; Jorge's Rope Swing over deep water. Or a swim off a dock in Flores.", D28),
+     "Lancha ~10 min from Flores; Jorge's Rope Swing over deep water (~Q20–Q25). "
+     "Tayasal lookout may still be closed for works: ask first. Or a swim off a dock in Flores.", D28),
     ("2026-12-28", "19:30", "21:30", "🍽 Dinner in Flores, early night", "Flores, Petén",
      "Shuttle to Río Dulce at 06:00.", D28),
     # Tue 29
@@ -279,7 +280,7 @@ TIMED = [
      "Finca El Paraíso, El Estor road", "From below the bridge, ~Q15 each.", D29),
     ("2026-12-29", "13:30", "15:45", "Option 1: 🏊 Finca El Paraíso hot waterfall",
      "Finca El Paraíso, El Estor road",
-     "Q15–Q20, cash. Closes 17:00. No changing rooms; water shoes for the sharp rocks.", D29),
+     "Q15–Q20, cash. Closes 16:00 or 17:00 (sources differ). No changing rooms; water shoes for the sharp rocks.", D29),
     ("2026-12-29", "15:45", "16:45", "Option 1: 🚐 Colectivo back to Río Dulce",
      "Río Dulce, Izabal", "Last one passes ~16:30–17:00. Don't cut it fine.", D29),
     ("2026-12-29", "17:00", "21:00", "Option 1: 🛌 Free: evening at the river lodge",
@@ -301,7 +302,7 @@ TIMED = [
      "Río Dulce, Izabal", "", D30),
     ("2026-12-30", "08:00", "09:00", "Option 2: 🏰 Free: Castillo de San Felipe",
      "Castillo de San Felipe de Lara, Río Dulce",
-     "Opens 08:00. Tuk-tuk, 3 km. The lake bank by the fort is fine for a swim.", D30),
+     "Open 08:00–16:00/17:00. Tuk-tuk, 3 km. The lake bank by the fort is fine for a swim.", D30),
     ("2026-12-30", "09:00", "09:30", "⛵ To the Litegua stop in town", "Río Dulce, Izabal",
      "Not if you slept in Livingston (Option 3).", D30),
     ("2026-12-30", "09:30", "15:30", "🚌 Litegua pullman Río Dulce → Guatemala City (~6 h)",
