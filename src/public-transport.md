@@ -1,7 +1,7 @@
 # Guatemala by shuttle, bus and boat · 13–31 December 2026
 ### Two hikers, no car, lots of swimming
 
-> **Version 3.5.3, 2 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
+> **Version 3.6.0, 2 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
 > Photos load from Wikimedia Commons; once you've opened the guide online, they're saved for [offline use](#keep-the-guide-on-your-phones-offline).
 > 📅 [Add the trip to your calendar](#16-add-the-trip-to-your-calendar).
 
@@ -14,6 +14,7 @@
   - [1.4 Booking checklist](#14-booking-checklist)
   - [1.5 What the trip costs](#15-what-the-trip-costs)
   - [1.6 Add the trip to your calendar](#16-add-the-trip-to-your-calendar)
+  - [1.7 Recommended equipment](#17-recommended-equipment)
 - **[Part 2 · Day by day](#part-2--day-by-day)**
   - [2.1 Antigua & Acatenango (13–17 Dec)](#21-antigua--acatenango-1317-dec)
   - [2.2 Xela & the trek to Lake Atitlán (17–21 Dec)](#22-xela--the-trek-to-lake-atitlán-1721-dec)
@@ -304,6 +305,103 @@ The guide works **without a connection** once you've opened it on your phone wit
 
 **Times are Guatemala time** (UTC−6). Google shows them in your phone's time zone, so set the phone to Guatemala's zone (it usually switches automatically when you land).
 
+### 1.7 Recommended equipment
+
+You pack for two climates: **freezing nights above 3,000 m** in the first week (Acatenango on the 15th, Xela and the trek on 17–21 Dec) and **hot, humid lowlands** in the second (Lanquín, Petén, Río Dulce, 24–30 Dec). Three things shape the list:
+
+- **You carry it yourselves.** On the trek each of you carries about 12 kg for three days ([§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec)), and the main bags go ahead by bag drop. Between towns, bags ride on shuttle roofs and in the backs of pickup trucks, and get carried along boat docks and cobbles. **A 40–60 L backpack each beats a wheeled suitcase.**
+- **Most heavy kit is lent or rented.** Acatenango operators supply the tent or cabin and sleeping bag, and most lend or rent the warm clothes; Quetzaltrekkers lends sleeping bags, mats and backpacks. Don't bring camping gear.
+- **December is dry season**, so rain gear is for wind and the odd shower, not for downpours.
+
+**Temperatures to pack for** (my estimates from the guidebook and operator pages, ~80 % confident; the summit figure is the one that matters):
+
+| Where | Dates | Altitude | Day | Night |
+|---|---|---|---|---|
+| Antigua | 13–17 Dec | 1,530 m | ≈ 22–25 °C | ≈ 10–13 °C |
+| Acatenango camp and summit | 15–16 Dec | 3,600–3,976 m | ≈ 5–15 °C, windy | **below 0 °C at times**, plus wind chill |
+| Xela and the trek | 17–21 Dec | 2,330–3,050 m | ≈ 18–22 °C | ≈ 0–5 °C; the guidebook says it "can dip below freezing" |
+| Lake Atitlán | 21–24 Dec | 1,560 m | ≈ 22–25 °C | ≈ 10–14 °C |
+| Lanquín, Petén, Río Dulce | 24–30 Dec | 0–400 m | ≈ 28–32 °C, humid | ≈ 18–22 °C |
+
+#### Bags and keeping things safe
+
+| Item | Why, and where on the route | Bring, borrow or rent |
+|---|---|---|
+| **Backpack, 40–60 L**, with a rain cover or a heavy bin liner inside | Shuttle roofs (dust, rain), lancha spray, pickup trucks to Semuc | Bring |
+| **Daypack, 20–25 L** | Rides **on your lap** on shuttles and buses with passports, cash, phones and medicines ([§3.2](#32-what-to-avoid)); day hikes; Tikal | Bring |
+| **2–3 small padlocks** (combination ones, so there's no key to lose) | Lock the zips of the bag on the roof, and hostel lockers, which usually need your own lock (~80 % sure for Lanquín and Flores) | Bring |
+| **Money belt or a hidden pocket** | Passport, backup card and reserve cash under your clothes on travel days; split cash and cards between the two of you | Bring |
+| **Dry bag, 5–10 L**, and a **waterproof phone pouch** with a lanyard | K'anba cave, tubing, the Semuc pools, lanchas on Atitlán and the Río Dulce; you can't leave a phone on the bank at Semuc | Bring |
+| **Copies of passports and bookings**, on paper and on both phones | Police checkpoints in Izabal ([§3.5](#35-road-blockades-and-the-holidays)), lost phones | Bring |
+
+#### Clothes: layers
+
+| Item | Why, and where on the route | Bring, borrow or rent |
+|---|---|---|
+| **Down or synthetic insulated jacket** | Acatenango camp and summit, Xela evenings, both trek nights | Acatenango operators usually lend or rent one, **but the trek doesn't**, and you need warmth again on 17–21 Dec. If you own one, bring it. |
+| **Fleece or wool mid-layer** | Every highland evening; worn under the jacket at 04:00 on the summit | Bring (OX lends fleeces for Acatenango) |
+| **Thermal base layer**, top and leggings | Sleeping at camp and on homestay floors; the bottom half is what people forget | Bring |
+| **Warm hat, gloves, neck buff** | The summit wait at sunrise is the coldest hour of the trip | Bring; often lent for Acatenango |
+| **Wind- and rainproof shell**, or a poncho | Summit wind; the trek page asks for one | Bring (OX lends ponchos) |
+| **Hiking trousers** ×1–2, **quick-dry shorts**, 3–4 **T-shirts** (synthetic or merino dry overnight) | Hiking; hot days below 1,000 m | Bring |
+| **A light long-sleeved shirt** | Sun at altitude, mosquitoes at dusk in the lowlands ([§3.3](#mosquitoes-dengue-malaria)) | Bring |
+| **Long trousers, covered shoulders** | Churches ([§3.1](#language--people)) and a nicer dinner | Bring (the hiking trousers do) |
+| **Swimsuit ×2** and a **quick-dry towel** | Ten swimming spots ([§3.6](#36-swimming-spots-on-the-route)), so one is always wet; the temascal on the trek | Bring; lodges rarely lend pool towels |
+| **Warm socks**, plus hiking socks ×3 | Cold tent and homestay nights; long descents | Bring |
+
+If you forget a warm layer, Xela and Antigua have *paca* shops selling second-hand clothes from the US cheaply (I'm about 80 % sure you'll find one near Xela's markets), and the guidebook notes that clothes are sold all over the country.
+
+#### Footwear
+
+| Item | Why, and where on the route | Bring, borrow or rent |
+|---|---|---|
+| **Hiking boots or grippy trail shoes, broken in** | Acatenango's loose volcanic scree (the descent is the hard part) and the 46 km trek; ankle support helps on the scree | Bring; you can't rent boots reliably |
+| **Water shoes or strapped sport sandals** | **K'anba cave** (you wade and swim on rough rock, with a candle), the Semuc pools, tubing, the jump at Cerro Tzankujil; the trek page asks for them too. People who go barefoot at K'anba get cut feet; flip-flops come off. | Bring |
+| **Flip-flops** | Shared showers, lodges (the guidebook calls them a must) | Bring or buy there |
+| **Short gaiters** (optional) | Keep volcanic grit out of your shoes on Acatenango | Bring if you own them |
+
+#### Hiking kit
+
+| Item | Why, and where on the route | Bring, borrow or rent |
+|---|---|---|
+| **Trekking poles** | Saves your knees on Acatenango's descent and the trek's 2,500 m down | **Rent:** OX lists poles at US$5 (≈ Q38, €4.5); Quetzaltrekkers Q20 (€2.4) each or Q40 a pair |
+| **Head torch** + spare batteries | The 04:00 summit start, the trek's pre-dawn walk to the sunrise viewpoint, power cuts, dark lodge paths. Not for K'anba, which is lit by candles. | Bring (OX lends one for Acatenango) |
+| **Water capacity, 2–3 L each** (bladder or bottles) | The trek page asks for 2–3 L; on Acatenango you carry your own water for the climb (§3.3 suggests 3–4 L a day there) | Bring; buy the water in Antigua |
+| **Sleeping bag and mat** | Acatenango camp, trek homestays | **Don't bring:** included with Acatenango tours and lent free by Quetzaltrekkers (Q100 deposit). A silk liner is optional (OX includes one). |
+| **Big trekking backpack, 45 L+** | The trek | Lent by Quetzaltrekkers if your own is bigger or awkward |
+| **Sunglasses, sun hat, SPF 50 and lip balm** | UV is fierce at altitude, and on lakes and boats ([§3.3](#suggested-medicine-kit-for-two-people)) | Bring; sunscreen is pricier in Guatemala |
+| **Earplugs and an eye mask** | Camp, homestays, the fireworks and posadas of December ([§3.1](#culture--customs)), shuttle naps | Bring |
+| **Disposable hand warmers** (optional) | The summit wait; light and cheap | Bring |
+| **Trail snacks and electrolyte sachets** | Long hiking days and the 8–10 h shuttle days | Buy in Antigua or Xela |
+
+**A porter on Acatenango:** OX offers one at about Q200 (€24) each way to carry your pack; other operators often do too. Worth knowing if one of you has bad knees. Your big bags stay in Antigua (the hotel or the operator stores them).
+
+#### Electronics and small things
+
+| Item | Why, and where on the route | Bring, borrow or rent |
+|---|---|---|
+| **Plug adapter** for US type A/B sockets, 120 V ([§3.1](#everyday-practicalities)) | Check that your chargers say 100–240 V (most do) | Bring 2 |
+| **Power bank**, 10,000–20,000 mAh | No sockets at the Acatenango camp; few in homestays; long shuttle days. Carry it in hand luggage on the flights. | Bring one each |
+| **Small binoculars** (optional) | Toucans, spider and howler monkeys at Tikal and Yaxhá; the guidebook suggests binoculars or a zoom lens | Bring if you own them |
+| **Water-filter bottle or purification tablets** | Backup when there's no refill jug ([§3.3](#suggested-medicine-kit-for-two-people)) | Bring |
+| **Hand gel and a pocket roll of toilet paper** | Public toilets rarely have either ([§3.1](#everyday-practicalities)) | Bring a starter, buy more there |
+| **Medicines** | See the [medicine kit](#suggested-medicine-kit-for-two-people) | Bring |
+
+#### What to leave at home
+- **Tent, stove, sleeping bag and mat**: every operator on this trip provides them.
+- **A wheeled suitcase**: cobbles in Antigua, docks at the lake, pickup trucks at Semuc.
+- **Jewellery and anything you'd hate to lose** ([§3.2](#32-what-to-avoid)).
+- **A drone**: I'm about 75 % sure flying one inside protected areas such as Tikal or Semuc Champey needs a permit from the park authority (CONAP), and it isn't worth the trouble.
+- **Heavy rain gear and an umbrella**: in December a shell or poncho is enough.
+
+**Before Acatenango (14 Dec meeting at 17:00):** check what your booking includes. The operators differ: OX lends a fleece, jacket, poncho, hat, gloves, sleeping bag, liner and head torch, and charges for poles and a porter; ASOAVA and Soy Tours include warm gear; some cheaper ones rent it separately. Rent what's missing at the meeting, and try the jacket on: you want room for a fleece underneath.
+
+**Before the trek (18 Dec briefing at 18:00):** you borrow the pack, sleeping bag and mat and collect your share of food and group gear. The trek's own packing list is under [19 Dec](#sat-19-dec--the-trek-day-1-leave-xela-on-foot-). Anything you won't need for three days goes in the bag drop to San Pedro.
+
+Sources: https://oxexpeditions.com/tours/acatenango-overnight-hike/ · https://www.quetzaltrekkers.com/xela/xela-lago-atitlan/ · https://www.thoroughlytravel.com/acatenango-volcano-packing-list/ · https://tropicanahostel.com/acatenango-temperature-how-cold-it-gets-and-the-best-time-to-hike/ · https://scratchyourmapa.com/semuc-champey-cave-tour/ · https://alittleadrift.com/semuc-champey-guatemala-caves/ · Lonely Planet *Guatemala*, 8th edition ("Get prepared for Guatemala", the Xela and Tikal chapters).
+
+**Linguistics:** *paca* means "bale": the second-hand clothes arrive from the US in compressed bales, and the shops are named after them. I'm about 75 % sure Spanish took the word from French, which got it from Dutch *pak*, the same Germanic word as English *pack*.
+
 ---
 
 ## Part 2 · Day by day
@@ -374,7 +472,7 @@ Skip their *Cielo Grande* and *Double Down* rides: those are expert singletrack 
 *Fuego (left), Acatenango and Agua seen from Pacaya. You'll camp on Acatenango's flank, facing Fuego.*
 
 **What it is.** This is Guatemala's signature hike. You climb about 1,500 m in 5–7 hours to a camp at roughly 3,600 m, directly facing
-**[Fuego](https://en.wikipedia.org/wiki/Volcán_de_Fuego)**, one of the world's most active volcanoes. At night it throws lava every few minutes. Before dawn you summit [Acatenango](https://en.wikipedia.org/wiki/Acatenango) (3,976 m). It's hard and cold: bring a down jacket, hat and gloves, or rent them from your operator. Every operator collects you in Antigua and brings you back, so you need no transport of your own.
+**[Fuego](https://en.wikipedia.org/wiki/Volcán_de_Fuego)**, one of the world's most active volcanoes. At night it throws lava every few minutes. Before dawn you summit [Acatenango](https://en.wikipedia.org/wiki/Acatenango) (3,976 m). It's hard and cold: bring a down jacket, hat and gloves, or rent them from your operator ([what to pack](#17-recommended-equipment)). Every operator collects you in Antigua and brings you back, so you need no transport of your own.
 
 > ⚠️ **Check the status a week before.** All climbing was suspended in early August 2026 after a big Fuego eruption, then reopened on 7 August. Official alerts: [INSIVUMEH (national volcano institute)](https://insivumeh.gob.gt)
 
@@ -1032,6 +1130,7 @@ Naturist-specific sites such as [Naturist BnB](https://naturistbnb.com) list few
 
 Versions follow [semantic versioning](https://semver.org): the **first number** changes when the plan or the shape of the guide changes, the **second** when content is added, the **third** for corrections and clarifications.
 
+- **3.6.0** · A recommended-equipment section ([§1.7](#17-recommended-equipment)): temperatures to pack for at each stop, and what to bring, borrow or rent for bags and theft, clothes, footwear, hiking, caves and water, and electronics, with what the Acatenango operators and Quetzaltrekkers lend.
 - **3.5.3** · The booking checklist is in order of lead time: book now, then 1–2 weeks ahead, then 3–7 days ahead.
 - **3.5.2** · An "Ask ahead" list in the booking checklist for the uncertain hours: Las Cumbres, Mirador Kaqasiiwaan, the Grutas de Lanquín on Christmas Day, the Tayasal lookout and Finca El Paraíso.
 - **3.5.1** · Opening hours for every sight on the route, or a note that they aren't published. Semuc Champey is closed on Mondays (the 26th is a Saturday); the Grutas de Lanquín officially close at 17:00, before the bats come out; the Tayasal lookout in Flores may still be closed for works; Finca El Paraíso may close at 16:00.
@@ -1070,6 +1169,8 @@ Fares and timetables, all checked in September–November 2026:
 - Flores ↔ Guatemala City flights: https://www.kayak.co.uk/flight-routes/Flores-Santa-Elena-FRS/Guatemala-City-La-Aurora-GUA
 - US travel advisory (chicken buses, taxis, San Marcos): https://travel.state.gov/en/international-travel/travel-advisories/guatemala.html
 - Chicken buses and other transport: https://www.worldnomads.com/explore/central-america/guatemala/chicken-buses-and-guatemala-transport
+
+Equipment ([§1.7](#17-recommended-equipment)): https://oxexpeditions.com/tours/acatenango-overnight-hike/, https://www.thoroughlytravel.com/acatenango-volcano-packing-list/, https://tropicanahostel.com/acatenango-temperature-how-cold-it-gets-and-the-best-time-to-hike/, https://scratchyourmapa.com/semuc-champey-cave-tour/ and https://alittleadrift.com/semuc-champey-guatemala-caves/
 
 Guidebook: Lonely Planet *Guatemala*, 8th edition (ebook), checked against this plan on 2 Dec 2026. It's the source of the notes marked "the guidebook" (the Fuego ridge, the Rostro Maya, Tikal's hours, the lake's water, Lanquín, Flores, Finca El Paraíso, emergency numbers and the restaurant and hotel picks), summarised in my own words.
 
