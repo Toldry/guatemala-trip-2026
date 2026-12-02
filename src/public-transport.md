@@ -1,7 +1,7 @@
 # Guatemala by shuttle, bus and boat · 13–31 December 2026
 ### Two hikers, no car, lots of swimming
 
-> **Version 3.5.2, 2 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
+> **Version 3.5.3, 2 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
 > Photos load from Wikimedia Commons; once you've opened the guide online, they're saved for [offline use](#keep-the-guide-on-your-phones-offline).
 > 📅 [Add the trip to your calendar](#16-add-the-trip-to-your-calendar).
 
@@ -170,6 +170,12 @@ The daily departures each operator lists, for every shuttle on this route. **Non
 - [ ] **Lake Atitlán → Lanquín, 24 Dec.** For Option 1, book the Panajachel → Lanquín shuttle and ask whether it runs on Christmas Eve; for Option 2, book a private driver a week or more ahead ([24 Dec](#thu-24-dec--lake-atitlán--lanquín-by-shuttle-or-driver)).
 - [ ] **Lodging:** Antigua (13, 14 and 16 Dec — keep your bags at the hotel during Acatenango; [§2.1](#21-antigua--acatenango-1317-dec)), Xela (17–18, near the Quetzaltrekkers office; [§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec)), San Juan La Laguna (21–23; [§2.3](#23-lake-atitlán-2124-dec)), Lanquín town (24–26, with Christmas Eve dinner; [§2.4](#24-lanquín--semuc-champey-2427-dec)), Flores (27–28; [§2.5](#25-flores--tikal-2729-dec)), a river lodge in Río Dulce that collects guests from town, or a guesthouse in Livingston with the boat option (29; [§2.6](#26-río-dulce--back-to-the-airport-2931-dec)). Search [Booking.com](https://www.booking.com), [Hostelworld](https://www.hostelworld.com) or [Airbnb](https://www.airbnb.com). Choose places a shuttle can reach: in Lanquín, a lodge in town (the Flores shuttle collects only there), and in Flores, the island or the causeway.
 
+**Book 1–2 weeks ahead:**
+- [ ] **🚲 Antigua bike ride, 14 Dec morning** with Old Town Outfitters ([§2.1](#21-antigua--acatenango-1317-dec))
+- [ ] **Tikal ticket for 28 Dec** at [Ministry of Culture ticket portal](https://boletos.culturaguate.gob.gt/en/) (foreigner category) ([§2.5](#25-flores--tikal-2729-dec))
+- [ ] **Semuc / K'anba** with your Lanquín hostel ([§2.4](#24-lanquín--semuc-champey-2427-dec))
+- [ ] **Day room near the airport, afternoon and evening of 30 Dec** (Option 1 or 2; [Wed 30 Dec](#wed-30-dec--río-dulce--guatemala-city-by-pullman-fly-at-0230))
+
 **Book 3–7 days ahead** (through your hotel, an agency, or online), and confirm pickup times the evening before:
 - [ ] Shuttle Antigua → Xela, **17 Dec** (Monte Verde at 14:00, or a morning one)
 - [ ] Hot-springs shuttle, **18 Dec, 09:00** (Option 2)
@@ -179,12 +185,6 @@ The daily departures each operator lists, for every shuttle on this route. **Non
 - [ ] Shuttle Flores → Río Dulce, **29 Dec, 06:00**
 - [ ] Pullman Río Dulce → Guatemala City, **30 Dec, ~09:30** (buy at the Litegua office in Río Dulce on the 29th), or Puerto Barrios → Guatemala City if you sleep in Livingston (buy online on [Busbud](https://www.busbud.com/en-za/bus-company/litegua) or at the Puerto Barrios terminal)
 - [ ] Optional: a private driver for **17 Dec** (Chichicastenango on the way to Xela) or for **27 Dec** with the Candelaria caves stop
-
-**Book 1–2 weeks ahead:**
-- [ ] **🚲 Antigua bike ride, 14 Dec morning** with Old Town Outfitters ([§2.1](#21-antigua--acatenango-1317-dec))
-- [ ] **Tikal ticket for 28 Dec** at [Ministry of Culture ticket portal](https://boletos.culturaguate.gob.gt/en/) (foreigner category) ([§2.5](#25-flores--tikal-2729-dec))
-- [ ] **Semuc / K'anba** with your Lanquín hostel ([§2.4](#24-lanquín--semuc-champey-2427-dec))
-- [ ] **Day room near the airport, afternoon and evening of 30 Dec** (Option 1 or 2; [Wed 30 Dec](#wed-30-dec--río-dulce--guatemala-city-by-pullman-fly-at-0230))
 
 **Ask ahead** (nothing to book, but the hours are uncertain), by WhatsApp a few days before:
 - [ ] **Las Cumbres, Zunil** (18 Dec, only if you pick it over Fuentes Georginas): phone for its day-visit hours, which aren't published ([18 Dec](#fri-18-dec--an-easy-day-in-xela-and-the-trek-briefing-at-1800)). Fuentes Georginas' ~09:00–18:00 comes only from unofficial listings, so the shuttle agency can confirm it too.
@@ -1032,6 +1032,7 @@ Naturist-specific sites such as [Naturist BnB](https://naturistbnb.com) list few
 
 Versions follow [semantic versioning](https://semver.org): the **first number** changes when the plan or the shape of the guide changes, the **second** when content is added, the **third** for corrections and clarifications.
 
+- **3.5.3** · The booking checklist is in order of lead time: book now, then 1–2 weeks ahead, then 3–7 days ahead.
 - **3.5.2** · An "Ask ahead" list in the booking checklist for the uncertain hours: Las Cumbres, Mirador Kaqasiiwaan, the Grutas de Lanquín on Christmas Day, the Tayasal lookout and Finca El Paraíso.
 - **3.5.1** · Opening hours for every sight on the route, or a note that they aren't published. Semuc Champey is closed on Mondays (the 26th is a Saturday); the Grutas de Lanquín officially close at 17:00, before the bats come out; the Tayasal lookout in Flores may still be closed for works; Finca El Paraíso may close at 16:00.
 - **3.5.0** · Chicken buses: a chicken-bus option for Antigua → Xela (17 Dec, Option 4) with a warning, the public pullman as an alternative on 29 Dec and the public minibus to Tikal on 28 Dec (both with why I'd still take the shuttle), notes on why 24 and 27 Dec have no realistic bus option, and a chicken-bus column in the cost tables (it saves about €36 each).
