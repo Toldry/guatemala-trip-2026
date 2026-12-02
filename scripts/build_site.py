@@ -147,6 +147,7 @@ def render(md_text, depth):
     prefix = "../" * depth
     md_text = re.sub(r'\{\{\s*"/maps/([^"]+)\.png"\s*\|\s*relative_url\s*\}\}',
                      lambda m: f"{prefix}maps/web/{m.group(1)}.jpg", md_text)
+    md_text = md_text.replace("- [x] ", "- ☑ ")
     md_text = md_text.replace("- [ ] ", "- ☐ ")
     md_text = linkify_bare_urls(md_text)
     md_text = normalise_lists(md_text)
@@ -902,7 +903,7 @@ def build_ics(source="calendar.py", output="trip.ics", name="Guatemala 2026",
 # ------------------------------------------------------------ car-free page
 PT_DIR = "public-transport"
 PT_ICS = "public-transport.ics"
-PT_VERSION = "3.1.1"
+PT_VERSION = "3.1.2"
 PT_TITLE = "Guatemala by shuttle, bus and boat · 13–31 December 2026"
 PT_NAV = ('<strong>Guatemala by shuttle, bus and boat</strong> · '
           'version {version} · <a href="../{ics}">calendar feed</a>')

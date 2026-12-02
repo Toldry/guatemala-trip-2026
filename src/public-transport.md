@@ -1,7 +1,7 @@
 # Guatemala by shuttle, bus and boat · 13–31 December 2026
 ### Two hikers, no car, lots of swimming
 
-> **Version 3.1.1, 2 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
+> **Version 3.1.2, 2 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
 > Photos load from Wikimedia Commons; once you've opened the guide online, they're saved for [offline use](#keep-the-guide-on-your-phones-offline).
 > 📅 [Add the trip to your calendar](#16-add-the-trip-to-your-calendar).
 
@@ -165,7 +165,7 @@ The daily departures each operator lists, for every shuttle on this route. **Non
 **Book now** (peak season, Christmas week):
 
 - [ ] **Airport → Antigua private transfer, 13 Dec at ~22:30** (Option 1 on [13 Dec](#sun-13-dec--land-2125-transfer-to-antigua)). Give them your flight number.
-- [ ] **Acatenango, 15–16 Dec**: OX / Wicho & Charlie's / Soy Tours ([§2.1](#21-antigua--acatenango-1317-dec))
+- [x] **Acatenango, 15–16 Dec: booked.** Check the pick-up time and place in your confirmation, and whether warm gear is included or needs renting on the 14th ([§2.1](#21-antigua--acatenango-1317-dec)).
 - [x] **Xela → Lake Atitlán trek, 19–21 Dec**, Quetzaltrekkers: **booked**. Watch for the confirmation email; the briefing is at 18:00 on the 18th ([§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec)).
 - [ ] **Lake Atitlán → Lanquín, 24 Dec.** For Option 1, book the Panajachel → Lanquín shuttle and ask whether it runs on Christmas Eve; for Option 2, book a private driver a week or more ahead ([24 Dec](#thu-24-dec--lake-atitlán--lanquín-by-shuttle-or-driver)).
 - [ ] **Lodging:** Antigua (13, 14 and 16 Dec — keep your bags at the hotel during Acatenango; [§2.1](#21-antigua--acatenango-1317-dec)), Xela (17–18, near the Quetzaltrekkers office; [§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec)), San Juan La Laguna (21–23; [§2.3](#23-lake-atitlán-2124-dec)), Lanquín town (24–26, with Christmas Eve dinner; [§2.4](#24-lanquín--semuc-champey-2427-dec)), Flores (27–28; [§2.5](#25-flores--tikal-2729-dec)), a river lodge in Río Dulce that collects guests from town (29; [§2.6](#26-río-dulce--back-to-the-airport-2931-dec)). Search [Booking.com](https://www.booking.com), [Hostelworld](https://www.hostelworld.com) or [Airbnb](https://www.airbnb.com). Choose places a shuttle can reach: in Lanquín, a lodge in town (the Flores shuttle collects only there), and in Flores, the island or the causeway.
@@ -201,7 +201,7 @@ A rough estimate for **the two of you, 13–31 Dec, excluding flights and travel
 |---|---|---|---|
 | **Transport** | ≈ Q3,180 (€377) | ≈ Q5,660 (€671) | Every leg in the table below |
 | **Lodging**, 14 nights | ≈ Q4,900 (€581) | ≈ Q9,800 (€1,163) | ≈ Q350–Q700 (€42–€83) a night for a double; Christmas week is dearer. Three nights are included in the tours (the Acatenango camp on the 15th, the trek homestays on the 19th and 20th), and you fly on the night of the 30th |
-| **Acatenango tour**, 2 people | Q1,320 (€157) | Q1,820 (€216) | Soy Tours → OX Expeditions ([§2.1](#21-antigua--acatenango-1317-dec)) |
+| **Acatenango tour**, 2 people (booked) | Q1,320 (€157) | Q1,820 (€216) | The range from Soy Tours to OX Expeditions; replace it with what you paid ([§2.1](#21-antigua--acatenango-1317-dec)) |
 | **Xela → Atitlán trek**, 2 people (booked) | Q2,720 (€323) | Q2,800 (€332) | Q1,250 each, plus the bag drop (Q110 a bag) → and poles ([§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec)) |
 | **Entry fees, boats, local guides** | ≈ Q1,600 (€190) | ≈ Q2,200 (€261) | The cash list in [§1.4](#14-booking-checklist), for two, plus ≈ Q50–Q100 for the pickup truck to Semuc. The optional San Pedro volcano adds ≈ Q500–Q600 (€59–€71) |
 | **Tips for guides** | Q500 (€59) | Q1,000 (€119) | Q50–Q100 (€5.9–€12) per person per day on Acatenango and the trek, plus smaller tips ([§3.1](#31-getting-by-in-guatemala)) |
@@ -369,7 +369,7 @@ Skip their *Cielo Grande* and *Double Down* rides: those are expert singletrack 
 > ⚠️ **Check the status a week before.** All climbing was suspended in early August 2026 after a big Fuego eruption, then reopened on 7 August. Official alerts: [INSIVUMEH (national volcano institute)](https://insivumeh.gob.gt)
 
 ##### Acatenango operators
-All depart from Antigua with transport, gear, meals and park fees. Book now, because December is peak season.
+**You've booked the tour**, so this table is for reference. All of these depart from Antigua with transport, gear, meals and park fees.
 
 | Operator | Price | Reputation | Book |
 |---|---|---|---|
@@ -397,7 +397,7 @@ Side-by-side comparison: [Thoroughly Travel: 12 Acatenango operators compared](h
 >
 > - 🚶 **Distances (estimates):** 13 Dec 0–1 km; 14 Dec 5–9 km on foot + 15–20 km by bike; 15 Dec 6–13 km (Acatenango up, Fuego ridge optional); 16 Dec 8–11 km (summit and descent) ([day table](#11-the-trip-at-a-glance)).
 > - 🛏️ **Sleep:** Antigua, 3 nights (13, 14 and 16 Dec). On the 15th you sleep at the Acatenango camp; leave your big bags at the Antigua hotel. **Book now** ([§1.4](#14-booking-checklist)).
-> - 📅 **Book now:** the airport transfer for ~22:30 on the 13th, the Acatenango tour, and an Antigua hotel that accepts a midnight check-in ([§1.4](#14-booking-checklist)). Book the 17 Dec shuttle to Xela 3–7 days ahead.
+> - 📅 **Booked:** the Acatenango tour. **Book now:** the airport transfer for ~22:30 on the 13th and an Antigua hotel that accepts a midnight check-in ([§1.4](#14-booking-checklist)). Book the 17 Dec shuttle to Xela 3–7 days ahead.
 > - 💵 **Cash:** Antigua has plenty of bank ATMs, and so does Xela, where you draw the cash for the trek and the lake ([§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec), [§3.1](#31-getting-by-in-guatemala)).
 > - 🚲 **Bike ride, 14 Dec morning:** Old Town Outfitters, US$56–85 (€51–€77) per person; book 1–2 weeks ahead ([§1.4](#14-booking-checklist), [§3.7](#37-cycling)).
 > - 💁 **Tip** your Acatenango guide about Q50–Q100 (€5.9–€12) per person per day ([§3.1](#31-getting-by-in-guatemala)).
@@ -986,6 +986,7 @@ Naturist-specific sites such as [Naturist BnB](https://naturistbnb.com) list few
 
 Versions follow [semantic versioning](https://semver.org): the **first number** changes when the plan or the shape of the guide changes, the **second** when content is added, the **third** for corrections and clarifications.
 
+- **3.1.2** · The Acatenango tour (15–16 Dec) is booked, and booked items in the checklist now show a ticked box.
 - **3.1.1** · Map legends list only the symbols each map actually shows.
 - **3.1.0** · Every map now shades the areas official travel advice warns against (US "Do Not Travel", UK "all but essential travel"), plus the state of emergency in Zacapa and Izabal. Stretches where two routes share a road are drawn as dashes alternating their colours. New note on the state of emergency for Río Dulce.
 - **3.0.0** · Rebuilt around the booked **Quetzaltrekkers trek from Xela to Lake Atitlán (19–21 Dec)**: Antigua → Xela on the 17th, an easy day and the trek briefing on the 18th, three days on foot to San Pedro, three lake nights in San Juan (21–23 Dec), then straight from the lake to Lanquín on Christmas Eve, with three nights there. Tajumulco and the Cobán night are gone. New calendar feed, maps, altitude chart, costs and booking checklist.
