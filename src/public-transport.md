@@ -1,7 +1,7 @@
 # Guatemala by shuttle, bus and boat · 13–31 December 2026
 ### Two hikers, no car, lots of swimming
 
-> **Version 3.1.0, 2 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
+> **Version 3.1.1, 2 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
 > Photos load from Wikimedia Commons; once you've opened the guide online, they're saved for [offline use](#keep-the-guide-on-your-phones-offline).
 > 📅 [Add the trip to your calendar](#16-add-the-trip-to-your-calendar).
 
@@ -986,6 +986,7 @@ Naturist-specific sites such as [Naturist BnB](https://naturistbnb.com) list few
 
 Versions follow [semantic versioning](https://semver.org): the **first number** changes when the plan or the shape of the guide changes, the **second** when content is added, the **third** for corrections and clarifications.
 
+- **3.1.1** · Map legends list only the symbols each map actually shows.
 - **3.1.0** · Every map now shades the areas official travel advice warns against (US "Do Not Travel", UK "all but essential travel"), plus the state of emergency in Zacapa and Izabal. Stretches where two routes share a road are drawn as dashes alternating their colours. New note on the state of emergency for Río Dulce.
 - **3.0.0** · Rebuilt around the booked **Quetzaltrekkers trek from Xela to Lake Atitlán (19–21 Dec)**: Antigua → Xela on the 17th, an easy day and the trek briefing on the 18th, three days on foot to San Pedro, three lake nights in San Juan (21–23 Dec), then straight from the lake to Lanquín on Christmas Eve, with three nights there. Tajumulco and the Cobán night are gone. New calendar feed, maps, altitude chart, costs and booking checklist.
 - **2.0.0** · A complete guide on its own: what each place is, operators, prices, booking checklist, trip costs, health, safety, swimming, cycling and naturism are all here, written for travel by shuttle and bus. New maps and altitude chart for this route (Flores instead of El Remate and Yaxhá, no Chichicastenango), and the guide works offline from its own home-screen icon.

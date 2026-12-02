@@ -14,6 +14,7 @@ Run from anywhere, with the data folders set as in make_maps.py:
 import math
 
 import matplotlib
+import matplotlib.colors
 
 matplotlib.use("Agg")
 
@@ -29,7 +30,8 @@ from scipy.spatial import cKDTree  # noqa: E402
 import make_maps as base  # noqa: E402
 from make_maps import (  # noqa: E402
     COLOR_LAND, COLOR_NEIGHBOR, COLOR_WATER, SEGMENT_COLORS, base_map,
-    catmull_rom, caution, caution_legend, coordinates, credits, day_badge,
+    COLOR_CROWD, COLOR_TRAFFIC, catmull_rom, caution, coordinates, credits,
+    day_badge,
     draw_volcanoes, halo, load_layers, north_arrow, place_dot, road_route,
     scale_bar, title_box,
 )
@@ -75,6 +77,55 @@ SIDE_TRIPS = [
 ]
 
 _ROUTE_CACHE = {}
+
+
+def _drawn(ax, marker, color):
+    """True if the map shows a point with this marker and colour inside
+    the visible area (so legends list only symbols the map uses)."""
+    (x0, x1), (y0, y1) = ax.get_xlim(), ax.get_ylim()
+    wanted = matplotlib.colors.to_hex(color)
+    for line in ax.lines:
+        if line.get_marker() != marker:
+            continue
+        if matplotlib.colors.to_hex(line.get_markerfacecolor()) != wanted:
+            continue
+        xs = np.atleast_1d(line.get_xdata())
+        ys = np.atleast_1d(line.get_ydata())
+        if np.any((xs >= x0) & (xs <= x1) & (ys >= y0) & (ys <= y1)):
+            return True
+    return False
+
+
+def used_only(ax, items):
+    """Drop legend entries for point symbols the map doesn't show."""
+    kept = []
+    for item in items:
+        marker = item.get_marker() if isinstance(item, Line2D) else None
+        if marker in (None, "None", "", " "):
+            kept.append(item)
+        elif _drawn(ax, marker, item.get_markerfacecolor()):
+            kept.append(item)
+    return kept
+
+
+def caution_legend(ax, extra=(), loc="lower right", anchor=None):
+    items = used_only(ax, [
+        Line2D([0], [0], marker="D", color=COLOR_CROWD, lw=0, markersize=9,
+               markeredgecolor="white", label="Expect crowds"),
+        Line2D([0], [0], marker="s", color=COLOR_TRAFFIC, lw=0,
+               markersize=9, markeredgecolor="white",
+               label="Traffic / busy roads"),
+        Line2D([0], [0], marker="o", color="#0284c7", lw=0, markersize=10,
+               markeredgecolor="white", label="Swimming"),
+        Line2D([0], [0], marker="^", color="#6b4f3a", lw=0, markersize=10,
+               markeredgecolor="white", label="Volcano / hike"),
+    ]) + list(extra)
+    if not items:
+        return
+    legend = ax.legend(handles=items, loc=loc, fontsize=8.5, frameon=True,
+                       framealpha=0.93, edgecolor="#999",
+                       bbox_to_anchor=anchor)
+    legend.set_zorder(14)
 
 # ------------------------------------------------------------ advisories
 # Official travel advice, as checked on 2 Dec 2026:
@@ -446,7 +497,7 @@ def overview_map():
         Line2D([0], [0], marker="s", color="#7c3aed", lw=0, markersize=8,
                markeredgecolor="white", label="Culture / ruins"),
     ]
-    legend = ax.legend(handles=legend_items, loc="upper left",
+    legend = ax.legend(handles=used_only(ax, legend_items), loc="upper left",
                        bbox_to_anchor=(0.01, 0.905), fontsize=8.5,
                        frameon=True, framealpha=0.92, edgecolor="#999",
                        title="Legend", title_fontsize=9.5)
