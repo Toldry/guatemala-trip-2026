@@ -15,6 +15,15 @@ Guatemala City airport (GUA). Published at https://toldry.github.io/guatemala-tr
   (times stored in UTC = Guatemala time + 6 h; stable UIDs).
 - `scripts/make_maps.py` — route maps (Copernicus DEM, Global Map Guatemala,
   Natural Earth, networkx routing). Data lives outside the repo.
+  `scripts/make_maps_no_car.py` draws the car-free page's `maps/nocar-*.png`.
+  Data paths can be set with `MAP_DATA_DIR`, `MAP_DEM_DIR`,
+  `MAP_GLOBAL_MAP_DIR`, `MAP_OUT_DIR`; the data downloads from Natural Earth
+  (nvkelso/natural-earth-vector geojson), the Copernicus DEM S3 bucket and
+  raw.githubusercontent.com/globalmaps/gmgt10.
+- `src/public-transport.md` — the car-free guide (`/public-transport/`), a
+  standalone page that doesn't refer to the car guide. It has its own version
+  (header + `PT_VERSION` in build_site.py); commits are titled
+  `Car-free X.Y.Z: ...`.
 - Built output: `index.html` (latest), `vX.Y.Z/` (old versions), `v1/`…`v5/`
   redirect stubs, `trip.ics`, `sw.js`, `manifest.webmanifest`.
 - `planning/` — research and booking notes that are not (yet) in the guide.

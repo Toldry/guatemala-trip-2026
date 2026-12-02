@@ -8,6 +8,7 @@ Data:
 Rendering: matplotlib + geopandas + rasterio (all open source).
 """
 import math
+import os
 from pathlib import Path
 
 import geopandas as gpd
@@ -23,10 +24,13 @@ from rasterio.merge import merge as merge_rasters
 import networkx as nx
 from scipy.spatial import cKDTree
 
-DATA_DIR = Path("/home/claude/guide/data")
-OUT_DIR = Path("/home/claude/guide/maps")
-DEM_DIR = Path("/home/claude/dem")
-GLOBAL_MAP_DIR = Path("/home/claude/gmgt10")
+# Data lives outside the repository; override the folders with these
+# environment variables (Natural Earth GeoJSON, Copernicus tiles, gmgt10).
+DATA_DIR = Path(os.environ.get("MAP_DATA_DIR", "/home/claude/guide/data"))
+OUT_DIR = Path(os.environ.get("MAP_OUT_DIR", "/home/claude/guide/maps"))
+DEM_DIR = Path(os.environ.get("MAP_DEM_DIR", "/home/claude/dem"))
+GLOBAL_MAP_DIR = Path(os.environ.get("MAP_GLOBAL_MAP_DIR",
+                                     "/home/claude/gmgt10"))
 RELIEF_PATH = Path(
     "/usr/local/lib/python3.13/site-packages/mpl_toolkits/"
     "basemap_data/shadedrelief.jpg"

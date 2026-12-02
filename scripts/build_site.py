@@ -239,7 +239,7 @@ PAGE = """<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <link rel="stylesheet" href="{prefix}assets/site.css">
-<link rel="manifest" href="{prefix}manifest.webmanifest">
+<link rel="manifest" href="{manifest}">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#0f3d3e" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0a2a2b" media="(prefers-color-scheme: dark)">
@@ -639,10 +639,11 @@ def version_line(prefix, current):
 
 
 def page(title, body, depth, version, body_class="", redirect=False,
-         sidebar="", nav=None):
+         sidebar="", nav=None, manifest=None):
     prefix = "../" * depth
     return PAGE.format(
         title=html.escape(title), prefix=prefix, body=body, version=version,
+        manifest=manifest or f"{prefix}manifest.webmanifest",
         sidebar=sidebar, layout_class=" has-sidebar" if sidebar else "",
         version_line=(nav if nav is not None
                       else version_line(prefix, version)),
@@ -788,7 +789,7 @@ def make_web_maps():
         im.save(target, quality=82, optimize=True, progressive=True)
 
 
-def build_pwa(latest_html):
+def build_pwa(latest_html, pt_html=""):
     make_icons()
     make_web_maps()
     manifest = {
@@ -808,15 +809,16 @@ def build_pwa(latest_html):
     }
     (OUT / "manifest.webmanifest").write_text(
         json.dumps(manifest, ensure_ascii=False, indent=2))
-    used = sorted(set(re.findall(r'src="(maps/web/[^"]+)"', latest_html)))
+    used = sorted(set(re.findall(r'src="(maps/web/[^"]+)"', latest_html))
+                  | set(re.findall(r'src="\.\./(maps/web/[^"]+)"', pt_html)))
     precache = ["./", "assets/site.css", "assets/site.js",
                 "assets/icon-192.png", "assets/icon-512.png",
                 "manifest.webmanifest", "trip.ics", *used,
-                PT_DIR + "/", PT_ICS]
+                PT_DIR + "/", PT_DIR + "/manifest.webmanifest", PT_ICS]
     photos = sorted(set(html.unescape(u) for u in re.findall(
-        r'<img[^>]+src="(https://[^"]+)"', latest_html)))
+        r'<img[^>]+src="(https://[^"]+)"', latest_html + pt_html)))
     import hashlib
-    stamp = hashlib.sha1(latest_html.encode()).hexdigest()[:10]
+    stamp = hashlib.sha1((latest_html + pt_html).encode()).hexdigest()[:10]
     sw = (SW_TEMPLATE.replace("__VERSION__", f"{LATEST}-{stamp}")
           .replace("__PRECACHE__", json.dumps(precache, indent=2))
           .replace("__PHOTOS__", json.dumps(photos, indent=2)))
@@ -900,9 +902,10 @@ def build_ics(source="calendar.py", output="trip.ics", name="Guatemala 2026",
 # ------------------------------------------------------------ car-free page
 PT_DIR = "public-transport"
 PT_ICS = "public-transport.ics"
-PT_NAV = ('<a href="../">← Main guide (with a car), version {latest}</a> · '
-          '<strong>Car-free alternative</strong> · '
-          '<a href="../{ics}">calendar feed</a>')
+PT_VERSION = "2.0.0"
+PT_TITLE = "Guatemala by shuttle, bus and boat · 13–31 December 2026"
+PT_NAV = ('<strong>Guatemala by shuttle, bus and boat</strong> · '
+          'version {version} · <a href="../{ics}">calendar feed</a>')
 
 
 def build_public_transport():
@@ -915,8 +918,25 @@ def build_public_transport():
         shutil.rmtree(folder)
     folder.mkdir()
     (folder / "index.html").write_text(page(
-        "Guatemala without a car · 13–31 December 2026", body, 1, LATEST,
-        sidebar=sidebar, nav=PT_NAV.format(latest=LATEST, ics=PT_ICS)))
+        PT_TITLE, body, 1, LATEST, sidebar=sidebar,
+        nav=PT_NAV.format(version=PT_VERSION, ics=PT_ICS),
+        manifest="manifest.webmanifest"))
+    # its own manifest, so the home-screen icon opens this page
+    (folder / "manifest.webmanifest").write_text(json.dumps({
+        "name": PT_TITLE,
+        "short_name": "Guatemala bus",
+        "start_url": "./",
+        "scope": "./",
+        "display": "standalone",
+        "background_color": "#fffdf8",
+        "theme_color": "#0f3d3e",
+        "icons": [
+            {"src": "../assets/icon-192.png", "sizes": "192x192",
+             "type": "image/png", "purpose": "any maskable"},
+            {"src": "../assets/icon-512.png", "sizes": "512x512",
+             "type": "image/png", "purpose": "any maskable"},
+        ],
+    }, ensure_ascii=False, indent=2))
     build_ics("calendar_public_transport.py", PT_ICS,
               "Guatemala 2026 (no car)", "guatemala-trip-2026-no-car")
 
@@ -957,7 +977,8 @@ def main():
         (OUT / old / "index.html").write_text(STUB.format(vid=vid))
     build_ics()
     build_public_transport()
-    build_pwa((OUT / "index.html").read_text())
+    build_pwa((OUT / "index.html").read_text(),
+              (OUT / PT_DIR / "index.html").read_text())
     print("built", [v["id"] for v in VERSIONS])
 
 

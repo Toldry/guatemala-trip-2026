@@ -22,7 +22,9 @@ Plain static HTML; there's no Jekyll (`.nojekyll`).
 | `maps/` | Annotated maps and the altitude chart |
 | `src/versions/v*.md` | Text of each version (input for the build) |
 | `scripts/build_site.py` | Builds the HTML (`pip install markdown`) |
-| `scripts/make_maps.py` | Draws the maps: Copernicus 30 m DEM terrain, Global Map Guatemala roads/rivers/towns, Natural Earth borders. Expects the DEM tiles in `/home/claude/dem` and a clone of `globalmaps/gmgt10` in `/home/claude/gmgt10` |
+| `scripts/make_maps.py` | Draws the maps: Copernicus 30 m DEM terrain, Global Map Guatemala roads/rivers/towns, Natural Earth borders. Expects the DEM tiles in `/home/claude/dem` and a clone of `globalmaps/gmgt10` in `/home/claude/gmgt10` (or set `MAP_DATA_DIR`, `MAP_DEM_DIR`, `MAP_GLOBAL_MAP_DIR`, `MAP_OUT_DIR`) |
+| `scripts/make_maps_no_car.py` | The same maps for the guide by shuttle and bus (`maps/nocar-*.png`), reusing `make_maps.py` |
+| `src/public-transport.md`, `public-transport/` | The guide by shuttle and bus: a standalone page with its own version (in its header and `PT_VERSION`), maps, calendar and home-screen manifest |
 
 To add a version: write `src/versions/vN.md`, add an entry to `VERSIONS`
 in `scripts/build_site.py`, then run `python scripts/build_site.py`.
