@@ -1,7 +1,7 @@
 # Guatemala by shuttle, bus and boat · 13–31 December 2026
 ### Two hikers, no car, lots of swimming
 
-> **Version 3.2.1, 2 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
+> **Version 3.3.0, 2 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
 > Photos load from Wikimedia Commons; once you've opened the guide online, they're saved for [offline use](#keep-the-guide-on-your-phones-offline).
 > 📅 [Add the trip to your calendar](#16-add-the-trip-to-your-calendar).
 
@@ -74,8 +74,8 @@ gantt
 | Mon 14 | Antigua | 🚲 Morning bike ride; Cerro de la Cruz | – | on foot | 5–9 | 15–20 | [§2.1 · 14 Dec](#mon-14-dec--antigua-with-a-morning-bike-ride-) |
 | Tue 15 | Acatenango camp | Overnight volcano hike | – | tour transport | 6–13 | – | [§2.1 · 15 Dec](#tue-15-dec--acatenango-day-1-hike-up-to-camp-) |
 | Wed 16 | Antigua | Summit at sunrise, descend | – | tour transport | 8–11 | – | [§2.1 · 16 Dec](#wed-16-dec--acatenango-day-2-summit-at-sunrise-back-to-antigua-) |
-| Thu 17 | Xela | Antigua → Xela | – | 🚐 shuttle, ~4 h | 0–3 | – | [§2.2 · 17 Dec](#thu-17-dec--shuttle-from-antigua-to-xela) |
-| Fri 18 | Xela | Laguna Chicabal or hot springs; 18:00 trek briefing | ✅ hot springs (Option 2) | 🐔 bus, 🚕 taxi or 🚐 shuttle | 1–10 | – | [§2.2 · 18 Dec](#fri-18-dec--an-easy-day-in-xela-and-the-trek-briefing-at-1800) |
+| Thu 17 | Xela | Antigua → Xela (option: Chichicastenango market on the way) | – | 🚐 shuttle, ~4 h, or 🚗 driver | 0–3 | – | [§2.2 · 17 Dec](#thu-17-dec--shuttle-from-antigua-to-xela) |
+| Fri 18 | Xela | Laguna Chicabal, hot springs or San Andrés Xecul; 18:00 trek briefing | ✅ hot springs (Option 2) | 🐔 bus, 🚕 taxi or 🚐 shuttle | 1–10 | – | [§2.2 · 18 Dec](#fri-18-dec--an-easy-day-in-xela-and-the-trek-briefing-at-1800) |
 | Sat 19 | Village homestay | Trek, day 1: out of Xela on foot | – | on foot | ~15 | – | [§2.2 · 19 Dec](#sat-19-dec--the-trek-day-1-leave-xela-on-foot-) |
 | Sun 20 | Village homestay | Trek, day 2: high point ~3,050 m | ♨ temascal | on foot | ~15 | – | [§2.2 · 20 Dec](#sun-20-dec--the-trek-day-2-) |
 | Mon 21 | San Juan La Laguna | Trek, day 3: sunrise over the lake, down to San Pedro | ✅ lake | on foot, then 🛺 tuk-tuk | ~16 | – | [§2.2 · 21 Dec](#mon-21-dec--the-trek-day-3-sunrise-over-the-lake-finish-in-san-pedro-) |
@@ -84,9 +84,9 @@ gantt
 | Thu 24 | Lanquín | Long travel day; Nochebuena (Christmas Eve) | – | ⛵ lancha + 🚐 shuttle ~11 h, or 🚗 driver ~8.5 h | 0–2 | – | [§2.3 · 24 Dec](#thu-24-dec--lake-atitlán--lanquín-by-shuttle-or-driver) |
 | Fri 25 | Lanquín | Christmas Day: river tubing, the bat cave at dusk | ✅ river | on foot | 1–3 | – | [§2.4 · 25 Dec](#fri-25-dec--christmas-in-lanquín-caves-and-river-tubing-) |
 | Sat 26 | Lanquín | Semuc Champey + K'anba cave | ✅ pools | 🛻 pickup truck | 4–7 | – | [§2.4 · 26 Dec](#sat-26-dec--semuc-champey-) |
-| Sun 27 | Flores | North to Petén; sunset on the island | – | 🚐 shuttle, ~8 h | 1–3 | – | [§2.4 · 27 Dec](#sun-27-dec--lanquín--flores-by-driver-or-shuttle) |
+| Sun 27 | Flores | North to Petén (option: Candelaria caves); sunset on the island | – | 🚐 shuttle, ~8 h | 1–3 | – | [§2.4 · 27 Dec](#sun-27-dec--lanquín--flores-by-driver-or-shuttle) |
 | Mon 28 | Flores | Tikal (and Yaxhá at sunset) | ✅ lake (Option 2) | 🚐 tour or shuttle | 9–17 | – | [§2.5 · 28 Dec](#mon-28-dec--tikal-with-or-without-yaxhá) |
-| Tue 29 | Río Dulce | Shuttle south; Finca El Paraíso hot waterfall | ✅ waterfall | 🚐 shuttle ~4 h + 🐔 colectivo | 1–2 | – | [§2.5 · 29 Dec](#tue-29-dec--flores--río-dulce-by-shuttle--hot-waterfall-) |
+| Tue 29 | Río Dulce (or Livingston) | Shuttle south; Finca El Paraíso hot waterfall, or the boat to Livingston | ✅ waterfall | 🚐 shuttle ~4 h + 🐔 colectivo | 1–2 | – | [§2.5 · 29 Dec](#tue-29-dec--flores--río-dulce-by-shuttle--hot-waterfall-) |
 | Wed 30 | (day room by the airport) | Pullman to the capital, day room, check in ~23:30 | ✅ morning | 🚌 pullman ~6 h + 🚕 Uber | 0–3 | – | [§2.6 · 30 Dec](#wed-30-dec--río-dulce--guatemala-city-by-pullman-fly-at-0230) |
 | Thu 31 | ✈ | **Flight departs at 02:30** | | | – | – | [§2.6 · 31 Dec](#thu-31-dec--fly-home-at-0230-) |
 
@@ -125,7 +125,7 @@ From the most comfortable to the cheapest:
 
 > **A bit of linguistics:** Guatemalans call a first-class coach a ***pullman***, after George Pullman, the 19th-century American maker of luxury railway sleeping cars, so an English surname became a Spanish common noun. The man who hangs out of the door of a chicken bus collecting fares and shouting the destination is the ***ayudante***, "helper", from Latin *adiutare*, the same root as English **aid** and **adjutant**. And *camioneta*, which means "pickup truck" or "van" in most Spanish-speaking countries, means "bus" in Guatemala.
 
-**🐔 Chicken buses** (*camionetas*, *buses extraurbanos*) are retired US school buses, painted in bright colours, that go everywhere, often, for very little: Q5–Q30 (€0.6–€3.6) for a 1–3 h ride, paid in cash to the *ayudante* on board. **Microbuses** (*micros*, *colectivos*) are minivans that do the same job on shorter or rural routes. They leave when full. Both are a great way to see daily life, but they are crowded, driven fast, and robbery and extortion attacks on them do happen, especially in and around Guatemala City. The US State Department forbids its own staff to use them (or white street taxis) ([US travel advisory, Mar 2026](https://travel.state.gov/en/international-travel/travel-advisories/guatemala.html)). This plan uses them **only for short daylight hops** on quiet routes: Xela → Laguna Chicabal or Zunil (18 Dec) and Río Dulce → Finca El Paraíso (29 Dec), each with a taxi or private option beside it. Keep your bags with you or in sight, carry little cash on you, and keep your phone away near the door.
+**🐔 Chicken buses** (*camionetas*, *buses extraurbanos*) are retired US school buses, painted in bright colours, that go everywhere, often, for very little: Q5–Q30 (€0.6–€3.6) for a 1–3 h ride, paid in cash to the *ayudante* on board. **Microbuses** (*micros*, *colectivos*) are minivans that do the same job on shorter or rural routes. They leave when full. Both are a great way to see daily life, but they are crowded, driven fast, and robbery and extortion attacks on them do happen, especially in and around Guatemala City. The US State Department forbids its own staff to use them (or white street taxis) ([US travel advisory, Mar 2026](https://travel.state.gov/en/international-travel/travel-advisories/guatemala.html)). This plan uses them **only for short daylight hops** on quiet routes: Xela → Laguna Chicabal, Zunil or San Andrés Xecul (18 Dec) and Río Dulce → Finca El Paraíso (29 Dec), each with a taxi or private option beside it. Keep your bags with you or in sight, carry little cash on you, and keep your phone away near the door.
 
 **🛺 Tuk-tuks** (*mototaxis*) are three-wheeled motorbike taxis, everywhere outside the capital: in Antigua, the lake villages, Lanquín, Flores and Río Dulce. They have no meters. **Agree the price before you get in**; a short ride inside a town is usually Q5–Q15 (€0.6–€1.8) per person (my estimate, about 70 % sure), more at night or to a trailhead.
 
@@ -168,7 +168,7 @@ The daily departures each operator lists, for every shuttle on this route. **Non
 - [x] **Acatenango, 15–16 Dec: booked.** Check the pick-up time and place in your confirmation, and whether warm gear is included or needs renting on the 14th ([§2.1](#21-antigua--acatenango-1317-dec)).
 - [x] **Xela → Lake Atitlán trek, 19–21 Dec**, Quetzaltrekkers: **booked**. Watch for the confirmation email; the briefing is at 18:00 on the 18th ([§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec)).
 - [ ] **Lake Atitlán → Lanquín, 24 Dec.** For Option 1, book the Panajachel → Lanquín shuttle and ask whether it runs on Christmas Eve; for Option 2, book a private driver a week or more ahead ([24 Dec](#thu-24-dec--lake-atitlán--lanquín-by-shuttle-or-driver)).
-- [ ] **Lodging:** Antigua (13, 14 and 16 Dec — keep your bags at the hotel during Acatenango; [§2.1](#21-antigua--acatenango-1317-dec)), Xela (17–18, near the Quetzaltrekkers office; [§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec)), San Juan La Laguna (21–23; [§2.3](#23-lake-atitlán-2124-dec)), Lanquín town (24–26, with Christmas Eve dinner; [§2.4](#24-lanquín--semuc-champey-2427-dec)), Flores (27–28; [§2.5](#25-flores--tikal-2729-dec)), a river lodge in Río Dulce that collects guests from town (29; [§2.6](#26-río-dulce--back-to-the-airport-2931-dec)). Search [Booking.com](https://www.booking.com), [Hostelworld](https://www.hostelworld.com) or [Airbnb](https://www.airbnb.com). Choose places a shuttle can reach: in Lanquín, a lodge in town (the Flores shuttle collects only there), and in Flores, the island or the causeway.
+- [ ] **Lodging:** Antigua (13, 14 and 16 Dec — keep your bags at the hotel during Acatenango; [§2.1](#21-antigua--acatenango-1317-dec)), Xela (17–18, near the Quetzaltrekkers office; [§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec)), San Juan La Laguna (21–23; [§2.3](#23-lake-atitlán-2124-dec)), Lanquín town (24–26, with Christmas Eve dinner; [§2.4](#24-lanquín--semuc-champey-2427-dec)), Flores (27–28; [§2.5](#25-flores--tikal-2729-dec)), a river lodge in Río Dulce that collects guests from town, or a guesthouse in Livingston with the boat option (29; [§2.6](#26-río-dulce--back-to-the-airport-2931-dec)). Search [Booking.com](https://www.booking.com), [Hostelworld](https://www.hostelworld.com) or [Airbnb](https://www.airbnb.com). Choose places a shuttle can reach: in Lanquín, a lodge in town (the Flores shuttle collects only there), and in Flores, the island or the causeway.
 
 **Book 3–7 days ahead** (through your hotel, an agency, or online), and confirm pickup times the evening before:
 - [ ] Shuttle Antigua → Xela, **17 Dec** (Monte Verde at 14:00, or a morning one)
@@ -177,7 +177,8 @@ The daily departures each operator lists, for every shuttle on this route. **Non
 - [ ] Shuttle Lanquín → Flores, **27 Dec, 08:00**
 - [ ] Tikal + Yaxhá day tour or the early Tikal shuttle, **28 Dec**
 - [ ] Shuttle Flores → Río Dulce, **29 Dec, 06:00**
-- [ ] Pullman Río Dulce → Guatemala City, **30 Dec, ~09:30** (buy at the Litegua office in Río Dulce on the 29th)
+- [ ] Pullman Río Dulce → Guatemala City, **30 Dec, ~09:30** (buy at the Litegua office in Río Dulce on the 29th), or Puerto Barrios → Guatemala City if you sleep in Livingston (buy online on [Busbud](https://www.busbud.com/en-za/bus-company/litegua) or at the Puerto Barrios terminal)
+- [ ] Optional: a private driver for **17 Dec** (Chichicastenango on the way to Xela) or for **27 Dec** with the Candelaria caves stop
 
 **Book 1–2 weeks ahead:**
 - [ ] **🚲 Antigua bike ride, 14 Dec morning** with Old Town Outfitters ([§2.1](#21-antigua--acatenango-1317-dec))
@@ -231,7 +232,7 @@ A rough estimate for **the two of you, 13–31 Dec, excluding flights and travel
 | 30 Dec | Bus terminal → day room → airport | Q60 (€7) | Q180 (€21) | Uber; the airport guesthouses' shuttle is free |
 | | **Total for two** | **≈ Q3,180 (€377)** | **≈ Q5,660 (€671)** | ≈ €190–335 per person |
 
-If you'd rather not take any chicken bus at all, use the "high" column for 18 and 29 Dec; that adds about Q650 (€77). The Tikal + Yaxhá day tour on 28 Dec (Option 1) includes a guide, so you don't pay one separately that day.
+If you'd rather not take any chicken bus at all, use the "high" column for 18 and 29 Dec; that adds about Q650 (€77). The new options cost extra: a driver via Chichicastenango on 17 Dec ≈ US$150–250 for the car instead of the shuttle; the Candelaria stop on 27 Dec, whatever the driver adds for two more hours plus the cave fee; and the Livingston route on 29–30 Dec ≈ Q350–Q500 (€42–€59) more for two (the two boats; the pullman from Puerto Barrios costs about the same as from Río Dulce). All my estimates. The Tikal + Yaxhá day tour on 28 Dec (Option 1) includes a guide, so you don't pay one separately that day.
 
 #### Hiring a private driver for some legs
 
@@ -256,7 +257,8 @@ A middle way between shuttles and doing it all yourselves: a **car or minivan wi
 | Days | What the driver replaces | Driver, for the car | Shared transport, for two | Why |
 |---|---|---|---|---|
 | **24 Dec**, San Juan La Laguna → Lanquín (~420 km) | The early lancha and the ~11 h shuttle | ≈ US$250–400 (≈ Q1,900–Q3,060, €225–€365), my estimate | Q670–Q830 (€79–€98) | The longest day, on Christmas Eve, when the shuttle may not run. About 8.5 h door to door, arriving before dark. Option 2 on [24 Dec](#thu-24-dec--lake-atitlán--lanquín-by-shuttle-or-driver) |
-| **27 Dec**, Lanquín → Flores | The 8 h shuttle | US$325 (≈ Q2,490, €295) | Q610–Q690 (€72–€82) | Leave when you like, stop at the Sayaxché ferry, arrive ~15:30 with time for a swim. Option 2 on [27 Dec](#sun-27-dec--lanquín--flores-by-driver-or-shuttle) |
+| **17 Dec**, Antigua → Chichicastenango → Xela (~210 km) | The 4 h shuttle | ≈ US$150–250 (≈ Q1,150–Q1,910, €135–€225), my estimate | Q460–Q690 (€55–€82) | Chichicastenango's Thursday market on the way. Option 3 on [17 Dec](#thu-17-dec--shuttle-from-antigua-to-xela) |
+| **27 Dec**, Lanquín → Flores | The 8 h shuttle | US$325 (≈ Q2,490, €295) | Q610–Q690 (€72–€82) | Leave at 07:00, stop at the Cuevas de Candelaria for a cave walk or tubing, arrive ~16:30. Option 2 on [27 Dec](#sun-27-dec--lanquín--flores-by-driver-or-shuttle) |
 | **27–29 Dec**, the whole north | Lanquín → El Remate (a quieter village on Lake Petén Itzá, 30 min closer to Tikal), a day for Tikal at its 06:00 opening and Yaxhá at sunset with a night at the [Ecolodge El Sombrero](https://www.travelocity.com/Flores-Hotels-El-Sombrero-Ecolodge.h132844709.Hotel-Information) by the Yaxhá lagoon, then Yaxhá → Río Dulce | ≈ US$700–850 (≈ Q5,350–Q6,500, €635–€770), my estimate | Q1,260–Q2,180 (€150–€260) | Tikal before the tour groups, Yaxhá at sunset **and** a night in the jungle by the lagoon. Not in this calendar; ask the driver's agency to plan the days |
 | **30 Dec**, Río Dulce → day room in Guatemala City (~300 km) | The pullman and two Ubers | ≈ US$150–280 (≈ Q1,150–Q2,140, €135–€255), my estimate | Q300–Q470 (€36–€56) | Door to door on the last day, with no bus terminal. Leave at 10:00 |
 
@@ -428,7 +430,8 @@ Side-by-side comparison: [Thoroughly Travel: 12 Acatenango operators compared](h
 - **Choose one** (book 3–7 days ahead):
   - **Option 1:** 🚐 **a morning shuttle, ~08:00–12:30.** Bookaway shows Antigua → Xela departures from 07:00 and Guatemala Transportation lists the route at about US$45 (≈ Q344, €41) each, but I couldn't confirm a morning time with an operator, so ask the agencies in Antigua on the 14th ([Bookaway](https://www.bookaway.com/routes/guatemala/antigua-to-quetzaltenango-xela), [Living in Guatemala: Antigua to Quetzaltenango](https://livinginguatemala.com/transport/antigua-to-quetzaltenango/)).
   - **Option 2:** 🚐 **Monte Verde Tours' shuttle at 14:00, ~14:00–18:00**, about US$30 (≈ Q230, €27) each ([Monteverde Tours: Antigua to Xela](https://monteverdetours.rezdy.com/383146/shuttle-antigua-to-xela)). You arrive just after sunset (~17:40), but the shuttle drops you at your hotel, so that's fine. Keep the morning for a slow breakfast and a last walk in Antigua.
-- **After arriving:** check in, lunch (Option 1) or dinner (Option 2), and a first walk round Parque Centro América.
+  - **Option 3:** 🚗 **Chichicastenango's Thursday market on the way, by private driver, ~07:00–~16:30.** Leave Antigua at 07:00 (about 2.5 h), wander the market 09:30–13:00, then drive on to Xela (about 3 h), arriving before dark. A driver for the day is ≈ US$150–250 for the car (my estimate from the per-kilometre rate; [private drivers](#hiring-a-private-driver-for-some-legs)). The guidebook calls it Central America's biggest market, held on Thursdays and Sundays; it sells mostly to locals, so vendors push less than in Antigua, and the steps of the Iglesia de Santo Tomás double as a flower market and a place of Maya ritual. ⚠️ **Expect large, loud crowds:** packed, narrow alleys, and in mid-December the town's Fiesta de Santo Tomás adds processions, brass bands and fireworks (I'm about 80 % sure it runs from about 13 to 21 Dec). That's why it's only an alternative here; pick Option 1 or 2 if you'd rather have a quiet day.
+- **After arriving:** check in, lunch (Option 1) or dinner (Options 2 and 3), and a first walk round Parque Centro América.
 - **Evening:** dinner in the centre; taxi back after ~21:00.
 
 The shuttle takes the CA-1 west across the highlands, past Chimaltenango, Los Encuentros and Nahualá, to Cuatro Caminos and down into Xela (~4 h). Book a Xela hotel near Parque Centro América, a few blocks from the Quetzaltrekkers office. Unlike most towns on the route, Xela has few tuk-tuks, so get about by taxi (your hotel can call one).
@@ -439,6 +442,7 @@ The shuttle takes the CA-1 west across the highlands, past Chimaltenango, Los En
   - **Option 1:** ⛰ **Laguna Chicabal** (2,712 m), ~06:45–13:30: a 🐔 chicken bus or colectivo towards Colomba / Coatepeque (~45–60 min, Q5–Q15 (€0.6–€1.8) each; ask for *la parada de la laguna*), or a 🚕 taxi that waits (≈ Q300–Q400 (€36–€47) return, my estimate). Open 08:00–13:00.
   - **Option 2:** ♨ **Fuentes Georginas by shuttle**, ~09:00–12:30: the collectivo leaves Xela at **09:00** for about US$25 (≈ Q191, €23) each, entry included ([Living in Guatemala: Fuentes Georginas](https://livinginguatemala.com/activities/fuentes-georginas/)). Or the Las Cumbres private steam sauna, by bus to Zunil.
   - **Option 3:** 🛌 a slow morning in Xela: coffee, the market, nothing planned.
+  - **Option 4:** ⛪ **San Andrés Xecul**, ~08:30–12:00, the easiest outing: a 🐔 chicken bus signed "San Andrés" from the Minerva terminal (35–60 min, about Q10–Q15 each; it leaves when full; the village is just off the road near Cuatro Caminos), or a 🚕 taxi that waits (≈ Q150–Q250 return, my estimate) ([Living in Guatemala: Xela transport](https://livinginguatemala.com/xela/transportation/), [Nomadic Backpacker: Salcajá and San Andrés Xecul](https://www.nomadicbackpacker.com/backpacking-salcaja-and-san-andres-xecul.html)). The draw is the village church, whose canary-yellow façade is covered in folk-art angels, vines, flowers and little doll-like figures sitting on the ledges with their legs dangling, one of the most singular churches in the country (guidebook). An hour there is plenty, and it's flat.
 - **13:30–17:30** 🛌 Free: lunch, rest, pack the trek bag (list below), and buy snacks.
 - **18:00–19:00** 📋 **Mandatory pre-trek meeting** at the Quetzaltrekkers office, 6a Calle 15-57, Zona 1: meet the guides, pay the balance, borrow gear, book the bag drop.
 - **Evening:** dinner, early night. You meet at the office at 06:00.
@@ -660,9 +664,10 @@ Book soon, because Christmas week is busy, and make sure the lodge knows you arr
 
 #### Sun 27 Dec — Lanquín → Flores by driver or shuttle
 **The day's plan**
-- **08:00–16:00** Choose one:
+- **08:00–16:00** (07:00–16:30 with Option 2) Choose one:
   - **Option 1:** 🚐 **shared shuttle Lanquín → Flores** (~8 h, via the Sayaxché ferry), about US$40–45 (≈ Q306–Q344, €36–€41) each. It's **one departure a day, at 08:00** (Adrenalina, Guatemala Transportation and Turisteando all list it), so book 3+ days ahead in Christmas week. Adrenalina's stops at the "I ❤ Petén" letters at the entrance to Flores ([Living in Guatemala: Lanquín to Flores](https://livinginguatemala.com/transport/lanquin-to-flores/)).
-  - **Option 2:** 🚗 **a private driver, 08:00–~15:30**, US$325 (≈ Q2,490, €295) for the car (same source), straight to your hotel ([private drivers](#hiring-a-private-driver-for-some-legs)).
+  - **Option 2:** 🚗 **a private driver with a stop at the Cuevas de Candelaria, 07:00–~16:30**, US$325 (≈ Q2,490, €295) for the car (same source; ask what two hours' stop adds), straight to your hotel ([private drivers](#hiring-a-private-driver-for-some-legs)). About 07:00–10:00 to the caves, 10:00–12:00 inside, then 12:00–16:30 on to Flores.
+    - **The caves:** a limestone system about 22 km long, with huge chambers and an underground river, just off the road between Chisec and Raxruhá. Community entrances such as Mucbilhá run walks and **tubing on the underground river** with a helmet and torch (bring swimwear). Fees aren't published: a 2021 report gave Q50 including the tube at Mucbilhá, so expect more; the park is listed as open 08:00–17:00 ([Living in Guatemala: Candelaria caves](https://livinginguatemala.com/activities/candelaria-caves/)). Ask the driver which entrance he or she knows.
 - **16:00–16:30** 🛺 Tuk-tuk onto the island, check in (with Option 2 the driver drops you at the hotel).
 - **16:30–17:45** 🚶 Free: walk round the island's lakeside promenade at sunset, and 💵 **draw cash** for Tikal (no ATMs there). It's a Sunday and the banks are shut, so look for an ATM in a shopping centre or supermarket.
 - **18:00–21:00** 🍽 Dinner in Flores. Confirm tomorrow's pickup time. Early night.
@@ -671,7 +676,7 @@ The road goes north via Raxruhá and Sayaxché, where a small **ferry crosses th
 
 > **📋 Practical notes for this stop**
 >
-> - 🚶 **Distances (estimates):** 24 Dec 0–1 km; 25 Dec 1–3 km (caves; tubing is floating); 26 Dec 4–7 km (K'anba cave, El Mirador, the pools); 27 Dec 1–3 km (the Flores promenade) ([day table](#11-the-trip-at-a-glance)).
+> - 🚶 **Distances (estimates):** 24 Dec 0–1 km; 25 Dec 1–3 km (caves; tubing is floating); 26 Dec 4–7 km (K'anba cave, El Mirador, the pools); 27 Dec 1–3 km (the Flores promenade), plus 1–2 km in the caves with Option 2 ([day table](#11-the-trip-at-a-glance)).
 > - 🛏️ **Sleep:** Lanquín town, 3 nights (24, 25 and 26 Dec). **Book now**; Christmas week is busy ([§1.4](#14-booking-checklist)).
 > - 📅 **Book 1–2 weeks ahead:** Semuc Champey and K'anba with your Lanquín hostel, and ask whether tubing runs on Christmas Day. **Book 3–7 days ahead:** the 27 Dec shuttle to Flores ([§1.4](#14-booking-checklist)).
 > - 💵 **Cash: bring it with you.** I'm not sure Lanquín has a reliable ATM, so don't count on one; draw enough in Xela or Panajachel for these three days ([§3.1](#31-getting-by-in-guatemala)). **Pay on the spot, in cash** ([§1.4](#14-booking-checklist)):
@@ -733,15 +738,12 @@ Your base is **[Flores](https://en.wikipedia.org/wiki/Flores,_Petén)**, a tiny,
 #### Tue 29 Dec — Flores → Río Dulce by shuttle + hot waterfall 🏊
 **The day's plan**
 - **06:00–10:00** 🚐 **Shared shuttle Flores → Río Dulce** (~4 h, via Poptún), US$23–36 (≈ Q176–Q275, €21–€33) each. Living in Guatemala found three agencies with **one daily departure at 06:00** (one reseller shows 12:00 instead, so confirm), dropping off at the Colifato coffee shop in the Mirador del Río mall ([Living in Guatemala: Flores to Río Dulce](https://livinginguatemala.com/transport/flores-to-rio-dulce/)).
-- **10:00–10:30** ⛵ Your lodge's boat or a tuk-tuk to the lodge (many river lodges collect guests from town).
-- **10:30–12:00** Check in, lunch.
-- **12:00** 🎫 On the way back through town, **buy tomorrow's bus ticket** at the Litegua office.
-- **12:30–13:30** 🚐 Colectivo towards El Estor from below the bridge, about Q15 (€1.8) each; ask to be let off at Finca El Paraíso ([Lonely Planet](https://www.lonelyplanet.com/guatemala/attractions/turicentro-el-paraiso/a/poi-sig/1331618/358403)).
-- **13:30–15:45** 🏊 Finca El Paraíso hot waterfall (Q15–Q20 entry; closes 17:00).
-- **15:45–16:45** 🚐 Colectivo back to Río Dulce. **The last one passes at about 16:30–17:00**, so don't cut it fine; or ask your lodge to arrange a taxi for the return.
-- **Evening:** 🛌 free, at the lodge: a swim from the dock, dinner on the river. The last night of the trip.
+- **From 10:00, choose one:**
+  - **Option 1:** 🏊 **Finca El Paraíso, then a night on the river.** 10:00–10:30 ⛵ your lodge's boat or a tuk-tuk to the lodge (many river lodges collect guests from town); 10:30–12:00 check in, lunch; 12:00 🎫 on the way back through town, **buy tomorrow's bus ticket** at the Litegua office; 12:30–13:30 🚐 colectivo towards El Estor from below the bridge, about Q15 (€1.8) each, asking to be let off at Finca El Paraíso ([Lonely Planet](https://www.lonelyplanet.com/guatemala/attractions/turicentro-el-paraiso/a/poi-sig/1331618/358403)); 13:30–15:45 the hot waterfall (Q15–Q20 entry; closes 17:00); 15:45–16:45 🚐 colectivo back to Río Dulce (**the last one passes at about 16:30–17:00**, so don't cut it fine, or ask your lodge to arrange a taxi). Evening: 🛌 free at the lodge, a swim from the dock, dinner on the river.
+  - **Option 2:** ⛵ **down the Río Dulce gorge to Livingston, and a night there.** 10:00–14:00 lunch in town and a look at the river (keep your bags with you); 14:30–~16:30 ⛵ **the public lancha from the municipal dock to Livingston**, about Q125 each one way (sources range from Q115 to Q200), 1.5–2 h; ask whether it pauses at the Isla de Pájaros and the river hot spring on the way ([Living in Guatemala: Río Dulce–Livingston boat](https://livinginguatemala.com/activities/rio-dulce-livingston-boat/)). The guidebook rates this as the region's one thing not to miss: lily-covered inlets, birds, then the **Cueva de la Vaca**, a steep gorge walled with jungle. Boats leave Río Dulce at about 09:30 and 14:30 only, so the 06:00 shuttle (arriving ~10:00) can only make the afternoon one, and there's no boat back that evening. 16:30–17:30 check in, a walk along the main street. Evening: a **Garifuna** dinner, such as *tapado* (seafood and plantain in coconut broth) at Buga Mama, a restaurant that trains local young people, or at Las Tres Garífunas. After dark, stay on the busy main street. You give up the hot waterfall, and the calendar's sleep block still says Río Dulce.
+- **Either way, the last night of the trip.**
 
-**[Río Dulce](https://www.google.com/maps/search/?api=1&query=Rio+Dulce+Fronteras+Izabal)** is the river town where [Lake Izabal](https://en.wikipedia.org/wiki/Lake_Izabal) drains toward the Caribbean.
+**[Río Dulce](https://www.google.com/maps/search/?api=1&query=Rio+Dulce+Fronteras+Izabal)** is the river town where [Lake Izabal](https://en.wikipedia.org/wiki/Lake_Izabal) drains toward the Caribbean. **[Livingston](https://en.wikipedia.org/wiki/L%C3%ADvingston,_Guatemala)**, at the river's mouth, can only be reached by boat. It's the main town of Guatemala's **Garifuna**, descendants of West Africans and Caribs who arrived from Belize in the early 1800s, with their own language, music and food. Search Booking.com for "Livingston" for a guesthouse near the dock.
 
 > **A bit of linguistics:** the colectivo you take on the 29th is signed *El Estor*, the lake's biggest town. The guidebook says the name comes from an English trading post, "the store". Spanish words can't begin with *st-*, so it gained an *e-*, just as Latin *stella* became *estrella* and English *stress* became *estrés*.
 
@@ -793,6 +795,7 @@ Search all: [Booking.com: Río Dulce hotels](https://www.booking.com/pool/city/g
   - **Option 2:** 🏰 the Castillo de San Felipe (opens 08:00), 3 km from town by tuk-tuk; the guidebook says the lake bank by the fort is fine for a swim.
 - **09:00–09:30** ⛵ Back into town, to the Litegua stop.
 - **09:30–15:30** 🚌 **Litegua pullman, Río Dulce → Guatemala City** (~6 h), Q120–Q145 (€14–€17) each in *Primera Plus* ([Living in Guatemala: Litegua prices 2026](https://livinginguatemala.com/transport/litegua-bus-prices-2026/)). Departure times differ between sources (09:30 is the one most listed, with others at night); confirm them when you buy the ticket on the 29th. Fuente del Norte runs the same road if Litegua is full.
+- **Option 3, if you slept in Livingston** (instead of the three lines above): 07:00–07:45 ⛵ a lancha from Livingston to **Puerto Barrios** (about 30–45 min; I expect boats from early morning that leave when full, ~70 % sure, so ask the evening before), then 08:30–14:30 🚌 a **Litegua pullman Puerto Barrios → Guatemala City** (~5–6 h; several departures a day, about US$22–35 (≈ Q170–Q270, €20–€32) each; the timetables online disagree) ([Living in Guatemala: Guatemala City to Puerto Barrios](https://livinginguatemala.com/transport/guatemala-city-to-puerto-barrios/), [Busbud: Litegua](https://www.busbud.com/en-za/bus-company/litegua)). Then the day room below.
 - **15:30–23:00** 🛏 A shower, dinner and a few hours' sleep before the night flight, in a room booked for the afternoon and evening. Choose one:
   - **Option 1:** 🚕 15:30–16:15 Uber to the [Hilton Garden Inn](https://www.hotelsbyday.com/en/hotels/guatemala/guatemala-city/hilton-garden-inn-guatemala-city-guatemala) in Zona 9, about 5 km from the airport and bookable by the hour on HotelsByDay (≈ Q60); 16:15–22:30 day room and dinner there; 22:30–23:00 Uber to the airport (≈ Q40–Q80).
   - **Option 2:** 🚕 15:30–16:30 Uber to a guesthouse under 1 km from the terminal in Zona 13, such as [L'Aurora Inn](https://www.booking.com/hotel/gt/l-39-aurora-inn.html) (free 24-hour airport shuttle) or [Casa Aurora](https://nz.hotels.com/ho3561270976/casa-aurora); neither lists a day rate, so ask, or book the night. 16:30–23:00 rest and dinner, then the shuttle at ~23:00. **I'd lean to this one:** no second ride across the city after dark.
@@ -960,6 +963,7 @@ Guatemala has high violent-crime rates overall, but most of it is gang-related a
 | 7 | Lake Petén Itzá: Jorge's Rope Swing at San Miguel, or a dock in Flores | 28 Dec (Option 2) | Lake, rope swing into deep water | Warm | small fee (ask) | [§2.5](#25-flores--tikal-2729-dec) |
 | 8 | Finca El Paraíso | 29 Dec | Hot waterfall into a cool river | Hot and cold | ~Q15–Q20 (€1.8–€2.4) | [§2.5](#25-flores--tikal-2729-dec) |
 | 9 | Río Dulce lodge docks/pools | 29–30 Dec | River or pool | Warm | – | [§2.6](#26-río-dulce--back-to-the-airport-2931-dec) |
+| 10 | Cuevas de Candelaria, underground river | 27 Dec (Option 2) | Cave tubing | Cool | ~Q50+ incl. tube (2021) | [§2.4](#24-lanquín--semuc-champey-2427-dec) |
 
 🚫 **No swimming:** Laguna Chicabal (sacred to the Mam Maya; [§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec)) and Lake Yaxhá (it reportedly has crocodiles; [§2.5](#25-flores--tikal-2729-dec)); the guidebook says crocodiles also live in the reedy eastern end of Lake Petén Itzá around El Remate. Around Flores, swim from a lodge or restaurant dock rather than next to the causeway, where the water is busier with boats; I'm about 70 % sure the island's docks are fine for a dip.
 
@@ -998,6 +1002,7 @@ Naturist-specific sites such as [Naturist BnB](https://naturistbnb.com) list few
 
 Versions follow [semantic versioning](https://semver.org): the **first number** changes when the plan or the shape of the guide changes, the **second** when content is added, the **third** for corrections and clarifications.
 
+- **3.3.0** · New options: Chichicastenango's Thursday market on the way to Xela by driver (17 Dec, with a warning about the crowds and noise), San Andrés Xecul's yellow church (18 Dec), a stop at the Cuevas de Candelaria with the private driver (27 Dec), and the boat down the Río Dulce gorge to Livingston, returning via Puerto Barrios (29–30 Dec). All are in the calendar as options.
 - **3.2.1** · The Rostro Maya is also given its other name, Indian Nose, with a note that that name is considered offensive.
 - **3.2.0** · Notes from the Lonely Planet guidebook: a warning against the Fuego ridge add-on, the Rostro Maya by its current name (with a later, calmer start), Tikal's real closing time and cloudy sunrises, lake-water advice for Atitlán, Lanquín lodges and the street-tour scams, an afternoon at San Miguel and Jorge's Rope Swing from Flores, what to expect at Finca El Paraíso, restaurant and hotel picks in Antigua, Xela and Flores, and Guatemala's real emergency numbers (110, 122, 123; not 911). The 16 Dec cash stop moves to 16:00, before the banks close, and Cerro de la Cruz ends by dusk.
 - **3.1.2** · The Acatenango tour (15–16 Dec) is booked, and booked items in the checklist now show a ticked box.
