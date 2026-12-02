@@ -61,11 +61,15 @@ TIMED = [
     ("2026-12-14", "09:00", "12:00", "🚲 Antigua bike ride (Old Town Outfitters)",
      "Old Town Outfitters, 7a Calle Poniente 23, Antigua", "Golden Arches or Las Tierras Altas.", D14),
     ("2026-12-14", "12:00", "13:30", "🍽 Lunch in Antigua", "Antigua Guatemala", "", D14),
-    ("2026-12-14", "13:30", "16:30", "🚶 Free: wander Antigua (Arco, La Merced, market)",
+    ("2026-12-14", "13:30", "15:30", "🚶 Free: wander Antigua (Arco, La Merced, market)",
      "Arco de Santa Catalina, Antigua", "Pick up any rented Acatenango gear.", D14),
-    ("2026-12-14", "16:15", "17:30", "⛰ Cerro de la Cruz viewpoint",
+    ("2026-12-14", "15:30", "16:40", "⛰ Cerro de la Cruz viewpoint",
      "Cerro de la Cruz, Antigua",
-     "Sunset ~17:35. Be down by dusk; go while others are about.", D14),
+     "Go while others are about. Down in time for the 17:00 meeting.", D14),
+    ("2026-12-14", "17:00", "18:00", "📋 Acatenango pre-trip meeting",
+     "Antigua Guatemala",
+     "Place and length per the booking. Confirm pick-up time and place, gear, "
+     "water and warm clothes.", D14),
     ("2026-12-14", "18:30", "21:00", "🍽 Dinner; pack for Acatenango",
      "Antigua Guatemala", "Leave the big bags with the hotel. Tuk-tuk after 22:00.", D14),
     # Tue 15

@@ -1,7 +1,7 @@
 # Guatemala by shuttle, bus and boat · 13–31 December 2026
 ### Two hikers, no car, lots of swimming
 
-> **Version 3.4.0, 2 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
+> **Version 3.4.1, 2 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
 > Photos load from Wikimedia Commons; once you've opened the guide online, they're saved for [offline use](#keep-the-guide-on-your-phones-offline).
 > 📅 [Add the trip to your calendar](#16-add-the-trip-to-your-calendar).
 
@@ -165,7 +165,7 @@ The daily departures each operator lists, for every shuttle on this route. **Non
 **Book now** (peak season, Christmas week):
 
 - [ ] **Airport → Antigua private transfer, 13 Dec at ~22:30** (Option 1 on [13 Dec](#sun-13-dec--land-2125-transfer-to-antigua)). Give them your flight number.
-- [x] **Acatenango, 15–16 Dec: booked.** Check the pick-up time and place in your confirmation, and whether warm gear is included or needs renting on the 14th ([§2.1](#21-antigua--acatenango-1317-dec)).
+- [x] **Acatenango, 15–16 Dec: booked.** Pre-trip meeting with the operator on **14 Dec at 17:00**. Check the pick-up time and place in your confirmation, and whether warm gear is included or needs renting on the 14th ([§2.1](#21-antigua--acatenango-1317-dec)).
 - [x] **Xela → Lake Atitlán trek, 19–21 Dec**, Quetzaltrekkers: **booked**. Watch for the confirmation email; the briefing is at 18:00 on the 18th ([§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec)).
 - [ ] **Lake Atitlán → Lanquín, 24 Dec.** For Option 1, book the Panajachel → Lanquín shuttle and ask whether it runs on Christmas Eve; for Option 2, book a private driver a week or more ahead ([24 Dec](#thu-24-dec--lake-atitlán--lanquín-by-shuttle-or-driver)).
 - [ ] **Lodging:** Antigua (13, 14 and 16 Dec — keep your bags at the hotel during Acatenango; [§2.1](#21-antigua--acatenango-1317-dec)), Xela (17–18, near the Quetzaltrekkers office; [§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec)), San Juan La Laguna (21–23; [§2.3](#23-lake-atitlán-2124-dec)), Lanquín town (24–26, with Christmas Eve dinner; [§2.4](#24-lanquín--semuc-champey-2427-dec)), Flores (27–28; [§2.5](#25-flores--tikal-2729-dec)), a river lodge in Río Dulce that collects guests from town, or a guesthouse in Livingston with the boat option (29; [§2.6](#26-río-dulce--back-to-the-airport-2931-dec)). Search [Booking.com](https://www.booking.com), [Hostelworld](https://www.hostelworld.com) or [Airbnb](https://www.airbnb.com). Choose places a shuttle can reach: in Lanquín, a lodge in town (the Flores shuttle collects only there), and in Flores, the island or the causeway.
@@ -337,8 +337,9 @@ The ride is about 40 km and an hour at that time of night: west out of Guatemala
 - **Early morning:** sleep in after the late arrival; breakfast in town.
 - **09:00–12:00** 🚲 Guided bike ride with Old Town Outfitters, from their shop at 7a Calle Poniente 23.
 - **12:00–13:30** Lunch.
-- **13:30–16:30** 🚶 Free: wander Antigua's centre (Arco de Santa Catalina, La Merced, the market). Pick up any gear you're renting for Acatenango.
-- **16:15–17:30** ⛰ Cerro de la Cruz viewpoint for the late-afternoon light (sunset ~17:35); be back down by dusk.
+- **13:30–15:30** 🚶 Free: wander Antigua's centre (Arco de Santa Catalina, La Merced, the market). Pick up any gear you're renting for Acatenango.
+- **15:30–16:40** ⛰ Cerro de la Cruz viewpoint for the afternoon light.
+- **17:00–~18:00** 📋 **Acatenango pre-trip meeting** with your operator (place and length per your booking; I've assumed about an hour). Confirm tomorrow's pick-up time and place, what gear and water to bring, and whether warm clothes are lent or rented.
 - **Evening:** dinner in Antigua, pack a small bag for Acatenango and leave the big bags with the hotel. After 22:00, take a tuk-tuk even for short distances.
 
 **Morning: an easy guided ride from Antigua** with [Old Town Outfitters](https://adventureguatemala.com) (bike, helmet and water included). Two rides suit you; both are rated for mixed abilities and avoid the technical trails:
@@ -350,7 +351,7 @@ The ride is about 40 km and an hour at that time of night: west out of Guatemala
 
 Skip their *Cielo Grande* and *Double Down* rides: those are expert singletrack descents. Keep the ride to the morning, because Acatenango starts the next day.
 
-**Afternoon:** walk the [Arco de Santa Catalina](https://en.wikipedia.org/wiki/Arco_de_Santa_Catalina), [La Merced](https://www.google.com/maps/search/?api=1&query=Iglesia+de+La+Merced+Antigua+Guatemala) and the market, then climb **[Cerro de la Cruz](https://www.google.com/maps/search/?api=1&query=Cerro+de+la+Cruz+Antigua+Guatemala)** (about 20 minutes up) in the late afternoon for the classic view over the town to Volcán de Agua. The guidebook rates the morning light as even better, and warns that the hill is isolated when few people are up there, so go while others are about, ask your hotel whether it's currently considered safe, and come down before dark. Sort out any gear you'll rent for Acatenango. You start acclimatising here at 1,530 m, so don't overdo it.
+**Afternoon:** walk the [Arco de Santa Catalina](https://en.wikipedia.org/wiki/Arco_de_Santa_Catalina), [La Merced](https://www.google.com/maps/search/?api=1&query=Iglesia+de+La+Merced+Antigua+Guatemala) and the market, then climb **[Cerro de la Cruz](https://www.google.com/maps/search/?api=1&query=Cerro+de+la+Cruz+Antigua+Guatemala)** (about 20 minutes up) in the afternoon, before the 17:00 Acatenango meeting, for the classic view over the town to Volcán de Agua. The guidebook rates the morning light as even better, and warns that the hill is isolated when few people are up there, so go while others are about, ask your hotel whether it's currently considered safe, and come down before dark. Sort out any gear you'll rent for Acatenango. You start acclimatising here at 1,530 m, so don't overdo it.
 
 #### Tue 15 Dec — Acatenango, day 1: hike up to camp ⛰️
 **The day's plan**
@@ -1017,6 +1018,7 @@ Naturist-specific sites such as [Naturist BnB](https://naturistbnb.com) list few
 
 Versions follow [semantic versioning](https://semver.org): the **first number** changes when the plan or the shape of the guide changes, the **second** when content is added, the **third** for corrections and clarifications.
 
+- **3.4.1** · The Acatenango operator's pre-trip meeting, 14 Dec at 17:00 (calendar too); Cerro de la Cruz moves earlier, to 15:30.
 - **3.4.0** · Short cultural notes and tips: local words and how to ask questions, Maya languages and traje, posadas, earplugs, films and books for before the trip, a vegetarian tip, Tecun Uman in Xela, natural dyes and Maximón at the lake, the Maya collapse at Tikal, and the Garifuna in Livingston.
 - **3.3.2** · Clearer wording of the chicken-bus phone tip.
 - **3.3.1** · On 22 Dec the zipline is now Option 1 and the slow morning Option 3 (calendar too).
