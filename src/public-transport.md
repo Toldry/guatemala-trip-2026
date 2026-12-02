@@ -1,7 +1,7 @@
 # Guatemala by shuttle, bus and boat · 13–31 December 2026
 ### Two hikers, no car, lots of swimming
 
-> **Version 3.3.0, 2 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
+> **Version 3.3.1, 2 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
 > Photos load from Wikimedia Commons; once you've opened the guide online, they're saved for [offline use](#keep-the-guide-on-your-phones-offline).
 > 📅 [Add the trip to your calendar](#16-add-the-trip-to-your-calendar).
 
@@ -173,7 +173,7 @@ The daily departures each operator lists, for every shuttle on this route. **Non
 **Book 3–7 days ahead** (through your hotel, an agency, or online), and confirm pickup times the evening before:
 - [ ] Shuttle Antigua → Xela, **17 Dec** (Monte Verde at 14:00, or a morning one)
 - [ ] Hot-springs shuttle, **18 Dec, 09:00** (Option 2)
-- [ ] Zipline at the Reserva Natural Atitlán, **22 Dec, 11:00** (Option 3)
+- [ ] Zipline at the Reserva Natural Atitlán, **22 Dec, 11:00** (Option 1)
 - [ ] Shuttle Lanquín → Flores, **27 Dec, 08:00**
 - [ ] Tikal + Yaxhá day tour or the early Tikal shuttle, **28 Dec**
 - [ ] Shuttle Flores → Río Dulce, **29 Dec, 06:00**
@@ -520,7 +520,7 @@ The shuttle takes the CA-1 west across the highlands, past Chimaltenango, Los En
 
 > **👥 Crowds & 🚗 traffic here**
 >
-> - 👥🚗 **Panajachel** is the lake's busy hub: tuk-tuks, buses, a long souvenir street and weekend crowds from the capital. You go there for the zipline (Option 3 on the 22nd) and for the shuttle on the 24th.
+> - 👥🚗 **Panajachel** is the lake's busy hub: tuk-tuks, buses, a long souvenir street and weekend crowds from the capital. You go there for the zipline (Option 1 on the 22nd) and for the shuttle on the 24th.
 > - 👥 **San Pedro La Laguna** is the backpacker party village, loud at night and especially at weekends. San Juan next door is much calmer, which is why it's your base.
 > - 👥 **Cerro Tzankujil** is busiest on weekend afternoons; Tuesday the 22nd should be fine, though it's Christmas week.
 > - 🚗 Villages are linked by **narrow, steep roads with tuk-tuks**. Around the lake, the boats are the pleasant way to get about.
@@ -530,15 +530,15 @@ The shuttle takes the CA-1 west across the highlands, past Chimaltenango, Los En
 #### Tue 22 Dec — a lake day: kayak or zipline, then swimming 🏊
 **The day's plan**
 - **08:00–12:30** Free; choose one:
-  - **Option 1:** 🛌 a long breakfast, a nap and a slow morning in San Juan.
+  - **Option 1:** 🪢 **zipline and butterflies at the Reserva Natural Atitlán, Panajachel** (box below): 09:00–09:45 lancha to Panajachel, 10:30 check in, 11:00–12:30 zipline and the butterfly dome, 12:30–13:30 lunch in Panajachel, then a lancha straight to San Marcos.
   - **Option 2:** 🛶 **kayak or paddleboard on the lake, ~09:00–11:00**, while the water is calm. In the early afternoon the *Xocomil* wind usually raises a chop (I'm ~75 % sure it's reliable in December), so mornings are better. In San Pedro, next door, rentals are listed at about US$10 (≈ Q76, €9.1) an hour for a single kayak and US$20 (≈ Q153, €18) for a double, life jacket included ([Living in Guatemala: kayaking Lake Atitlán](https://livinginguatemala.com/activities/kayaking-lake-atitlan/), Oct 2026); ask your San Juan lodge too. Keep near the shore and away from the boat lanes in front of the docks.
-  - **Option 3:** 🪢 **zipline and butterflies at the Reserva Natural Atitlán, Panajachel** (box below): 09:00–09:45 lancha to Panajachel, 10:30 check in, 11:00–12:30 zipline and the butterfly dome, 12:30–13:30 lunch in Panajachel, then a lancha straight to San Marcos.
-- **12:30–13:00** ⛵ Lancha from the San Juan dock to San Marcos (with Option 3, 13:30–14:00 from Panajachel instead).
-- **13:00–17:00** 🏊 Swim and jump at Cerro Tzankujil (open until 17:00; from ~14:00 with Option 3).
+  - **Option 3:** 🛌 a long breakfast, a nap and a slow morning in San Juan.
+- **12:30–13:00** ⛵ Lancha from the San Juan dock to San Marcos (with Option 1, 13:30–14:00 from Panajachel instead).
+- **13:00–17:00** 🏊 Swim and jump at Cerro Tzankujil (open until 17:00; from ~14:00 with Option 1).
 - **~17:00** ⛵ Lancha back before the last boats (~17:00–18:00).
 - **Evening:** dinner in San Juan.
 
-> 🪢 **Option 3: the zipline at the [Reserva Natural Atitlán](https://www.google.com/maps/search/?api=1&query=Reserva+Natural+Atitlan+Panajachel), Panajachel.** A private nature reserve on the lake shore just outside Panajachel, with forest trails, hanging bridges, coatis, a private beach and a **butterfly dome** (*mariposario*) with at least 1,000 butterflies of 12 species. Its ziplines run over the forest with views across the lake to the volcanoes.
+> 🪢 **Option 1: the zipline at the [Reserva Natural Atitlán](https://www.google.com/maps/search/?api=1&query=Reserva+Natural+Atitlan+Panajachel), Panajachel.** A private nature reserve on the lake shore just outside Panajachel, with forest trails, hanging bridges, coatis, a private beach and a **butterfly dome** (*mariposario*) with at least 1,000 butterflies of 12 species. Its ziplines run over the forest with views across the lake to the volcanoes.
 >
 > - **Price:** **Cables X-Tremos Q310 (€37)** each (about 1 h 30) or **Cables Ultra X-Tremos Q450 (€53)** each (about 2 h, longer lines); both include the reserve's entry (Q80 (€9.5) on its own), so the butterfly dome and trails come free. Ages 2–85.
 > - **Hours:** daily 08:00–17:00. The first zipline group leaves at 09:00, check in 30 minutes before; one tour operator lists departures at 09:00, 11:00, 13:00 and 15:00, which I couldn't confirm with the reserve. **Book the 11:00 group** ahead through the reserve's site, [atitlanreserva.com](https://atitlanreserva.com).
@@ -1002,6 +1002,7 @@ Naturist-specific sites such as [Naturist BnB](https://naturistbnb.com) list few
 
 Versions follow [semantic versioning](https://semver.org): the **first number** changes when the plan or the shape of the guide changes, the **second** when content is added, the **third** for corrections and clarifications.
 
+- **3.3.1** · On 22 Dec the zipline is now Option 1 and the slow morning Option 3 (calendar too).
 - **3.3.0** · New options: Chichicastenango's Thursday market on the way to Xela by driver (17 Dec, with a warning about the crowds and noise), San Andrés Xecul's yellow church (18 Dec), a stop at the Cuevas de Candelaria with the private driver (27 Dec), and the boat down the Río Dulce gorge to Livingston, returning via Puerto Barrios (29–30 Dec). All are in the calendar as options.
 - **3.2.1** · The Rostro Maya is also given its other name, Indian Nose, with a note that that name is considered offensive.
 - **3.2.0** · Notes from the Lonely Planet guidebook: a warning against the Fuego ridge add-on, the Rostro Maya by its current name (with a later, calmer start), Tikal's real closing time and cloudy sunrises, lake-water advice for Atitlán, Lanquín lodges and the street-tour scams, an afternoon at San Miguel and Jorge's Rope Swing from Flores, what to expect at Finca El Paraíso, restaurant and hotel picks in Antigua, Xela and Flores, and Guatemala's real emergency numbers (110, 122, 123; not 911). The 16 Dec cash stop moves to 16:00, before the banks close, and Cerro de la Cruz ends by dusk.
