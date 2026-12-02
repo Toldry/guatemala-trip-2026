@@ -18,8 +18,13 @@ import matplotlib
 matplotlib.use("Agg")
 
 import geopandas as gpd  # noqa: E402
+import numpy as np  # noqa: E402
 import matplotlib.pyplot as plt  # noqa: E402
+from matplotlib.legend import Legend  # noqa: E402
 from matplotlib.lines import Line2D  # noqa: E402
+from matplotlib.patches import Patch  # noqa: E402
+from shapely.geometry import Point, box  # noqa: E402
+from scipy.spatial import cKDTree  # noqa: E402
 
 import make_maps as base  # noqa: E402
 from make_maps import (  # noqa: E402
@@ -71,6 +76,148 @@ SIDE_TRIPS = [
 
 _ROUTE_CACHE = {}
 
+# ------------------------------------------------------------ advisories
+# Official travel advice, as checked on 2 Dec 2026:
+# - US State Dept (Level 3 overall, Mar 2026): Do Not Travel to San Marcos
+#   and Huehuetenango departments, Zone 18 of Guatemala City and Villa
+#   Nueva (shown as approximate circles: no zone outlines in the data).
+# - UK FCDO (updated 16 Nov 2026): all but essential travel within 5 km of
+#   the Mexican border from the Pacific up to the Gracias a Dios crossing
+#   (cut off here at ~16.0 N), and to Santa Ana Huista, San Antonio Huista
+#   and La Democracia (Huehuetenango); 30-day state of emergency in Zacapa
+#   and Izabal.
+COLOR_US = "#b91c1c"
+COLOR_UK = "#7e22ce"
+COLOR_EMERGENCY = "#b45309"
+CITY_ZONES = [("Zone 18", (-90.462, 14.668)), ("Villa Nueva", (-90.588, 14.526))]
+UK_TOWNS = [("Santa Ana Huista", (-91.820, 15.680)),
+            ("San Antonio Huista", (-91.770, 15.650)),
+            ("La Democracia", (-91.890, 15.630))]
+GRACIAS_A_DIOS_LAT = 16.0
+_ADVISORY_CACHE = {}
+
+
+def _advisory_shapes():
+    if not _ADVISORY_CACHE:
+        provinces = gpd.read_file(
+            base.DATA_DIR / "ne_10m_admin_1_states_provinces.geojson",
+            bbox=(-93, 13, -88, 18.5))
+        provinces = provinces[provinces["adm0_a3"] == "GTM"]
+        countries = gpd.read_file(
+            base.DATA_DIR / "ne_10m_admin_0_countries.geojson",
+            bbox=(-95, 13, -87, 19))
+        guatemala = countries[countries["ADM0_A3"] == "GTM"].to_crs(32615)
+        mexico = countries[countries["ADM0_A3"] == "MEX"].to_crs(32615)
+        band = (mexico.geometry.union_all().buffer(5000)
+                .intersection(guatemala.geometry.union_all()))
+        band = gpd.GeoSeries([band], crs=32615).to_crs(4326).iloc[0]
+        band = band.intersection(box(-93, 13, -88, GRACIAS_A_DIOS_LAT))
+
+        def department(*names):
+            return provinces[provinces["name"].isin(names)] \
+                .geometry.union_all()
+        _ADVISORY_CACHE.update(
+            us=department("San Marcos", "Huehuetenango"),
+            us_names={name: department(name)
+                      for name in ("San Marcos", "Huehuetenango")},
+            uk_band=band,
+            emergency=department("Zacapa", "Izabal"),
+        )
+    return _ADVISORY_CACHE
+
+
+def _plot_shape(ax, geometry, **style):
+    if not geometry.is_empty:
+        gpd.GeoSeries([geometry]).plot(ax=ax, **style)
+
+
+def draw_advisories(ax, bounds, labels=True, fontsize=9,
+                    legend_loc="lower right", legend_anchor=None,
+                    city_radius=0.025, label_positions=None):
+    """Shade the areas official travel advice warns against. Labels sit
+    at label_positions[key] = (lon, lat) when given, else inside the zone."""
+    shapes = _advisory_shapes()
+    view = box(*bounds)
+    label_positions = label_positions or {}
+    visible = []
+
+    def label(key, geometry, text, color):
+        if not labels or geometry.is_empty or key in ("", None):
+            return
+        if label_positions.get(key) is False:
+            return
+        lon, lat = label_positions.get(
+            key, geometry.representative_point().coords[0])
+        ax.text(lon, lat, text, fontsize=fontsize, color=color,
+                fontweight="bold", ha="center", va="center", zorder=8.5,
+                linespacing=1.05, path_effects=halo(3))
+
+    us = shapes["us"].intersection(view)
+    if not us.is_empty:
+        _plot_shape(ax, us, facecolor=COLOR_US, alpha=0.10, zorder=3.6)
+        _plot_shape(ax, us, facecolor="none", edgecolor=COLOR_US,
+                    linewidth=1.4, hatch="///", zorder=3.65)
+        for name, geometry in shapes["us_names"].items():
+            part = geometry.intersection(view)
+            if part.area > 0.002:
+                label(name, part, f"{name.upper()} DEPT.\nUS: Do Not Travel",
+                      COLOR_US)
+        visible.append(Patch(facecolor="#fde2e2", edgecolor=COLOR_US,
+                             hatch="///", label="US: Do Not Travel"))
+    city_shown = False
+    for name, (lon, lat) in CITY_ZONES:
+        circle = Point(lon, lat).buffer(city_radius)
+        if circle.intersects(view):
+            city_shown = True
+            _plot_shape(ax, circle, facecolor=COLOR_US, alpha=0.15,
+                        zorder=3.6)
+            _plot_shape(ax, circle, facecolor="none", edgecolor=COLOR_US,
+                        linewidth=1.2, hatch="///", zorder=3.65)
+            label(name, circle, name, COLOR_US)
+    if city_shown and not visible:
+        visible.append(Patch(facecolor="#fde2e2", edgecolor=COLOR_US,
+                             hatch="///", label="US: Do Not Travel"))
+    band = shapes["uk_band"].intersection(view)
+    if not band.is_empty:
+        _plot_shape(ax, band, facecolor=COLOR_UK, alpha=0.18, zorder=3.7)
+        _plot_shape(ax, band, facecolor="none", edgecolor=COLOR_UK,
+                    linewidth=1.0, hatch="\\\\", zorder=3.75)
+        label("uk_band", band, "UK: 5 km border strip", COLOR_UK)
+        visible.append(Patch(facecolor="#ead5f7", edgecolor=COLOR_UK,
+                             hatch="\\\\",
+                             label="UK: all but essential travel"))
+    towns = [(n, p) for n, p in UK_TOWNS if view.contains(Point(p))]
+    for name, (lon, lat) in towns:
+        ax.plot(lon, lat, marker="X", markersize=8, color=COLOR_UK,
+                markeredgecolor="white", zorder=8.4, linestyle="none")
+    if towns:
+        label("uk_towns", Point(towns[0][1]), "UK: the Huista towns",
+              COLOR_UK)
+    emergency = shapes["emergency"].intersection(view)
+    if not emergency.is_empty:
+        _plot_shape(ax, emergency, facecolor=COLOR_EMERGENCY, alpha=0.07,
+                    zorder=3.55)
+        _plot_shape(ax, emergency, facecolor="none",
+                    edgecolor=COLOR_EMERGENCY, linewidth=1.6,
+                    linestyle=(0, (4, 2)), zorder=3.66)
+        label("emergency", emergency,
+              "State of emergency\n(Zacapa & Izabal, Nov 2026)",
+              COLOR_EMERGENCY)
+        visible.append(Patch(facecolor="#fdf0dd", edgecolor=COLOR_EMERGENCY,
+                             linestyle="--",
+                             label="State of emergency (30 days\n"
+                                   "from Nov 2026)"))
+    if visible and legend_loc:
+        legend = Legend(ax, visible, [h.get_label() for h in visible],
+                        loc=legend_loc, bbox_to_anchor=legend_anchor,
+                        fontsize=fontsize - 0.5, frameon=True,
+                        framealpha=0.92, edgecolor="#999",
+                        title="Travel advice (Dec 2026)",
+                        title_fontsize=fontsize)
+        legend.set_zorder(14)
+        ax.add_artist(legend)
+    return visible
+
 
 def routed(names):
     key = tuple(names)
@@ -96,14 +243,94 @@ def draw_trek(ax, line_width=3.2):
             zorder=6.6)
 
 
+# Where legs of different colours run along the same road, the shared
+# stretch is drawn as a dashed line cycling through all their colours.
+SHARED_TOLERANCE = 0.004   # degrees (~400 m): closer than this = same road
+SHARED_MIN_LENGTH = 0.03   # degrees: shorter overlaps are just crossings
+RESAMPLE_STEP = 0.002      # degrees between resampled points
+
+
+def _resample(line, step=RESAMPLE_STEP):
+    points = [line[0]]
+    for start, end in zip(line[:-1], line[1:]):
+        count = max(1, int(np.hypot(*(end - start)) / step))
+        for k in range(1, count + 1):
+            points.append(start + (end - start) * k / count)
+    return np.array(points)
+
+
+def _runs(labels):
+    """Split indices 0..n-1 into runs of equal consecutive labels."""
+    runs, begin = [], 0
+    for index in range(1, len(labels) + 1):
+        if index == len(labels) or labels[index] != labels[begin]:
+            runs.append((begin, index - 1, labels[begin]))
+            begin = index
+    return runs
+
+
+def _shared_runs():
+    """For every route leg: a list of (points, colours) runs, where
+    colours is the ordered tuple of segment colours sharing that stretch.
+    A shared stretch is kept only on the first leg that has it."""
+    legs = [(segment, _resample(routed(names)))
+            for segment, names in ROUTE_LEGS]
+    order = list(SEGMENT_COLORS)
+    trees = [cKDTree(points) for _, points in legs]
+    result = []
+    for index, (segment, points) in enumerate(legs):
+        sharers = [{index} for _ in points]
+        for other, (other_segment, _) in enumerate(legs):
+            if other == index or other_segment == segment:
+                continue
+            distances, _ = trees[other].query(points)
+            for k in np.nonzero(distances < SHARED_TOLERANCE)[0]:
+                sharers[k].add(other)
+        labels = [frozenset(group) for group in sharers]
+        # drop overlaps too short to be a shared road
+        cleaned = list(labels)
+        for begin, end, label in _runs(labels):
+            length = np.hypot(*np.diff(points[begin:end + 1], axis=0).T).sum()
+            if len(label) > 1 and length < SHARED_MIN_LENGTH:
+                for k in range(begin, end + 1):
+                    cleaned[k] = frozenset({index})
+        runs = []
+        for begin, end, label in _runs(cleaned):
+            if min(label) != index:
+                continue  # drawn already by an earlier leg
+            colours = sorted({legs[i][0] for i in label}, key=order.index)
+            runs.append((points[max(begin - 1, 0):end + 1], colours))
+        result.append(runs)
+    return result
+
+
+_SHARED_CACHE = []
+
+
 def draw_routes(ax, line_width=3.2, side_trips=True, tour=True):
+    if not _SHARED_CACHE:
+        _SHARED_CACHE.append(_shared_runs())
     for segment, names in ROUTE_LEGS:
         line = routed(names)
         ax.plot(line[:, 0], line[:, 1], color="white",
                 linewidth=line_width + 2.4, solid_capstyle="round",
                 zorder=6)
-        ax.plot(line[:, 0], line[:, 1], color=SEGMENT_COLORS[segment],
-                linewidth=line_width, solid_capstyle="round", zorder=6.5)
+    dash = 2.2  # in line widths: matplotlib scales dash patterns by width
+    for runs in _SHARED_CACHE[0]:
+        for points, colours in runs:
+            if len(colours) == 1:
+                ax.plot(points[:, 0], points[:, 1],
+                        color=SEGMENT_COLORS[colours[0]],
+                        linewidth=line_width, solid_capstyle="round",
+                        zorder=6.5)
+                continue
+            gap = dash * (len(colours) - 1)
+            for k, segment in enumerate(colours):
+                ax.plot(points[:, 0], points[:, 1],
+                        color=SEGMENT_COLORS[segment], linewidth=line_width,
+                        linestyle=(k * dash, (dash, gap)),
+                        solid_capstyle="butt", dash_capstyle="butt",
+                        zorder=6.52)
     if tour:
         for names in TOUR_LEGS:
             line = routed(names)
@@ -132,6 +359,13 @@ def overview_map():
     layers = load_layers(bounds)
     fig, ax = plt.subplots(figsize=(11, 11.6), dpi=200)
     base_map(ax, bounds, layers, relief_alpha=0.55, detail_rivers=True)
+    draw_advisories(ax, bounds, fontsize=8, legend_loc="upper right",
+                    legend_anchor=(0.99, 0.76), city_radius=0.03,
+                    label_positions={"San Marcos": (-92.02, 14.86),
+                                     "Huehuetenango": (-91.62, 15.88),
+                                     "uk_band": False, "Zone 18": False,
+                                     "Villa Nueva": False,
+                                     "emergency": (-88.75, 15.30)})
     draw_routes(ax, line_width=3.0)
     draw_volcanoes(ax, names={"Acatenango\n3,976 m"},
                    offsets={"Acatenango\n3,976 m": (-0.03, -0.03, "right")})
@@ -249,6 +483,10 @@ def highlands_map():
     layers = load_layers(bounds)
     fig, ax = plt.subplots(figsize=(13, 7.6), dpi=200)
     base_map(ax, bounds, layers, relief_alpha=0.35)
+    draw_advisories(ax, bounds, fontsize=8.5, legend_loc="upper right",
+                    legend_anchor=(0.995, 0.70), city_radius=0.022,
+                    label_positions={"San Marcos": (-91.90, 14.98),
+                                     "Zone 18": (-90.52, 14.715)})
     draw_routes(ax, line_width=3.4, tour=False)
     draw_volcanoes(ax, offsets={
         "Acatenango\n3,976 m": (-0.018, 0.035, "right"),
@@ -324,6 +562,12 @@ def north_map():
     layers = load_layers(bounds)
     fig, ax = plt.subplots(figsize=(10, 11.2), dpi=200)
     base_map(ax, bounds, layers, relief_alpha=0.45)
+    draw_advisories(ax, bounds, fontsize=8.5, legend_loc="upper right",
+                    legend_anchor=(0.995, 0.72), city_radius=0.03,
+                    label_positions={"Zone 18": False,
+                                     "Villa Nueva": False,
+                                     "Huehuetenango": False,
+                                     "emergency": (-89.45, 15.27)})
     draw_routes(ax, line_width=3.4)
     entries = [
         ("GUA", "GUA airport\n✈ 31 Dec 02:30", "airport",
@@ -392,6 +636,9 @@ def antigua_map():
     layers = load_layers(bounds)
     fig, ax = plt.subplots(figsize=(11, 8.4), dpi=200)
     base_map(ax, bounds, layers, relief_alpha=0.45, contours=(100, 500))
+    draw_advisories(ax, bounds, fontsize=9, legend_loc="lower right",
+                    legend_anchor=(0.995, 0.08), city_radius=0.02,
+                    label_positions={"Zone 18": False})
     draw_routes(ax, line_width=3.4, side_trips=False, tour=False)
     trail = catmull_rom([coordinates("Antigua"),
                          coordinates("La Soledad (Acatenango trailhead)"),
@@ -421,7 +668,7 @@ def antigua_map():
         ("Antigua", "13–14 & 16 Dec · Antigua, all on foot", (0.13, 0.10)),
         ("Acatenango\n3,976 m", "15–16 Dec · overnight hike with the\n"
          "operator's transport, camp ~3,600 m", (-0.02, 0.135)),
-        ("Chimaltenango", "17 Dec · shuttle to the lake", (0.13, -0.035)),
+        ("Chimaltenango", "17 Dec · shuttle to Xela", (0.13, -0.035)),
     ):
         lon, lat = coordinates(name)
         day_badge(ax, lon, lat, text, "#9a3412", dx=dx, dy=dy, size=9)
@@ -530,18 +777,10 @@ def xela_map():
     layers = load_layers(bounds)
     fig, ax = plt.subplots(figsize=(11, 7.8), dpi=200)
     base_map(ax, bounds, layers, relief_alpha=0.4, contours=(100, 500))
-    departments = gpd.read_file(
-        base.DATA_DIR / "ne_10m_admin_1_states_provinces.geojson",
-        bbox=(bounds[0] - 1, bounds[1] - 1, bounds[2] + 1, bounds[3] + 1))
-    san_marcos = departments[(departments["adm0_a3"] == "GTM")
-                             & (departments["name"] == "San Marcos")]
-    san_marcos.plot(ax=ax, facecolor="#dc2626", alpha=0.10,
-                    edgecolor="#b91c1c", linewidth=1.6, hatch="///",
-                    zorder=3.6)
-    ax.text(-92.03, 14.80,
-            "SAN MARCOS DEPT.\nUS advisory (Mar 2026):\nLevel 4 · Do Not Travel",
-            fontsize=9.5, color="#991b1b", fontweight="bold", ha="center",
-            zorder=8, path_effects=halo(3))
+    draw_advisories(ax, bounds, fontsize=9, legend_loc="lower left",
+                    legend_anchor=(0.01, 0.10),
+                    label_positions={"San Marcos": (-92.0, 14.80),
+                                     "uk_band": (-92.02, 15.10)})
     draw_routes(ax, line_width=3.4, tour=False)
     draw_volcanoes(ax, names={"Santa María\n3,772 m",
                               "Chicabal\n2,712 m"}, fontsize=9.5,
@@ -579,8 +818,8 @@ def xela_map():
             kind="traffic", dx=-0.16, dy=0.08, ha="center")
     caution_legend(ax, loc="upper right", anchor=(0.995, 0.86))
     title_box(ax, "Around Xela · 17–19 December",
-              "Hatched area: San Marcos Department (US Level 4); the plan "
-              "stays east of it")
+              "Hatched: areas official travel advice warns against; the "
+              "plan stays east of them")
     scale_bar(ax, bounds, 10, position=(0.04, 0.035))
     north_arrow(ax, position=(0.97, 0.97))
     credits(ax)
@@ -641,6 +880,9 @@ def izabal_map():
     layers = load_layers(bounds)
     fig, ax = plt.subplots(figsize=(11, 7.4), dpi=200)
     base_map(ax, bounds, layers, relief_alpha=0.3, contours=(50, 250))
+    draw_advisories(ax, bounds, fontsize=9, legend_loc="upper left",
+                    legend_anchor=(0.01, 0.86),
+                    label_positions={"emergency": False})
     draw_routes(ax, line_width=3.6, tour=False)
     for name, label, kind, (dx, dy, ha) in (
         ("Río Dulce", "Río Dulce town\n(shuttle & Litegua stop)", "swim",
@@ -674,7 +916,8 @@ def izabal_map():
     ax.text(-89.25, 15.50, "Lake Izabal", fontsize=11, color="#1e5a85",
             style="italic", ha="center", zorder=8, path_effects=halo(2))
     title_box(ax, "Río Dulce & Lake Izabal · 29–30 December",
-              "Where Guatemala's biggest lake drains to the Caribbean")
+              "Where Guatemala's biggest lake drains to the Caribbean. All "
+              "of it is in Izabal (state of emergency, Nov 2026)")
     scale_bar(ax, bounds, 10, position=(0.04, 0.035))
     north_arrow(ax, position=(0.96, 0.86))
     credits(ax)

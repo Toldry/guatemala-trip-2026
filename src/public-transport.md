@@ -1,7 +1,7 @@
 # Guatemala by shuttle, bus and boat · 13–31 December 2026
 ### Two hikers, no car, lots of swimming
 
-> **Version 3.0.0, 2 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
+> **Version 3.1.0, 2 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
 > Photos load from Wikimedia Commons; once you've opened the guide online, they're saved for [offline use](#keep-the-guide-on-your-phones-offline).
 > 📅 [Add the trip to your calendar](#16-add-the-trip-to-your-calendar).
 
@@ -803,6 +803,7 @@ Search all: [Booking.com: Río Dulce hotels](https://www.booking.com/pool/city/g
 > - 💵 **Pay on the spot, in cash:** Finca El Paraíso, about Q15–Q20 (€1.8–€2.4) each; it closes at 17:00. The El Estor colectivo, ~Q15 (€1.8) each way ([§1.4](#14-booking-checklist)). Top up your cash in Flores on the 27th; I'm about 80 % sure Río Dulce town has bank ATMs, but don't rely on it ([§3.1](#31-getting-by-in-guatemala)).
 > - 🏊 **Swimming:** El Paraíso hot waterfall (29 Dec) and your lodge's dock or pool (29–30 Dec); see [§3.6](#36-swimming-spots-on-the-route).
 > - 🌙 **After dark:** stay at your lodge; the town strip under the bridge isn't somewhere to wander. In **Guatemala City** on the evening of the 30th, stay inside venues or cars in Zones 9, 10 and 13, and avoid Zone 18, Zone 3 and Villa Nueva entirely; your route never goes there ([§3.2](#32-what-to-avoid), [§3.4](#34-safety--where-to-be-careful-at-night)).
+> - 🛑 **State of emergency:** Izabal (and Zacapa, on the road back) were under a 30-day state of emergency from mid-November 2026. Check whether it's still on before the 29th, and carry your passports for checkpoints ([§3.5](#35-road-blockades-and-the-holidays)).
 > - 🦟 **Mosquitoes:** still dengue country; use repellent by day ([§3.3](#33-health)).
 
 ---
@@ -901,6 +902,12 @@ Brand names vary by country; the generic (active-ingredient) name is the one to 
 
 Guatemala has high violent-crime rates overall, but most of it is gang-related and concentrated in parts of Guatemala City and some border areas. The tourist route is generally safe **by day**. At night, it depends on the place:
 
+> 🗺️ **Areas official advice warns against** are shaded on every map (checked 2 Dec 2026). **Your route stays out of all of them.**
+>
+> - **US State Department, "Do Not Travel"** (Guatemala is Level 3 overall, advisory of March 2026): **San Marcos and Huehuetenango departments**, **Zone 18** of Guatemala City and the city of **Villa Nueva**. Search results disagree on whether Huehuetenango is still Level 4, and the maps show Zone 18 and Villa Nueva as rough circles. The State Department page refused automated access, so check it yourselves: https://travel.state.gov/en/international-travel/travel-advisories/guatemala.html
+> - **UK FCDO, "all but essential travel"** (updated 16 Nov 2026): a **5 km strip along the Mexican border** from the Pacific up to the Gracias a Dios crossing, and the towns of **Santa Ana Huista, San Antonio Huista and La Democracia** (Huehuetenango). The maps cut the strip off at about 16° N, which is my estimate of where Gracias a Dios is: https://www.gov.uk/foreign-travel-advice/guatemala
+> - **State of emergency in Zacapa and Izabal**, 30 days, reported by the FCDO on 16 Nov 2026. Río Dulce (29–30 Dec) is in Izabal: see [§3.5](#35-road-blockades-and-the-holidays).
+
 | Place | After dark | Notes |
 |---|---|---|
 | **Antigua** centre ([§2.1](#21-antigua--acatenango-1317-dec)) | 🟢 Early evening is fine on busy, lit streets | Police say most muggings happen **22:00–03:00**. After 22:00, take a tuk-tuk or Uber, even for short trips. Tourist police patrol Cerro de la Cruz by day only. |
@@ -922,6 +929,7 @@ Guatemala has high violent-crime rates overall, but most of it is gang-related a
 ### 3.5 Road blockades and the holidays
 
 - **Road blockades** (*bloqueos*) by protesters or communities can stop traffic for hours. Ask your shuttle operator or hotel the evening before each long leg, or search "bloqueos" with the route name. The UK FCDO has noted a state of emergency in **Nahualá and Santa Catarina Ixtahuacán (Sololá)**, a long-running land dispute next to the **CA-1 highway your shuttle uses on 17 Dec ([§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec))**, and close to the hills the trek crosses on 19–21 Dec: ask the guides at the briefing. If a shuttle is held up, the driver usually waits it out or takes a detour; stay on board.
+- **State of emergency in Zacapa and Izabal:** the government declared a 30-day state of emergency there, which the UK FCDO reported on 16 Nov 2026. It isn't advice against travel, but "restrictions on movement, public gatherings and demonstrations may be imposed". Río Dulce and Finca El Paraíso (29–30 Dec), and the CA-9 back to the capital, are inside it. Thirty days from mid-November would end it around mid-December, but such orders are often extended, so check the FCDO page again a few days before the 29th. If it's still on, expect police checkpoints (carry your passports) and possible curfews ([FCDO](https://www.gov.uk/foreign-travel-advice/guatemala)).
 - **Holidays:** expect fewer departures and busy roads on 24–25 Dec and 31 Dec, and full buses from Christmas to the first week of January. The [timetable table](#shuttle-timetables-and-the-holidays) says how each leg may be affected.
 - **Delays:** shuttles leave late and arrive later; every leg in the plan leaves a margin before dark and before the next booking. If a once-a-day shuttle is cancelled, the fallbacks are the [private drivers](#hiring-a-private-driver-for-some-legs) and, for 24 Dec, the night shuttle the evening before.
 - **Speed bumps and winding roads** (*túmulos*, *curvas*) make every leg slower than the distance suggests, and the roads to the lake and to Lanquín are steep and twisting: see the motion-sickness note in [§3.3](#suggested-medicine-kit-for-two-people).
@@ -978,6 +986,7 @@ Naturist-specific sites such as [Naturist BnB](https://naturistbnb.com) list few
 
 Versions follow [semantic versioning](https://semver.org): the **first number** changes when the plan or the shape of the guide changes, the **second** when content is added, the **third** for corrections and clarifications.
 
+- **3.1.0** · Every map now shades the areas official travel advice warns against (US "Do Not Travel", UK "all but essential travel"), plus the state of emergency in Zacapa and Izabal. Stretches where two routes share a road are drawn as dashes alternating their colours. New note on the state of emergency for Río Dulce.
 - **3.0.0** · Rebuilt around the booked **Quetzaltrekkers trek from Xela to Lake Atitlán (19–21 Dec)**: Antigua → Xela on the 17th, an easy day and the trek briefing on the 18th, three days on foot to San Pedro, three lake nights in San Juan (21–23 Dec), then straight from the lake to Lanquín on Christmas Eve, with three nights there. Tajumulco and the Cobán night are gone. New calendar feed, maps, altitude chart, costs and booking checklist.
 - **2.0.0** · A complete guide on its own: what each place is, operators, prices, booking checklist, trip costs, health, safety, swimming, cycling and naturism are all here, written for travel by shuttle and bus. New maps and altitude chart for this route (Flores instead of El Remate and Yaxhá, no Chichicastenango), and the guide works offline from its own home-screen icon.
 - **1.2.0** · Every shuttle's daily timetable, and how the Christmas holidays may affect it.
