@@ -1,7 +1,7 @@
 # Guatemala by shuttle, bus and boat · 13–31 December 2026
 ### Two hikers, no car, lots of swimming
 
-> **Version 3.1.2, 2 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
+> **Version 3.2.0, 2 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
 > Photos load from Wikimedia Commons; once you've opened the guide online, they're saved for [offline use](#keep-the-guide-on-your-phones-offline).
 > 📅 [Add the trip to your calendar](#16-add-the-trip-to-your-calendar).
 
@@ -131,7 +131,7 @@ From the most comfortable to the cheapest:
 
 **🚕 Taxis and Uber.** [Uber](https://www.uber.com/gt/en/) works in Guatemala City and Antigua (~Q320 (€38) from the airport to Antigua, May 2026), and I'm about 60 % sure it also works in Xela; inDrive is a common alternative. In Guatemala City, use Uber or the official airport taxi desk, never a taxi hailed on the street. Elsewhere, ask your hotel to call a taxi they know, and agree the fare first. Taxis are how you get to a trailhead or a hot spring when no bus fits, at very roughly Q150–Q400 (€18–€47) for a return trip with waiting time (my estimate).
 
-**⛵ Boats, 🛻 pickups and ✈ flights.** *Lanchas* (public boats) link the villages on Lake Atitlán and the lodges on the Río Dulce. Pickup trucks with benches in the back carry people up the last rough kilometres to Semuc Champey. TAG and Avianca fly Guatemala City ↔ Flores in about an hour, from about US$70–110 (≈ Q535–Q840, €63–€100) one way ([Kayak: FRS–GUA fares](https://www.kayak.co.uk/flight-routes/Flores-Santa-Elena-FRS/Guatemala-City-La-Aurora-GUA)); see the [shortcut on 29 Dec](#a-shortcut-fly-from-flores-and-skip-río-dulce).
+**⛵ Boats, 🛻 pickups and ✈ flights.** *Lanchas* (public boats) link the villages on Lake Atitlán and the lodges on the Río Dulce. A public lancha stops at every village dock on its way, so a crossing can take much longer than the distance suggests; a private boat costs about four times as much but goes straight there in 20–30 minutes (Lonely Planet). If you want a life jacket and the boat has none, wait for the next one. Pickup trucks with benches in the back carry people up the last rough kilometres to Semuc Champey. TAG and Avianca fly Guatemala City ↔ Flores in about an hour, from about US$70–110 (≈ Q535–Q840, €63–€100) one way ([Kayak: FRS–GUA fares](https://www.kayak.co.uk/flight-routes/Flores-Santa-Elena-FRS/Guatemala-City-La-Aurora-GUA)); see the [shortcut on 29 Dec](#a-shortcut-fly-from-flores-and-skip-río-dulce).
 
 **Four habits that make it work:**
 - **Travel by day where you can.** Sunset is ~17:30–17:50. Three legs arrive after dark, all door to door: the 13 Dec arrival (a pre-booked private transfer), the 14:00 shuttle to Xela on the 17th (Option 2, just after dusk), and the long 24 Dec shuttle to Lanquín (Option 1).
@@ -188,7 +188,7 @@ The daily departures each operator lists, for every shuttle on this route. **Non
 **Pay on the spot, in cash (Spanish helps):**
 
 - Xela and the trek ([§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec)): the trek balance if you haven't paid online; gear deposit Q100 (€12, returned); bag drop Q110 (€13) per bag; poles Q20 (€2.4) each; Laguna Chicabal Q20 (€2.4); Fuentes Georginas Q60 (€7.1) if you go by bus (the shuttle includes it)
-- Lake Atitlán ([§2.3](#23-lake-atitlán-2124-dec)): lanchas Q20–Q35 (€2.4–€4.2) each per ride; kayak (optional, 22 Dec) about US$10–20 (≈ Q76–Q153, €9.1–€18) an hour; zipline at the Reserva Natural Atitlán (optional, 22 Dec) Q310–Q450 (€37–€53) each, entry included; Cerro Tzankujil Q20 (€2.4); Mirador Kaqasiiwaan Q20–Q30 (€2.4–€3.6); San Pedro volcano (optional, 23 Dec) Q100 (€12) each + guide Q150–Q200 (€18–€24); Indian Nose (optional) Q25–Q50 (€3.0–€5.9) each + guide Q50–Q100 (€5.9–€12)
+- Lake Atitlán ([§2.3](#23-lake-atitlán-2124-dec)): lanchas Q20–Q35 (€2.4–€4.2) each per ride; kayak (optional, 22 Dec) about US$10–20 (≈ Q76–Q153, €9.1–€18) an hour; zipline at the Reserva Natural Atitlán (optional, 22 Dec) Q310–Q450 (€37–€53) each, entry included; Cerro Tzankujil Q20 (€2.4); Mirador Kaqasiiwaan Q20–Q30 (€2.4–€3.6); San Pedro volcano (optional, 23 Dec) Q100 (€12) each + guide Q150–Q200 (€18–€24); Rostro Maya (optional) Q25–Q50 (€3.0–€5.9) each + guide Q50–Q100 (€5.9–€12)
 - Lanquín ([§2.4](#24-lanquín--semuc-champey-2427-dec)): tubing ~Q65–Q100 (€7.7–€12); Grutas de Lanquín Q30 (€3.6); Semuc Champey Q110 (€13); K'anba cave Q100 (€12)
 - Petén ([§2.5](#25-flores--tikal-2729-dec)): Tikal guide Q150–Q300 (€18–€36) per group if you go without a tour; Yaxhá entry Q80 (€9.5)
 - Río Dulce ([§2.6](#26-río-dulce--back-to-the-airport-2931-dec)): Finca El Paraíso Q15–Q20 (€1.8–€2.4)
@@ -336,7 +336,7 @@ The ride is about 40 km and an hour at that time of night: west out of Guatemala
 - **09:00–12:00** 🚲 Guided bike ride with Old Town Outfitters, from their shop at 7a Calle Poniente 23.
 - **12:00–13:30** Lunch.
 - **13:30–16:30** 🚶 Free: wander Antigua's centre (Arco de Santa Catalina, La Merced, the market). Pick up any gear you're renting for Acatenango.
-- **16:30–17:45** ⛰ Cerro de la Cruz viewpoint for the late-afternoon light (sunset ~17:35).
+- **16:15–17:30** ⛰ Cerro de la Cruz viewpoint for the late-afternoon light (sunset ~17:35); be back down by dusk.
 - **Evening:** dinner in Antigua, pack a small bag for Acatenango and leave the big bags with the hotel. After 22:00, take a tuk-tuk even for short distances.
 
 **Morning: an easy guided ride from Antigua** with [Old Town Outfitters](https://adventureguatemala.com) (bike, helmet and water included). Two rides suit you; both are rated for mixed abilities and avoid the technical trails:
@@ -348,7 +348,7 @@ The ride is about 40 km and an hour at that time of night: west out of Guatemala
 
 Skip their *Cielo Grande* and *Double Down* rides: those are expert singletrack descents. Keep the ride to the morning, because Acatenango starts the next day.
 
-**Afternoon:** walk the [Arco de Santa Catalina](https://en.wikipedia.org/wiki/Arco_de_Santa_Catalina), [La Merced](https://www.google.com/maps/search/?api=1&query=Iglesia+de+La+Merced+Antigua+Guatemala) and the market, then climb **[Cerro de la Cruz](https://www.google.com/maps/search/?api=1&query=Cerro+de+la+Cruz+Antigua+Guatemala)** (about 20 minutes up) in the late afternoon for the classic view over the town to Volcán de Agua. Sort out any gear you'll rent for Acatenango. You start acclimatising here at 1,530 m, so don't overdo it.
+**Afternoon:** walk the [Arco de Santa Catalina](https://en.wikipedia.org/wiki/Arco_de_Santa_Catalina), [La Merced](https://www.google.com/maps/search/?api=1&query=Iglesia+de+La+Merced+Antigua+Guatemala) and the market, then climb **[Cerro de la Cruz](https://www.google.com/maps/search/?api=1&query=Cerro+de+la+Cruz+Antigua+Guatemala)** (about 20 minutes up) in the late afternoon for the classic view over the town to Volcán de Agua. The guidebook rates the morning light as even better, and warns that the hill is isolated when few people are up there, so go while others are about, ask your hotel whether it's currently considered safe, and come down before dark. Sort out any gear you'll rent for Acatenango. You start acclimatising here at 1,530 m, so don't overdo it.
 
 #### Tue 15 Dec — Acatenango, day 1: hike up to camp ⛰️
 **The day's plan**
@@ -357,7 +357,7 @@ Skip their *Cielo Grande* and *Double Down* rides: those are expert singletrack 
 - **~09:00–15:00** ⛰ Hike about 1,500 m up to the camp at ~3,600 m (5–7 h with breaks).
 - **15:00–17:30** Choose one:
   - **Option 1:** rest at camp and take in the view of Fuego.
-  - **Option 2:** ⛰ the Fuego ridge add-on, if you booked it and still have legs.
+  - **Option 2:** ⛰ the Fuego ridge add-on, if you booked it and still have legs. **Read the warning below first.**
 - **Evening at camp:** dinner from the operator, then watch Fuego erupt in the dark. Early night; the summit start is around 04:00.
 
 ![Volcán de Fuego, Acatenango and Agua seen from Pacaya](https://commons.wikimedia.org/wiki/Special:FilePath/View_from_Volcano_Pacaya%2C_Guatemala.jpg?width=1280)
@@ -367,6 +367,8 @@ Skip their *Cielo Grande* and *Double Down* rides: those are expert singletrack 
 **[Fuego](https://en.wikipedia.org/wiki/Volcán_de_Fuego)**, one of the world's most active volcanoes. At night it throws lava every few minutes. Before dawn you summit [Acatenango](https://en.wikipedia.org/wiki/Acatenango) (3,976 m). It's hard and cold: bring a down jacket, hat and gloves, or rent them from your operator. Every operator collects you in Antigua and brings you back, so you need no transport of your own.
 
 > ⚠️ **Check the status a week before.** All climbing was suspended in early August 2026 after a big Fuego eruption, then reopened on 7 August. Official alerts: [INSIVUMEH (national volcano institute)](https://insivumeh.gob.gt)
+
+> ⚠️ **The Fuego ridge add-on is riskier than operators let on.** Lonely Planet's *Guatemala* (8th edition) tells hikers to turn it down: the ridge is within reach of Fuego's volcanic bombs, some as big as a small car, and the book says the area isn't approved for visitors. You see the same eruptions from the Acatenango camp. I'd skip the add-on (Option 1); if your booking includes it, ask the operator whether you can drop it.
 
 ##### Acatenango operators
 **You've booked the tour**, so this table is for reference. All of these depart from Antigua with transport, gear, meals and park fees.
@@ -389,8 +391,8 @@ Side-by-side comparison: [Thoroughly Travel: 12 Acatenango operators compared](h
 - **~04:00–06:30** ⛰ Walk up from camp to the summit of Acatenango (3,976 m) for sunrise over Fuego, Agua and the clouds.
 - **~06:30–08:00** Back to camp, breakfast, pack up.
 - **~08:00–13:00** ⛰ Descend to the trailhead (the knees take the strain) and the operator's ride back to Antigua.
-- **13:00–17:00** 🛌 Free: back at the hotel in Antigua. Shower, nap, lunch, nothing planned. If you feel like it, an unhurried stroll and a coffee in the centre.
-- **17:00–18:00** 💵 **Withdraw some cash** at an Antigua bank ATM (Xela has ATMs too), and confirm tomorrow's shuttle pickup to Xela with the agency.
+- **13:00–16:00** 🛌 Free: back at the hotel in Antigua. Shower, nap, lunch, nothing planned. If you feel like it, an unhurried stroll and a coffee in the centre.
+- **16:00–17:00** 💵 **Withdraw some cash** from an ATM inside a bank, supermarket or shopping centre (banks close at about 17:00 on weekdays; Xela has ATMs too), and confirm tomorrow's shuttle pickup to Xela with the agency.
 - **Evening:** an easy dinner in Antigua, early night.
 
 > **📋 Practical notes for this stop**
@@ -401,6 +403,7 @@ Side-by-side comparison: [Thoroughly Travel: 12 Acatenango operators compared](h
 > - 💵 **Cash:** Antigua has plenty of bank ATMs, and so does Xela, where you draw the cash for the trek and the lake ([§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec), [§3.1](#31-getting-by-in-guatemala)).
 > - 🚲 **Bike ride, 14 Dec morning:** Old Town Outfitters, US$56–85 (€51–€77) per person; book 1–2 weeks ahead ([§1.4](#14-booking-checklist), [§3.7](#37-cycling)).
 > - 💁 **Tip** your Acatenango guide about Q50–Q100 (€5.9–€12) per person per day ([§3.1](#31-getting-by-in-guatemala)).
+> - 🍽 **Guidebook picks:** Casa de las Sopas (soups, cheap), El Viejo Café (central café), El Garden Antigua (plenty of vegetarian and vegan dishes) and Romeo y Julieta (Italian, a treat). For souvenirs, the **Nim Po't** warehouse near the Arco has textiles sorted by region. The Tropicana Hostel is a party hostel: fine for a drink, not for sleep before Acatenango.
 > - 🌙 **After dark:** the centre is fine in the early evening on busy, lit streets. After 22:00, take a tuk-tuk or Uber even for short trips. Climb Cerro de la Cruz by day only, when the tourist police patrol it ([§3.4](#34-safety--where-to-be-careful-at-night)).
 > - ⛰️ **Altitude:** Acatenango is the trip's biggest jump, from sleeping at 1,530 m to ~3,600 m, so mild symptoms are likely at camp ([§3.3](#altitude-sickness-the-real-risk-on-this-trip)).
 > - 🏊 **Swimming:** none at this stop; the first warm water is the hot springs near Xela on the 18th (optional), and the first lake swim is on the 21st.
@@ -428,7 +431,7 @@ Side-by-side comparison: [Thoroughly Travel: 12 Acatenango operators compared](h
 - **After arriving:** check in, lunch (Option 1) or dinner (Option 2), and a first walk round Parque Centro América.
 - **Evening:** dinner in the centre; taxi back after ~21:00.
 
-The shuttle takes the CA-1 west across the highlands, past Chimaltenango, Los Encuentros and Nahualá, to Cuatro Caminos and down into Xela (~4 h). Book a Xela hotel near Parque Centro América, a few blocks from the Quetzaltrekkers office.
+The shuttle takes the CA-1 west across the highlands, past Chimaltenango, Los Encuentros and Nahualá, to Cuatro Caminos and down into Xela (~4 h). Book a Xela hotel near Parque Centro América, a few blocks from the Quetzaltrekkers office. Unlike most towns on the route, Xela has few tuk-tuks, so get about by taxi (your hotel can call one).
 
 #### Fri 18 Dec — an easy day in Xela, and the trek briefing at 18:00
 **The day's plan**
@@ -449,7 +452,7 @@ The shuttle takes the CA-1 west across the highlands, past Chimaltenango, Los En
 
 **At the meeting** (from the trek page): you pay any balance **in quetzales, cash** (cards carry a 3 % surcharge), leave a **Q100 deposit** for borrowed gear (sleeping bag, mat, backpack and more are lent free), rent **trekking poles** at Q20 each or Q40 a pair, and collect your share of the communal gear and food. **Book the bag drop here**: Q110 (€13) per bag takes your big bags from the Xela office to Restaurante El Fondeadero in San Pedro La Laguna, where they arrive **between 14:00 and 15:00 on the 21st**. Otherwise the office stores them in a locked room, which only helps if you come back to Xela, and you won't.
 
-**Ask at the meeting:** whether the route passes near **Nahualá or Santa Catarina Ixtahuacán**, where a long-running land dispute has led to states of emergency ([§3.5](#35-road-blockades-and-the-holidays)), and whether day 3's sunrise viewpoint is Indian Nose (if not, you could add it on the 23rd).
+**Ask at the meeting:** whether the route passes near **Nahualá or Santa Catarina Ixtahuacán**, where a long-running land dispute has led to states of emergency ([§3.5](#35-road-blockades-and-the-holidays)), and whether day 3's sunrise viewpoint is the Rostro Maya (if not, you could add it on the 23rd).
 
 #### Sat 19 Dec — the trek, day 1: leave Xela on foot ⛰️
 **The day's plan**
@@ -499,6 +502,7 @@ The shuttle takes the CA-1 west across the highlands, past Chimaltenango, Los En
 > -   - Chicken buses: Q5–Q15 (€0.6–€1.8) each, in small notes
 > - 💁 **Tip** the volunteer guides at the end, about Q50–Q100 (€5.9–€12) per person per day ([§3.1](#31-getting-by-in-guatemala)).
 > - 🏊 **Swimming:** the hot springs (18 Dec, Option 2), the temascal on the trek, and the lake on the afternoon of the 21st. **No swimming in Laguna Chicabal**, which is sacred ([§3.6](#36-swimming-spots-on-the-route)).
+> - 🍽 **Guidebook picks:** Baviera Café near the park (breakfast, lunch, good espresso), Xelapan (a local bakery chain that opens early and closes late: trek snacks) and Restaurante Tertulianos (Italian, for a proper dinner). To sleep: Mucha Arte Hostal or Lar Antiqua (mid-range, with courtyards), or Hotel Pensión Bonifaz on the park (high-end, with a pool).
 > - 🌙 **After dark:** the centre around Parque Centro América is fine in the early evening; take a taxi after about 21:00 ([§3.4](#34-safety--where-to-be-careful-at-night)).
 > - ⛰️ **Altitude:** two nights in Xela at 2,330 m, then a trek that tops out at ~3,050 m. After Acatenango, that's well within what you'll have adapted to ([§3.3](#altitude-sickness-the-real-risk-on-this-trip)).
 > - 🦵 **Load:** the trek starts two days after you come down Acatenango. Keep the 18th easy, tape any hot spots from Acatenango, and rent poles for the 2,500 m of descent.
@@ -535,13 +539,14 @@ The shuttle takes the CA-1 west across the highlands, past Chimaltenango, Los En
 > - **Price:** **Cables X-Tremos Q310 (€37)** each (about 1 h 30) or **Cables Ultra X-Tremos Q450 (€53)** each (about 2 h, longer lines); both include the reserve's entry (Q80 (€9.5) on its own), so the butterfly dome and trails come free. Ages 2–85.
 > - **Hours:** daily 08:00–17:00. The first zipline group leaves at 09:00, check in 30 minutes before; one tour operator lists departures at 09:00, 11:00, 13:00 and 15:00, which I couldn't confirm with the reserve. **Book the 11:00 group** ahead through the reserve's site, [atitlanreserva.com](https://atitlanreserva.com).
 > - **Getting there:** a public lancha from San Juan to Panajachel takes about 30–40 minutes (≈ Q25–Q35 (€3.0–€4.2) each; my estimate, as some boats change in San Pedro). From the Panajachel dock it's a 15-minute walk (1.5 km) along the shore, or a tuk-tuk at Q10 (€1.2) each. Afterwards, lanchas run from Panajachel to San Marcos for the afternoon at Tzankujil.
+> - The reserve also offers a tandem zip with an instructor and "cable bikes" that run along a wire through the canopy (Lonely Planet; ask the price), and spider monkeys and coatis live along its trails.
 > - Prices and hours from [Living in Guatemala: Reserva Natural Atitlán](https://livinginguatemala.com/activities/reserva-natural-atitlan/) (checked Sep–Oct 2026, not against the reserve's own site); the price rose from Q70 entry in 2025, so check before you go.
 >
 > **A bit of linguistics:** Spanish *mariposa* ("butterfly") is often explained as *María, pósate* ("Mary, land!"), from a children's rhyme; I'm only ~50 % sure of that origin, and some linguists doubt it. *-ario*, as in *mariposario*, is the same Latin *-arium* as English *aquarium* and *planetarium*.
 
 **Afternoon: [Cerro Tzankujil](https://www.google.com/maps/search/?api=1&query=Reserva+Natural+Cerro+Tzankujil+San+Marcos+La+Laguna), San Marcos.** ([Lonely Planet](https://www.lonelyplanet.com/points-of-interest/cerro-tzankujil/1360016)) This sacred hill is now a nature reserve, 5 minutes' walk from the San Marcos dock. It has clear-water swimming spots and a **jump platform about 12 m above the lake, with a lifeguard on duty**. Entry is Q20 (€2.4) and hours are 08:00–17:00. To get there, take a lancha **from the San Juan or San Pedro dock to San Marcos** (about Q20–Q25 (€2.4–€3.0)).
 
-> 🏊 **Swimming in Atitlán:** the water is fresh and cool, probably around 20 °C (I'm about 70 % sure of that figure). Swim at designated spots like Tzankujil, away from village docks; the lake has had algae and pollution problems near towns.
+> 🏊 **Swimming in Atitlán:** the water is fresh and cool, probably around 20 °C (I'm about 70 % sure of that figure). Swim at designated spots like Tzankujil, away from village docks; the lake has had algae and pollution problems near towns. The guidebook adds that rain washes street runoff into the lake and some towns let wastewater bypass treatment, so near the villages keep your head above water and shower afterwards.
 
 #### Wed 23 Dec — San Juan at your own pace, or one more climb
 **The day's plan**
@@ -556,7 +561,7 @@ The shuttle takes the CA-1 west across the highlands, past Chimaltenango, Los En
 - **16:30–17:30** 🌅 Climb to the **[Mirador Kaqasiiwaan](https://nomadsbeyond.com/san-juan-la-laguna-mirador/)** above the village (10–20 min up; Q20–Q30 (€2.4–€3.6), sources disagree) for sunset over the volcanoes.
 - **Evening:** dinner, settle the lodge bill in cash, pack, and confirm tomorrow's transport (an early lancha with Option 1). Early night.
 
-If the trek's sunrise viewpoint on the 21st wasn't **[Indian Nose (Rostro Maya)](https://www.google.com/maps/search/?api=1&query=Indian+Nose+Rostro+Maya+mirador+Santa+Clara+La+Laguna)** (2,550 m), you can add it before breakfast: start around 04:00 with a community guide (community fee Q25–Q50 (€3.0–€5.9), guide Q50–Q100 (€5.9–€12)); it's 30–45 minutes up a short, steep path, and the trailhead is a tuk-tuk ride above San Juan. Go only with a guide or a tour ([§3.4](#34-safety--where-to-be-careful-at-night)).
+If the trek's sunrise viewpoint on the 21st wasn't the **[Rostro Maya](https://www.google.com/maps/search/?api=1&query=Rostro+Maya+mirador+Santa+Clara+La+Laguna)** (2,550 m; its older English name, "Indian Nose", is now widely considered offensive), you can add it before breakfast: start around 04:00 with a community guide (community fee Q25–Q50 (€3.0–€5.9), guide Q50–Q100 (€5.9–€12)); it's 30–45 minutes up a short, steep path, and the trailhead is a tuk-tuk ride above San Juan. The path crosses farmland, and the landowners' fee is a fair toll, not a shakedown; a local guide pays it for you. **A gentler version** (a local geologist's tip in the guidebook): set off around 08:00, when the sunrise groups have gone, the glare is softer and the lake is bluer, and be back by lunch, before the clouds build. Go only with a guide or a tour ([§3.4](#34-safety--where-to-be-careful-at-night)).
 
 **Volcán San Pedro:** the climb gains about 1,200 m through coffee farms and cloud forest. You register at the [park office](https://www.google.com/maps/search/?api=1&query=Parque+Ecol%C3%B3gico+Volc%C3%A1n+San+Pedro+La+Laguna) on the north-west edge of [San Pedro La Laguna](https://en.wikipedia.org/wiki/San_Pedro_La_Laguna). **Entry is Q100 (€12) and a guide is Q150–Q200 (€18–€24)** (the office assigns you one).
 
@@ -593,7 +598,7 @@ If the trek's sunrise viewpoint on the 21st wasn't **[Indian Nose (Rostro Maya)]
 > -   - Zipline at the Reserva Natural Atitlán (optional, 22 Dec morning): Q310 (€37) or Q450 (€53) each, entry included
 > -   - Cerro Tzankujil: Q20 (€2.4) each
 > -   - San Pedro volcano (optional, 23 Dec): Q100 (€12) each, plus a guide at Q150–Q200 (€18–€24)
-> -   - Indian Nose (optional): Q25–Q50 (€3.0–€5.9) each, plus a guide at Q50–Q100 (€5.9–€12)
+> -   - Rostro Maya (optional): Q25–Q50 (€3.0–€5.9) each, plus a guide at Q50–Q100 (€5.9–€12)
 > -   - Tuk-tuks: Q5–Q20 (€0.6–€2.4) a ride
 > - 🏊 **Swimming:** the lake from your lodge (21–23 Dec) and Cerro Tzankujil (22 Dec). Use designated spots away from village docks ([§3.6](#36-swimming-spots-on-the-route)).
 > - 🌙 **After dark:** San Juan and the centre of San Pedro are fine in the early evening. **Don't walk the lakeside trails between villages**, by day or night; take the boats. The last lanchas run at about 17:00–18:00 ([§3.2](#32-what-to-avoid), [§3.4](#34-safety--where-to-be-careful-at-night)).
@@ -628,7 +633,7 @@ If the trek's sunrise viewpoint on the 21st wasn't **[Indian Nose (Rostro Maya)]
 - **Evening:** dinner at the lodge.
 
 **River tubing** costs ~Q65–Q100 (€7.7–€12) each, arranged by your hostel. The **[Grutas de Lanquín](https://www.google.com/maps/search/?api=1&query=Grutas+de+Lanquin)** (Q30 (€3.6) for foreigners) are a cave where thousands of bats stream out of the mouth at dusk.
-> 🎄 It's Christmas Day, so some operators may not run. Message your hostel a few days ahead.
+> 🎄 It's Christmas Day, so some operators may not run, and the guidebook warns that most restaurants close. Message your lodge a few days ahead to check that tubing runs and that it serves lunch and dinner on the 25th.
 
 #### Sat 26 Dec — Semuc Champey 🏊
 **The day's plan**
@@ -638,7 +643,8 @@ If the trek's sunrise viewpoint on the 21st wasn't **[Indian Nose (Rostro Maya)]
 - **Evening:** 🛌 free, at the lodge. Pack; the shuttle leaves at 08:00 tomorrow.
 
 - **Park entry:** sources disagree. Q50 (€5.9) for foreigners is the older figure, and one current tour listing says Q110 (€13). **Bring Q110 (€13) each in cash.**
-- **Getting there:** the last ~10 km **from Lanquín to the Semuc Champey entrance** are very rough, so everyone takes the hostels' 4×4 pickup trucks, with benches in the back.
+- **Getting there:** the last ~10 km **from Lanquín to the Semuc Champey entrance** are very rough (about 30 minutes), so everyone takes the hostels' 4×4 pickup trucks, with benches in the back.
+- **Book through your lodge, not on the street:** every Lanquín lodge sells Semuc tours, and the guidebook warns that the town has plenty of scammers selling them in the street.
 - **Suggested day:** start with the **K'anba cave** (candlelit, partly swimming, with a rope swing and waterfall). Then climb to **El Mirador** (30–40 min, steep) for the classic view from above. Finish by swimming in the pools, before the afternoon crowds or after them.
 
 | Option | Price | Rating / notes | Book |
@@ -650,7 +656,7 @@ If the trek's sunrise viewpoint on the 21st wasn't **[Indian Nose (Rostro Maya)]
 🇪🇸 **Spanish tip:** you can buy the K'anba cave entry directly at the cave mouth and join a local guide group in Spanish. Tours leave every half hour.
 
 #### Where to stay in Lanquín (24–26 Dec)
-Book soon, because Christmas week is busy, and make sure the lodge knows you arrive on the evening of the 24th (after dark if you come by shuttle) and want Christmas Eve dinner. Look on [Booking.com](https://www.booking.com) and [Hostelworld](https://www.hostelworld.com) for "Lanquín" or "Semuc Champey". **Pick a lodge in Lanquín town**, or one whose own shuttle meets the Flores shuttles: Adrenalina's Lanquín → Flores shuttle (27 Dec) collects only from central Lanquín hotels, not from those near Semuc. Staying by the park (Greengos) saves the pickup ride on the 26th but makes the 27th harder; ask the lodge whether it runs you into town for the 08:00 shuttle.
+Book soon, because Christmas week is busy, and make sure the lodge knows you arrive on the evening of the 24th (after dark if you come by shuttle) and want Christmas Eve dinner. Look on [Booking.com](https://www.booking.com) and [Hostelworld](https://www.hostelworld.com) for "Lanquín" or "Semuc Champey". The guidebook's picks are **Zephyr Lodge** (a big, busy backpacker hostel), **Hostal Oasis** (bungalows on the riverbank) and **El Sueño de Tansú** (simple, stylish rooms with a balcony over the valley); ask each where it is relative to the town centre and the 08:00 shuttle on the 27th. **Pick a lodge in Lanquín town**, or one whose own shuttle meets the Flores shuttles: Adrenalina's Lanquín → Flores shuttle (27 Dec) collects only from central Lanquín hotels, not from those near Semuc. Staying by the park (Greengos) saves the pickup ride on the 26th but makes the 27th harder; ask the lodge whether it runs you into town for the 08:00 shuttle.
 
 #### Sun 27 Dec — Lanquín → Flores by driver or shuttle
 **The day's plan**
@@ -658,10 +664,10 @@ Book soon, because Christmas week is busy, and make sure the lodge knows you arr
   - **Option 1:** 🚐 **shared shuttle Lanquín → Flores** (~8 h, via the Sayaxché ferry), about US$40–45 (≈ Q306–Q344, €36–€41) each. It's **one departure a day, at 08:00** (Adrenalina, Guatemala Transportation and Turisteando all list it), so book 3+ days ahead in Christmas week. Adrenalina's stops at the "I ❤ Petén" letters at the entrance to Flores ([Living in Guatemala: Lanquín to Flores](https://livinginguatemala.com/transport/lanquin-to-flores/)).
   - **Option 2:** 🚗 **a private driver, 08:00–~15:30**, US$325 (≈ Q2,490, €295) for the car (same source), straight to your hotel ([private drivers](#hiring-a-private-driver-for-some-legs)).
 - **16:00–16:30** 🛺 Tuk-tuk onto the island, check in (with Option 2 the driver drops you at the hotel).
-- **16:30–17:45** 🚶 Free: walk round the island's lakeside promenade at sunset, and 💵 **draw cash** for Tikal (no ATMs there).
+- **16:30–17:45** 🚶 Free: walk round the island's lakeside promenade at sunset, and 💵 **draw cash** for Tikal (no ATMs there). It's a Sunday and the banks are shut, so look for an ATM in a shopping centre or supermarket.
 - **18:00–21:00** 🍽 Dinner in Flores. Confirm tomorrow's pickup time. Early night.
 
-The road goes north via Raxruhá and Sayaxché, where a small **ferry crosses the Río La Pasión**, then on to Flores. I'm about 70 % sure the whole road is paved now. Mobile signal comes and goes on the way, so download offline maps first.
+The road goes north via Raxruhá and Sayaxché, where a small **ferry crosses the Río La Pasión**, then on to Flores. I'm about 70 % sure the whole road is paved now. Mobile signal comes and goes on the way, so download offline maps first. This is the only road south out of Petén, and the guidebook names it as a favourite spot for *bloqueos* (road blockades), so ask the operator about them the evening before ([§3.5](#35-road-blockades-and-the-holidays)).
 
 > **📋 Practical notes for this stop**
 >
@@ -710,11 +716,11 @@ Your base is **[Flores](https://en.wikipedia.org/wiki/Flores,_Petén)**, a tiny,
     - **~04:30–06:00** 🚐 the early shared shuttle from Flores to Tikal; Flores departures are listed at **04:30, 06:00, 08:00 and 10:00** ([Universal Traveller](https://universal-traveller.com/flores-to-tikal-guatemala/)) (≈ Q150 (€18) each return, my estimate; Rome2rio lists US$8–50 one way ([Rome2rio](https://www.rome2rio.com/s/Flores-Santa-Elena/Tikal))).
     - **06:00–12:30** 🏛 Tikal: Temple IV, the Gran Plaza, Mundo Perdido, the Central Acropolis. Hire a guide at the gate.
     - **12:30–14:00** 🚐 the midday shuttle back to Flores. Return times aren't published (unverified); agree yours when you book, since most Tikal shuttles are sold as a return.
-    - **14:00–17:30** 🏊 Free: a swim off a dock in Lake Petén Itzá, or a lancha ride round the island.
+    - **14:00–17:30** 🏊 Free: a lancha across to **San Miguel** (about 10 minutes), a short climb to the **Tayasal lookout** over Flores, then **Jorge's Rope Swing**, wooden platforms with hammocks and a rope swing over a deep, flooded sinkhole in the lake. Or just a swim off a dock in Flores.
 - **Evening:** dinner in Flores. Early night: the shuttle to Río Dulce leaves at 06:00.
 
-- **Tikal tickets must be bought before you reach the park:** Q150 (€18) per foreign adult. A sunrise or sunset add-on is +Q100 (€12) **and sunrise or sunset entry requires an authorised guide**. Buy online (international cards pay +2.3 %) or in cash at a bank. **Official portal:** [Ministry of Culture ticket portal](https://boletos.culturaguate.gob.gt/en/) (choose *extranjeros*). The park is open 06:00–18:00. There are no ATMs at Tikal.
-- **Plan:** climb **Temple IV** for the view over the canopy, then walk the Gran Plaza (Temples I and II), Mundo Perdido and the Central Acropolis.
+- **Tikal tickets must be bought before you reach the park:** Q150 (€18) per foreign adult. A sunrise or sunset add-on is +Q100 (€12) **and sunrise or sunset entry requires an authorised guide**. Buy online (international cards pay +2.3 %) or in cash at a bank. **Official portal:** [Ministry of Culture ticket portal](https://boletos.culturaguate.gob.gt/en/) (choose *extranjeros*). The park is open 06:00–18:00 on paper, but the guidebook says staff start moving people out from about 17:10. (It also says the sunset slot needs no guide; tour sites say it does, so check when you buy.) Clouds hide the sunrise on up to 80 % of mornings, by the guidebook's count, one more reason to skip the sunrise add-on. There are no ATMs at Tikal.
+- **Plan:** climb **Temple IV** for the view over the canopy, then walk the Gran Plaza (Temples I and II), Mundo Perdido and the Central Acropolis. Do the climbs while you're fresh and before the 10:00–14:00 heat: Temple IV, then Temple II, which has wooden stairs (Temple I can't be climbed). The groups are 10–30 minutes' walk apart and there's no transport inside the park.
 - **Guide:** the day tour (Option 1) includes one. With Option 2, an accredited guide hired at the entrance costs about Q150–Q300 (€18–€36) per group. 🇪🇸 **In Spanish you have a much wider choice of guides.** Pre-booked sunrise options from Flores include [Mayan World Travel's sunrise tour](https://www.travelocity.com/things-to-do/tikal-sunrise-from-flores-more-archaeological-tour.a48111107.activity-details) (Q367 (€44; listed as US$48), 8.4/10) and [Tikal Express's sunrise tour](https://www.expedia.co.uk/things-to-do/tikal-privade-tour-all-included.a51730204.activity-details); both exclude tickets.
 
 ![Tikal Gran Plaza panorama](https://commons.wikimedia.org/wiki/Special:FilePath/Tikal-Plaza-Mayor-Panorama.jpg?width=1280)
@@ -737,7 +743,9 @@ Your base is **[Flores](https://en.wikipedia.org/wiki/Flores,_Petén)**, a tiny,
 
 **[Río Dulce](https://www.google.com/maps/search/?api=1&query=Rio+Dulce+Fronteras+Izabal)** is the river town where [Lake Izabal](https://en.wikipedia.org/wiki/Lake_Izabal) drains toward the Caribbean.
 
-**[Finca El Paraíso hot waterfall](https://www.google.com/maps/search/?api=1&query=Finca+El+Paraiso+hot+waterfall+El+Estor)** (about 35 minutes west of Río Dulce, on the El Estor road): a hot spring pours over a wide waterfall roughly 8–12 m high into a cool river pool. You swim where hot and cold water mix, and the water is very hot right under the falls. Entry is about Q15–Q20 (€1.8–€2.4); it **closes at 17:00**, and it's a 5-minute walk from the gate. Bring water shoes. It can be busy at weekends, but the 29th is a Tuesday.
+> **A bit of linguistics:** the colectivo you take on the 29th is signed *El Estor*, the lake's biggest town. The guidebook says the name comes from an English trading post, "the store". Spanish words can't begin with *st-*, so it gained an *e-*, just as Latin *stella* became *estrella* and English *stress* became *estrés*.
+
+**[Finca El Paraíso hot waterfall](https://www.google.com/maps/search/?api=1&query=Finca+El+Paraiso+hot+waterfall+El+Estor)** (about 35 minutes west of Río Dulce, on the El Estor road): a hot spring pours over a wide waterfall roughly 8–12 m high into a cool river pool. You swim where hot and cold water mix, and the water is very hot right under the falls. Entry is about Q15–Q20 (€1.8–€2.4); it **closes at 17:00**, and it's a 5-minute walk from the gate. Bring water shoes. It can be busy at weekends, but the 29th is a Tuesday. One of the guidebook's writers calls it a favourite place in the country and warns that it's barely developed: a muddy car park, no changing rooms (wear your swimsuit under your clothes), slippery earth steps with broken handrails, and razor-sharp rocks at the water's edge. Look for the small caves in the creek bank, which work as natural steam baths.
 
 #### A shortcut: fly from Flores and skip Río Dulce
 If the bus days start to wear you down, stay a third night in Flores (29 Dec) and **fly Flores → Guatemala City on the 30th** instead (TAG or Avianca, about an hour, from about US$70–110 (≈ Q535–Q840, €63–€100) each one way ([Kayak](https://www.kayak.co.uk/flight-routes/Flores-Santa-Elena-FRS/Guatemala-City-La-Aurora-GUA), [Travelocity](https://www.travelocity.com/es/lp/flight-routes/avianca-from-mundo-maya-intl-to-la-aurora-intl/av/frs/gua))). That replaces about Q650–Q1,100 (€77–€130) of shuttles, buses and Ubers with Q1,070–Q1,680 (€127–€200) of flights, and you land at the airport itself, so no transfer is needed. You'd lose the hot waterfall and the river. This shortcut isn't in the calendar.
@@ -751,6 +759,7 @@ If the bus days start to wear you down, stay a third night in Flores (29 Dec) an
 > -   - Tikal guide hired at the entrance (Option 2): about Q150–Q300 (€18–€36) per group
 > -   - Yaxhá entry (Option 1): Q80 (€9.5) each
 > - 🏊 **Swimming:** Lake Petén Itzá off a dock in Flores (28 Dec, Option 2). **Not in Lake Yaxhá**, which reportedly has crocodiles ([§3.6](#36-swimming-spots-on-the-route)).
+> - 🍽 **Guidebook picks:** on the island, a room on the west side gets the sunsets (the east side, the sunrises); if it's full, Santa Elena is much cheaper. Hotels: Casa Ramona, Casa Azul (west-facing, with a pool) or Los Amigos Hostel (lively). Food: Maracuya (pepián, with a vegan version), Il Terazzo (Italian, west-facing for sunset), San Telmo or Casa Blanca on the water, and Maple y Tocino for breakfast. Bars close at 01:00.
 > - 🌙 **After dark:** Flores island is lively and fine in the evening. Be in the parks only with a guide at sunrise or sunset ([§3.4](#34-safety--where-to-be-careful-at-night)).
 > - 🦟 **Heat and mosquitoes:** use repellent by day against dengue, drink plenty, and carry oral rehydration salts for the heat ([§3.3](#suggested-medicine-kit-for-two-people)).
 
@@ -773,6 +782,7 @@ Prices and ratings from Booking.com, checked Nov 2026. Without a car, ask each l
 | **[Nanajuana Río Dulce](https://www.booking.com/searchresults.html?ss=Nanajuana+Rio+Dulce)** | 9.2, 558 reviews | ~Q252 (€30; listed as US$33) | Great value |
 | **[Hacienda Tijax Jungle Lodge](https://www.booking.com/searchresults.html?ss=Hacienda+Tijax+Rio+Dulce)** | "Fabulous", 290 reviews | ~Q581 (€69; listed as US$76) | Large private reserve, pool, birdlife, restaurant over the water |
 | **[Casa Perico](https://www.booking.com/hotel/gt/casa-perico.html)** | – | – | Small, quiet eco-hostel reachable only by boat (they collect you) |
+| **[Tortugal](https://www.booking.com/searchresults.html?ss=Tortugal+Rio+Dulce)** | – | – | The guidebook's most stylish pick: modern rooms, gardens down to the water |
 
 Search all: [Booking.com: Río Dulce hotels](https://www.booking.com/pool/city/gt/rio-dulce.html)
 
@@ -780,7 +790,7 @@ Search all: [Booking.com: Río Dulce hotels](https://www.booking.com/pool/city/g
 **The day's plan**
 - **07:30–09:00** Free; choose one:
   - **Option 1:** 🏊 a morning swim from the lodge's dock.
-  - **Option 2:** 🏰 the Castillo de San Felipe (opens 08:00), 3 km from town by tuk-tuk.
+  - **Option 2:** 🏰 the Castillo de San Felipe (opens 08:00), 3 km from town by tuk-tuk; the guidebook says the lake bank by the fort is fine for a swim.
 - **09:00–09:30** ⛵ Back into town, to the Litegua stop.
 - **09:30–15:30** 🚌 **Litegua pullman, Río Dulce → Guatemala City** (~6 h), Q120–Q145 (€14–€17) each in *Primera Plus* ([Living in Guatemala: Litegua prices 2026](https://livinginguatemala.com/transport/litegua-bus-prices-2026/)). Departure times differ between sources (09:30 is the one most listed, with others at night); confirm them when you buy the ticket on the 29th. Fuente del Norte runs the same road if Litegua is full.
 - **15:30–23:00** 🛏 A shower, dinner and a few hours' sleep before the night flight, in a room booked for the afternoon and evening. Choose one:
@@ -815,12 +825,13 @@ Search all: [Booking.com: Río Dulce hotels](https://www.booking.com/pool/city/g
 #### Money
 - **The currency is the quetzal (Q).** At the time of writing, €1 ≈ Q8.43. Carry **small notes** (Q5–Q50). Tuk-tuks, chicken buses, boats, market stalls and park gates often can't change a Q200 note.
 - **Cash is essential:** San Juan and Santa Clara have no ATMs ([§2.3](#23-lake-atitlán-2124-dec)), Tikal has none ([§2.5](#25-flores--tikal-2729-dec)), Lanquín may not have a reliable one ([§2.4](#24-lanquín--semuc-champey-2427-dec)), and many park gates, lanchas, buses and tuk-tuks take cash only. Draw money in Antigua ([§2.1](#21-antigua--acatenango-1317-dec)), Xela ([§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec)) and Flores ([§2.5](#25-flores--tikal-2729-dec)). Panajachel has ATMs too. I'm about 80 % sure Río Dulce town has bank ATMs ([§2.6](#26-río-dulce--back-to-the-airport-2931-dec)). Shuttles booked online are paid by card; those booked at an agency usually in cash.
-- **Use ATMs inside banks or shopping centres** during opening hours, not stand-alone street machines, where card skimming is more common.
+- **Use ATMs inside banks or shopping centres** during opening hours (banks are usually open 09:00–17:00 Monday to Friday and 09:00–13:00 on Saturday), not stand-alone street machines, where card skimming is more common. Cover the keypad as you type your PIN.
 - **Tipping:** about 10 % in sit-down restaurants (check whether *propina* is already on the bill). For hiking guides (Acatenango [§2.1](#21-antigua--acatenango-1317-dec), the trek's volunteer guides [§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec)), Q50–Q100 (€5.9–€12) per person per day is usual. Round up for drivers, and a few quetzales for whoever lifts your bags onto a shuttle roof.
 
 #### Language & people
 - Your Spanish will make a huge difference. Use *usted* with older people and officials. In the highlands, many people speak Spanish as a second language after a Mayan language, so speak clearly and simply.
-- Greet people when you walk into a shop or a room (*buenos días* / *buenas tardes*), and when you get on a shuttle. It matters here.
+- Greet people when you walk into a shop or a room (*buenos días* / *buenas tardes*), and when you get on a shuttle. It matters here. In a small restaurant, say *buen provecho* ("enjoy your meal") to the other diners as you come in or leave.
+- **Inside churches**, men wear long trousers and women cover their shoulders.
 - **Ask before photographing people**, especially women, children and ceremonies, and never photograph inside churches during a ceremony. Some people will ask for a small payment for a photo, which is fair.
 - **Bargaining:** it's normal in markets (for example Antigua's handicraft market, [§2.1](#21-antigua--acatenango-1317-dec)) and for tuk-tuk fares, but keep it friendly. Don't haggle in shops with fixed prices, or over a few quetzales with a weaver.
 
@@ -832,9 +843,10 @@ Search all: [Booking.com: Río Dulce hotels](https://www.booking.com/pool/city/g
 
 #### Everyday practicalities
 - **Toilet paper goes in the bin, not the toilet**, almost everywhere. Carry your own paper and hand gel; public toilets often charge Q1–Q3 (€0.1–€0.4).
-- Get a local **SIM or eSIM** (Tigo and Claro are the two networks) and use **WhatsApp**, which is how hotels, guides, tour operators and shuttle agencies communicate. You'll need it to confirm pickup times.
+- Get a local **SIM or eSIM** (Tigo and Claro are the two networks) and use **WhatsApp**, which is how hotels, guides, tour operators and shuttle agencies communicate. You'll need it to confirm pickup times. Kiosks in the airport arrivals hall sell SIM cards and set them up for you; I don't know whether they're open at 22:00, so a phone shop in Antigua on the 14th is the fallback.
 - Download **offline maps** (Google Maps or Maps.me). Mobile signal disappears on parts of the Lanquín and Sayaxché roads.
 - Electricity is 120 V with US-style plugs (types A/B), so European travellers need adapters.
+- **Alcohol sales stop at about 01:00** everywhere (the *Ley Seca*, "dry law"), so bars close then.
 
 ### 3.2 What to avoid
 - **Travelling between towns after dark:** unlit roads, unmarked speed bumps and the risk of crime. Every leg in this plan arrives before sunset (~17:30), except the pre-booked private transfer from the airport on the night of 13 Dec.
@@ -857,7 +869,7 @@ Search all: [Booking.com: Río Dulce hotels](https://www.booking.com/pool/city/g
 - **No vaccine is required for entry** if you're coming directly from Europe or the US.
 
 #### Mosquitoes: dengue, malaria
-- **Dengue:** Guatemala had record dengue numbers in 2024. **December is past the peak but not risk-free.** Cases peak in July–October with the rains, and December is the tail end of the higher-risk period (roughly May–December), with the dry season bringing fewer breeding sites. Dengue circulates all year in warm, humid lowlands, and you're there from 24 to 30 Dec. The highlands (Antigua, Atitlán, Xela) are too cool for much transmission. So: repellent by day in the lowlands, and no reason to change the plan. The mosquitoes bite **by day**, mostly in the lowlands and towns: Lanquín and Semuc ([§2.4](#24-lanquín--semuc-champey-2427-dec)), Petén ([§2.5](#25-flores--tikal-2729-dec)), Río Dulce ([§2.6](#26-río-dulce--back-to-the-airport-2931-dec)). Use DEET or picaridin repellent and wear long sleeves at dusk in the lowlands.
+- **Dengue:** Guatemala had record dengue numbers in 2024. **December is past the peak but not risk-free.** Cases peak in July–October with the rains, and December is the tail end of the higher-risk period (roughly May–December), with the dry season bringing fewer breeding sites. Dengue circulates all year in warm, humid lowlands, and you're there from 24 to 30 Dec. The highlands (Antigua, Atitlán, Xela) are too cool for much transmission. So: repellent by day in the lowlands, and no reason to change the plan. The mosquitoes bite **by day**, mostly in the lowlands and towns: Lanquín and Semuc ([§2.4](#24-lanquín--semuc-champey-2427-dec)), Petén ([§2.5](#25-flores--tikal-2729-dec)), Río Dulce ([§2.6](#26-río-dulce--back-to-the-airport-2931-dec)). Use DEET or picaridin repellent and wear long sleeves at dusk in the lowlands. The guidebook also mentions outbreaks of **zika**, which matters if either of you could become pregnant; ask your clinic.
 - **Malaria:** CDC says there's no risk in Antigua, Guatemala City or around Lake Atitlán, and only low risk in rural lowlands such as Petén. For your route, CDC advises **bite prevention rather than pills**. Confirm this with your clinic.
 
 #### Altitude sickness: the real risk on this trip
@@ -913,7 +925,7 @@ Guatemala has high violent-crime rates overall, but most of it is gang-related a
 | **Antigua** centre ([§2.1](#21-antigua--acatenango-1317-dec)) | 🟢 Early evening is fine on busy, lit streets | Police say most muggings happen **22:00–03:00**. After 22:00, take a tuk-tuk or Uber, even for short trips. Tourist police patrol Cerro de la Cruz by day only. |
 | **Guatemala City** Zones 9, 10, 13 (airport) ([§2.6](#26-río-dulce--back-to-the-airport-2931-dec)) | 🟡 Inside venues or cars only | Don't walk around at night. **Avoid Zone 18, Zone 3 and Villa Nueva entirely.** The bus terminals are in Zona 1: go straight from the bus to an Uber. |
 | **Lake Atitlán** villages ([§2.3](#23-lake-atitlán-2124-dec)) | 🟢 San Juan / centre of San Pedro, early evening | 🔴 **No walking on trails between villages, especially after dark.** Unlit lanes, few people. The last lanchas run at about 17:00–18:00. |
-| **Indian Nose** (pre-dawn) ([§2.3](#23-lake-atitlán-2124-dec)) | 🟡 Go with a community guide or tour | Robberies on the trail have been reported in the past. Guided groups are the norm now. |
+| **Rostro Maya** (pre-dawn) ([§2.3](#23-lake-atitlán-2124-dec)) | 🟡 Go with a community guide or tour | Robberies on the trail have been reported in the past. Guided groups are the norm now. |
 | **Xela** centre ([§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec)) | 🟢 Around Parque Centro América, early evening | Take a taxi after about 21:00. |
 | **Lanquín / Semuc** ([§2.4](#24-lanquín--semuc-champey-2427-dec)) | 🟡 Stay at your lodge | Dark, unlit roads; nothing to walk to. |
 | **Flores** ([§2.5](#25-flores--tikal-2729-dec)) | 🟢 The island is lively and fine in the evening | Use a tuk-tuk to and from Santa Elena at night. |
@@ -923,12 +935,12 @@ Guatemala has high violent-crime rates overall, but most of it is gang-related a
 
 #### Emergency numbers
 - **Tourist assistance (ASISTUR / tourist police):** call **1500** or +502 2290 2810, or WhatsApp **+502 5188 1819**. Answered in Spanish and English, 24/7.
-- **General emergencies:** 911 · **Volcano alerts:** [INSIVUMEH](https://insivumeh.gob.gt) · **Official travel advice:** [US State Dept](https://travel.state.gov/en/international-travel/travel-advisories/guatemala.html) · [UK FCDO](https://www.gov.uk/foreign-travel-advice/guatemala)
+- **Police:** 110 · **Fire and ambulance:** 122 or 123 (Guatemala has no 911; [UK FCDO: getting help](https://www.gov.uk/foreign-travel-advice/guatemala/getting-help)) · **Volcano alerts:** [INSIVUMEH](https://insivumeh.gob.gt) · **Official travel advice:** [US State Dept](https://travel.state.gov/en/international-travel/travel-advisories/guatemala.html) · [UK FCDO](https://www.gov.uk/foreign-travel-advice/guatemala)
 - Register your trip with your own embassy (most countries have an online system).
 
 ### 3.5 Road blockades and the holidays
 
-- **Road blockades** (*bloqueos*) by protesters or communities can stop traffic for hours. Ask your shuttle operator or hotel the evening before each long leg, or search "bloqueos" with the route name. The UK FCDO has noted a state of emergency in **Nahualá and Santa Catarina Ixtahuacán (Sololá)**, a long-running land dispute next to the **CA-1 highway your shuttle uses on 17 Dec ([§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec))**, and close to the hills the trek crosses on 19–21 Dec: ask the guides at the briefing. If a shuttle is held up, the driver usually waits it out or takes a detour; stay on board.
+- **Road blockades** (*bloqueos*) by protesters or communities can stop traffic for hours. Ask your shuttle operator or hotel the evening before each long leg, or search "bloqueos" with the route name. The UK FCDO has noted a state of emergency in **Nahualá and Santa Catarina Ixtahuacán (Sololá)**, a long-running land dispute next to the **CA-1 highway your shuttle uses on 17 Dec ([§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec))**, and close to the hills the trek crosses on 19–21 Dec: ask the guides at the briefing. The road south from Sayaxché (your 27 Dec shuttle) is another frequent spot, according to the guidebook. If a shuttle is held up, the driver usually waits it out or takes a detour; stay on board.
 - **State of emergency in Zacapa and Izabal:** the government declared a 30-day state of emergency there, which the UK FCDO reported on 16 Nov 2026. It isn't advice against travel, but "restrictions on movement, public gatherings and demonstrations may be imposed". Río Dulce and Finca El Paraíso (29–30 Dec), and the CA-9 back to the capital, are inside it. Thirty days from mid-November would end it around mid-December, but such orders are often extended, so check the FCDO page again a few days before the 29th. If it's still on, expect police checkpoints (carry your passports) and possible curfews ([FCDO](https://www.gov.uk/foreign-travel-advice/guatemala)).
 - **Holidays:** expect fewer departures and busy roads on 24–25 Dec and 31 Dec, and full buses from Christmas to the first week of January. The [timetable table](#shuttle-timetables-and-the-holidays) says how each leg may be affected.
 - **Delays:** shuttles leave late and arrive later; every leg in the plan leaves a margin before dark and before the next booking. If a once-a-day shuttle is cancelled, the fallbacks are the [private drivers](#hiring-a-private-driver-for-some-legs) and, for 24 Dec, the night shuttle the evening before.
@@ -945,11 +957,11 @@ Guatemala has high violent-crime rates overall, but most of it is gang-related a
 | 4 | Cerro Tzankujil, Lake Atitlán | 22 Dec | Lake, 12 m jump platform, lifeguard | Cool, clear | Q20 (€2.4) | [§2.3](#23-lake-atitlán-2124-dec) |
 | 5 | Río Lanquín / Cahabón | 25 Dec | River tubing | Cool | ~Q65–Q100 (€7.7–€12) | [§2.4](#24-lanquín--semuc-champey-2427-dec) |
 | 6 | Semuc Champey + K'anba cave | 26 Dec | Turquoise limestone pools, cave swim | Cool, clear | ~Q110 (€13) + Q100 (€12) | [§2.4](#24-lanquín--semuc-champey-2427-dec) |
-| 7 | Lake Petén Itzá, off a dock in Flores | 28 Dec (Option 2) | Lake | Warm | – | [§2.5](#25-flores--tikal-2729-dec) |
+| 7 | Lake Petén Itzá: Jorge's Rope Swing at San Miguel, or a dock in Flores | 28 Dec (Option 2) | Lake, rope swing into deep water | Warm | small fee (ask) | [§2.5](#25-flores--tikal-2729-dec) |
 | 8 | Finca El Paraíso | 29 Dec | Hot waterfall into a cool river | Hot and cold | ~Q15–Q20 (€1.8–€2.4) | [§2.5](#25-flores--tikal-2729-dec) |
 | 9 | Río Dulce lodge docks/pools | 29–30 Dec | River or pool | Warm | – | [§2.6](#26-río-dulce--back-to-the-airport-2931-dec) |
 
-🚫 **No swimming:** Laguna Chicabal (sacred to the Mam Maya; [§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec)) and Lake Yaxhá (it reportedly has crocodiles; [§2.5](#25-flores--tikal-2729-dec)). Around Flores, swim from a lodge or restaurant dock rather than next to the causeway, where the water is busier with boats; I'm about 70 % sure the island's docks are fine for a dip.
+🚫 **No swimming:** Laguna Chicabal (sacred to the Mam Maya; [§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec)) and Lake Yaxhá (it reportedly has crocodiles; [§2.5](#25-flores--tikal-2729-dec)); the guidebook says crocodiles also live in the reedy eastern end of Lake Petén Itzá around El Remate. Around Flores, swim from a lodge or restaurant dock rather than next to the causeway, where the water is busier with boats; I'm about 70 % sure the island's docks are fine for a dip.
 
 ### 3.7 Cycling
 
@@ -986,6 +998,7 @@ Naturist-specific sites such as [Naturist BnB](https://naturistbnb.com) list few
 
 Versions follow [semantic versioning](https://semver.org): the **first number** changes when the plan or the shape of the guide changes, the **second** when content is added, the **third** for corrections and clarifications.
 
+- **3.2.0** · Notes from the Lonely Planet guidebook: a warning against the Fuego ridge add-on, the Rostro Maya by its current name (with a later, calmer start), Tikal's real closing time and cloudy sunrises, lake-water advice for Atitlán, Lanquín lodges and the street-tour scams, an afternoon at San Miguel and Jorge's Rope Swing from Flores, what to expect at Finca El Paraíso, restaurant and hotel picks in Antigua, Xela and Flores, and Guatemala's real emergency numbers (110, 122, 123; not 911). The 16 Dec cash stop moves to 16:00, before the banks close, and Cerro de la Cruz ends by dusk.
 - **3.1.2** · The Acatenango tour (15–16 Dec) is booked, and booked items in the checklist now show a ticked box.
 - **3.1.1** · Map legends list only the symbols each map actually shows.
 - **3.1.0** · Every map now shades the areas official travel advice warns against (US "Do Not Travel", UK "all but essential travel"), plus the state of emergency in Zacapa and Izabal. Stretches where two routes share a road are drawn as dashes alternating their colours. New note on the state of emergency for Río Dulce.
@@ -1013,6 +1026,8 @@ Fares and timetables, all checked in September–November 2026:
 - Flores ↔ Guatemala City flights: https://www.kayak.co.uk/flight-routes/Flores-Santa-Elena-FRS/Guatemala-City-La-Aurora-GUA
 - US travel advisory (chicken buses, taxis, San Marcos): https://travel.state.gov/en/international-travel/travel-advisories/guatemala.html
 - Chicken buses and other transport: https://www.worldnomads.com/explore/central-america/guatemala/chicken-buses-and-guatemala-transport
+
+Guidebook: Lonely Planet *Guatemala*, 8th edition (ebook), checked against this plan on 2 Dec 2026. It's the source of the notes marked "the guidebook" (the Fuego ridge, the Rostro Maya, Tikal's hours, the lake's water, Lanquín, Flores, Finca El Paraíso, emergency numbers and the restaurant and hotel picks), summarised in my own words.
 
 Places, fees and opening hours (checked October–November 2026): livinginguatemala.com (fees, hours, operators), the Ministerio de Cultura y Deportes ticket portal, CONAP tariffs, operator websites (OX Expeditions, Quetzaltrekkers, Adrenalina Tours, Greengos), Lonely Planet, and Booking, Expedia, Travelocity and Viator listings for prices and ratings.
 
