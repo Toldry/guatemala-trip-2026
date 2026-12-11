@@ -87,6 +87,8 @@ VERSIONS = [
       "Light or dark colours, following the device setting."),
     V("7.4.0", "11 Dec 2026", "Early arrival, 11–13 Dec",
       "One of you lands on 11 Dec: bouldering, Pacaya, farms, as options."),
+    V("7.4.1", "11 Dec 2026", "Cheaper airport shuttle",
+      "11 Dec: a US$18 shared shuttle at 14:30 as the cheapest way to Antigua."),
 ]
 LATEST = VERSIONS[-1]["id"]
 
