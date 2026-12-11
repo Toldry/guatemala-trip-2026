@@ -85,6 +85,8 @@ VERSIONS = [
       "Zipline and butterfly dome at the Reserva Natural Atitlán, 18 Dec."),
     V("7.3.0", "27 Nov 2026", "Dark mode",
       "Light or dark colours, following the device setting."),
+    V("7.4.0", "11 Dec 2026", "Early arrival, 11–13 Dec",
+      "One of you lands on 11 Dec: bouldering, Pacaya, farms, as options."),
 ]
 LATEST = VERSIONS[-1]["id"]
 

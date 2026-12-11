@@ -19,7 +19,9 @@ S25 = "#24-cobán-lanquín--semuc-champey-2427-dec"
 S26 = "#25-tikal--yaxhá-2729-dec"
 S27 = "#26-río-dulce--the-drive-home-2931-dec"
 
-# One anchor per day, 13–31 Dec
+# One anchor per day, 11–31 Dec (11–12 Dec: early arrival, one of you)
+D11 = "#fri-11-dec--early-arrival-land-1100-get-to-antigua-"
+D12 = "#sat-12-dec--early-arrival-pacaya-or-real-rock-"
 D13 = "#sun-13-dec--land-2125-pick-up-the-car-drive-to-antigua"
 D14 = "#mon-14-dec--antigua-with-a-morning-bike-ride-"
 D15 = "#tue-15-dec--acatenango-day-1-hike-up-to-camp-"
@@ -41,6 +43,7 @@ D30 = "#wed-30-dec--río-dulce--gua-56-h-fly-at-0230"
 D31 = "#thu-31-dec--fly-home-at-0230-"
 
 SLEEP = [
+    ("2026-12-11", 2, "Antigua (early arrival, one of you)", "Antigua Guatemala", D11),
     ("2026-12-13", 2, "Antigua", "Antigua Guatemala", S21),
     ("2026-12-15", 1, "Acatenango camp (~3,600 m)", "Volcán Acatenango", S21),
     ("2026-12-16", 1, "Antigua", "Antigua Guatemala", S21),
@@ -56,6 +59,46 @@ SLEEP = [
 ]
 
 TIMED = [
+    # Fri 11 (early arrival, one of you)
+    ("2026-12-11", "11:00", "12:30", "✈ Early arrival (one of you): land at GUA",
+     "La Aurora International Airport", "No car until the 13th: Uber, tuk-tuks and tours.", D11),
+    ("2026-12-11", "12:30", "14:00", "Option 1: 🚕 Uber GUA → Antigua (~Q320)",
+     "Antigua Guatemala", "~1 h, more in Friday traffic.", D11),
+    ("2026-12-11", "12:30", "14:00", "Option 2: 🚗 Private transfer GUA → Antigua (~US$67)",
+     "Antigua Guatemala", "Driver waits in arrivals.", D11),
+    ("2026-12-11", "12:30", "14:00", "Option 3: 🚕 Airport taxi desk → Antigua",
+     "Antigua Guatemala", "Agree the price first.", D11),
+    ("2026-12-11", "14:00", "15:30", "🛏 Check in, lunch", "Antigua Guatemala", "", D11),
+    ("2026-12-11", "16:00", "18:30", "Option 1: 🧗 Bouldering at Tacaná Climbing",
+     "Tacaná Climbing, Calle de la Finca El Portal 11, Antigua",
+     "Day pass Q85 with shoes. Register online first.", D11),
+    ("2026-12-11", "16:00", "18:30", "Option 2: 🚶 Free: rest or wander Antigua",
+     "Antigua Guatemala", "", D11),
+    ("2026-12-11", "19:00", "21:00", "🍽 Dinner in Antigua", "Antigua Guatemala",
+     "Tuk-tuk or Uber after 22:00.", D11),
+    # Sat 12 (early arrival, one of you)
+    ("2026-12-12", "06:00", "14:00", "Option 1: 🌋 Pacaya volcano tour",
+     "Volcán de Pacaya", "Hotel pickup ~06:00. Park entry Q100 if not included.", D12),
+    ("2026-12-12", "07:00", "15:00", "Option 2: 🧗 Outdoor climbing at Lake Amatitlán",
+     "Lake Amatitlán", "Guided, with Old Town Outfitters. Ask the price.", D12),
+    ("2026-12-12", "08:00", "12:00", "Option 3: 🥞 Valhalla pancakes, then Hobbitenango",
+     "Valhalla Macadamia Farm, San Miguel Dueñas", "Hobbitenango before the clouds.", D12),
+    ("2026-12-12", "14:00", "17:30", "🚶 Free: rest, Tacaná, or rent Acatenango gear",
+     "Antigua Guatemala", "Renting gear now frees up 14 Dec.", D12),
+    ("2026-12-12", "19:00", "21:00", "🍽 Dinner in Antigua", "Antigua Guatemala", "", D12),
+    # Sun 13 daytime (early arrival, one of you)
+    ("2026-12-13", "08:30", "12:30", "Option 1: ☕ De La Gente coffee co-op tour",
+     "San Miguel Escobar, Sacatepéquez", "~US$38 with shuttle. Book early.", D13),
+    ("2026-12-13", "08:30", "12:30", "Option 2: ☕ Finca Filadelfia coffee tour",
+     "Finca Filadelfia, Antigua", "~US$20–25 at the farm. Phone +502 7728 0800.", D13),
+    ("2026-12-13", "11:00", "13:00", "Option 3: 🍫 ChocoMuseo bean-to-bar workshop",
+     "ChocoMuseo, Antigua", "~US$30.", D13),
+    ("2026-12-13", "14:00", "18:00", "🚶 Free: Tacaná, Valhalla or rest",
+     "Antigua Guatemala", "Early arrival only. Early night helps.", D13),
+    ("2026-12-13", "19:45", "21:25", "Option 1: 🛌 Wait at the Antigua hotel",
+     "Antigua Guatemala", "Make sure someone opens the gate ~midnight.", D13),
+    ("2026-12-13", "19:45", "21:25", "Option 2: 🚕 Uber to GUA to meet the flight",
+     "La Aurora International Airport", "~1 h. Navigate on the night drive back.", D13),
     # Sun 13
     ("2026-12-13", "21:25", "23:00", "✈ Land at GUA, immigration, pick up the car",
      "La Aurora International Airport", "Photograph the car; confirm the 30 Dec return.", D13),
