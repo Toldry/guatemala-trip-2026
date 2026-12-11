@@ -1,7 +1,7 @@
 # Guatemala by shuttle, bus and boat · 13–31 December 2026
 ### Two hikers, no car, lots of swimming
 
-> **Version 3.6.0, 2 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
+> **Version 3.7.0, 11 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
 > Photos load from Wikimedia Commons; once you've opened the guide online, they're saved for [offline use](#keep-the-guide-on-your-phones-offline).
 > 📅 [Add the trip to your calendar](#16-add-the-trip-to-your-calendar).
 
@@ -82,10 +82,10 @@ gantt
 | Mon 21 | San Juan La Laguna | Trek, day 3: sunrise over the lake, down to San Pedro | ✅ lake | on foot, then 🛺 tuk-tuk | ~16 | – | [§2.2 · 21 Dec](#mon-21-dec--the-trek-day-3-sunrise-over-the-lake-finish-in-san-pedro-) |
 | Tue 22 | San Juan La Laguna | Kayak or zipline; Cerro Tzankujil | ✅ lake | ⛵ lancha | 3–6 | – | [§2.3 · 22 Dec](#tue-22-dec--a-lake-day-kayak-or-zipline-then-swimming-) |
 | Wed 23 | San Juan La Laguna | San Juan at your own pace, a bike ride or San Pedro volcano; sunset viewpoint | ✅ lake | on foot | 3–11 | (option: 12–20) | [§2.3 · 23 Dec](#wed-23-dec--san-juan-at-your-own-pace-or-one-more-climb) |
-| Thu 24 | Lanquín | Long travel day; Nochebuena (Christmas Eve) | – | ⛵ lancha + 🚐 shuttle ~11 h, or 🚗 driver ~8.5 h | 0–2 | – | [§2.3 · 24 Dec](#thu-24-dec--lake-atitlán--lanquín-by-shuttle-or-driver) |
+| Thu 24 | Lanquín | Long travel day; Nochebuena (Christmas Eve) | – | ⛵ lancha + 🚐 shuttle ~11 h (booked) | 0–2 | – | [§2.3 · 24 Dec](#thu-24-dec--lake-atitlán--lanquín-by-shuttle-or-driver) |
 | Fri 25 | Lanquín | Christmas Day: river tubing, the bat cave at dusk | ✅ river | on foot | 1–3 | – | [§2.4 · 25 Dec](#fri-25-dec--christmas-in-lanquín-caves-and-river-tubing-) |
 | Sat 26 | Lanquín | Semuc Champey + K'anba cave | ✅ pools | 🛻 pickup truck | 4–7 | – | [§2.4 · 26 Dec](#sat-26-dec--semuc-champey-) |
-| Sun 27 | Flores | North to Petén (option: Candelaria caves); sunset on the island | – | 🚐 shuttle, ~8 h | 1–3 | – | [§2.4 · 27 Dec](#sun-27-dec--lanquín--flores-by-driver-or-shuttle) |
+| Sun 27 | Flores | North to Petén; sunset on the island | – | 🚐 shuttle 07:30, ~8 h (booked) | 1–3 | – | [§2.4 · 27 Dec](#sun-27-dec--lanquín--flores-by-driver-or-shuttle) |
 | Mon 28 | Flores | Tikal (and Yaxhá at sunset) | ✅ lake (Option 2) | 🚐 tour or shuttle | 9–17 | – | [§2.5 · 28 Dec](#mon-28-dec--tikal-with-or-without-yaxhá) |
 | Tue 29 | Río Dulce (or Livingston) | Shuttle south; Finca El Paraíso hot waterfall, or the boat to Livingston | ✅ waterfall | 🚐 shuttle ~4 h + 🐔 colectivo | 1–2 | – | [§2.5 · 29 Dec](#tue-29-dec--flores--río-dulce-by-shuttle--hot-waterfall-) |
 | Wed 30 | (day room by the airport) | Pullman to the capital, day room, check in ~23:30 | ✅ morning | 🚌 pullman ~6 h + 🚕 Uber | 0–3 | – | [§2.6 · 30 Dec](#wed-30-dec--río-dulce--guatemala-city-by-pullman-fly-at-0230) |
@@ -149,15 +149,15 @@ The daily departures each operator lists, for every shuttle on this route. **Non
 | 13 Dec | Airport → Antigua (shared) | 07:30, 09:30, 11:00, 13:30, 14:30, 16:30, 19:00; **none after your 21:25 landing** | 1–1.5 h | [Pelago (Gray Line)](https://www.pelago.com/en/activity/pkzk1rw38-shared-arrival-transfer-guatemala-city-airport-to-antigua-guatemala-city/) |
 | 17 Dec | Antigua → Xela | **14:00** (Monte Verde); morning departures from 07:00 on Bookaway (unverified) | ~4 h | [Monte Verde](https://monteverdetours.rezdy.com/383146/shuttle-antigua-to-xela), [Bookaway](https://www.bookaway.com/routes/guatemala/antigua-to-quetzaltenango-xela) |
 | 18 Dec | Xela → Fuentes Georginas and back | **09:00**, 14:30 | ~40 min each way | [Living in Guatemala](https://livinginguatemala.com/activities/fuentes-georginas/) |
-| 24 Dec | Panajachel → Cobán → Lanquín | **~07:30** (AtitlanTour, Adrenalina; confirm when booking); a night shuttle leaves San Pedro at 20:00 the day before (Turisteando, Adrenalina) | 9.5–12 h | [Living in Guatemala](https://livinginguatemala.com/transport/lake-atitlan-to-semuc-champey/), [Turisteando](https://turisteando.wetravel.com/trips/shuttle-from-san-pedro-la-laguna-to-lanquin-semuc-champey-turisteando-1021460833) |
-| 27 Dec | Lanquín → Flores | **08:00** only (Adrenalina, Guatemala Transportation, Turisteando) | ~8–9 h | [Living in Guatemala](https://livinginguatemala.com/transport/lanquin-to-flores/), [Turisteando](https://turisteando.wetravel.com/trips/shuttle-shuttle-from-lanquin-to-flores-turisteando-7470215393) |
+| 24 Dec | Panajachel → Cobán → Lanquín | **07:30** (✅ booked through El Retiro; also AtitlanTour, Adrenalina); a night shuttle leaves San Pedro at 20:00 the day before (Turisteando, Adrenalina) | 9.5–12 h | [Living in Guatemala](https://livinginguatemala.com/transport/lake-atitlan-to-semuc-champey/), [Turisteando](https://turisteando.wetravel.com/trips/shuttle-from-san-pedro-la-laguna-to-lanquin-semuc-champey-turisteando-1021460833) |
+| 27 Dec | Lanquín → Flores | **07:30 from El Retiro** (✅ booked); 08:00 from central Lanquín (Adrenalina, Guatemala Transportation, Turisteando) | ~8–9 h | [Living in Guatemala](https://livinginguatemala.com/transport/lanquin-to-flores/), [Turisteando](https://turisteando.wetravel.com/trips/shuttle-shuttle-from-lanquin-to-flores-turisteando-7470215393) |
 | 28 Dec | Flores → Tikal | **04:30**, 06:00, 08:00, 10:00 (and a 03:00 sunrise tour); returns not published, unverified | ~1.5 h | [Universal Traveller](https://universal-traveller.com/flores-to-tikal-guatemala/) |
 | 29 Dec | Flores → Río Dulce | **06:00** (three agencies); one reseller shows 12:00 instead | ~4 h | [Living in Guatemala](https://livinginguatemala.com/transport/flores-to-rio-dulce/), [Bookaway](https://www.bookaway.com/routes/guatemala/flores-1-to-rio-dulce) |
 
 **How the holidays may affect them:**
 - **Christmas week is peak season.** Guatemalans travel home and to the lake and Petén between Christmas and the first week of January, and shuttles that run once a day (24, 27 and 29 Dec) can sell out. Book these 3–7 days ahead, not the day before ([Universal Traveller: getting around Guatemala](https://universal-traveller.com/how-to-get-around-guatemala/)).
-- **24 Dec (Nochebuena):** the day runs normally until early afternoon, then shops close and drivers go home for the family dinner, so evening departures are thin. Your Option 1 shuttle leaves Panajachel at ~07:30 and arrives about 17:00–19:30, which is late for that day. Ask the operator whether it runs, and if the answer is vague, book a [driver](#hiring-a-private-driver-for-some-legs) (Option 2) a week ahead, or take the night shuttle on the 23rd (my expectation, ~70 % confident; nothing published).
-- **25 Dec (Christmas Day):** the quietest day of the year: reduced public transport and most shops closed, especially in the morning after the midnight fireworks. You don't travel that day; ask your lodge whether tubing and the Grutas run.
+- **24 Dec (Nochebuena):** the day runs normally until early afternoon, then shops close and drivers go home for the family dinner, so evening departures are thin. Your shuttle (booked through El Retiro) leaves Panajachel at 07:30 and arrives about 17:00–19:30, which is late for that day. El Retiro says it runs every day; confirm again a few days before (my expectation that evening departures thin out is ~70 % confident; nothing published).
+- **25 Dec (Christmas Day):** the quietest day of the year: reduced public transport and most shops closed, especially in the morning after the midnight fireworks. You don't travel that day. El Retiro's restaurant is open, and its cave visit meets at 17:00; tubing on the day is still to confirm.
 - **19–21 Dec, the trek:** no transport to book. The bag drop (Q110 a bag, booked at the briefing on the 18th) takes your big bags from Xela to San Pedro.
 - **30–31 Dec and 1 Jan:** you're on the 30 Dec Litegua bus into the capital during the New Year rush, so buy the ticket the day before (already in the plan). You fly out at 02:30 on the 31st, before the New Year closures.
 
@@ -168,29 +168,27 @@ The daily departures each operator lists, for every shuttle on this route. **Non
 - [ ] **Airport → Antigua private transfer, 13 Dec at ~22:30** (Option 1 on [13 Dec](#sun-13-dec--land-2125-transfer-to-antigua)). Give them your flight number.
 - [x] **Acatenango, 15–16 Dec: booked.** Pre-trip meeting with the operator on **14 Dec at 17:00**. Check the pick-up time and place in your confirmation, and whether warm gear is included or needs renting on the 14th ([§2.1](#21-antigua--acatenango-1317-dec)).
 - [x] **Xela → Lake Atitlán trek, 19–21 Dec**, Quetzaltrekkers: **booked**. Watch for the confirmation email; the briefing is at 18:00 on the 18th ([§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec)).
-- [ ] **Lake Atitlán → Lanquín, 24 Dec.** For Option 1, book the Panajachel → Lanquín shuttle and ask whether it runs on Christmas Eve; for Option 2, book a private driver a week or more ahead ([24 Dec](#thu-24-dec--lake-atitlán--lanquín-by-shuttle-or-driver)).
-- [ ] **Lodging:** Antigua (13, 14 and 16 Dec — keep your bags at the hotel during Acatenango; [§2.1](#21-antigua--acatenango-1317-dec)), Xela (17–18, near the Quetzaltrekkers office; [§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec)), San Juan La Laguna (21–23; [§2.3](#23-lake-atitlán-2124-dec)), Lanquín town (24–26, with Christmas Eve dinner; [§2.4](#24-lanquín--semuc-champey-2427-dec)), Flores (27–28; [§2.5](#25-flores--tikal-2729-dec)), a river lodge in Río Dulce that collects guests from town, or a guesthouse in Livingston with the boat option (29; [§2.6](#26-río-dulce--back-to-the-airport-2931-dec)). Search [Booking.com](https://www.booking.com), [Hostelworld](https://www.hostelworld.com) or [Airbnb](https://www.airbnb.com). Choose places a shuttle can reach: in Lanquín, a lodge in town (the Flores shuttle collects only there), and in Flores, the island or the causeway.
+- [x] **Lanquín, 24–27 Dec: booked with El Retiro Lodge** (confirmed 11 Dec): 3 nights, the Panajachel shuttle on the 24th, tubing and the bat cave on the 25th, Semuc + K'anba on the 26th, and the 07:30 shuttle to Flores on the 27th. **Q3,255 for two, cash on arrival**, no deposit ([El Retiro package](#booked-el-retiro-lodge-package-2427-dec)).
+- [ ] **Lodging:** Antigua (13, 14 and 16 Dec — keep your bags at the hotel during Acatenango; [§2.1](#21-antigua--acatenango-1317-dec)), Xela (17–18, near the Quetzaltrekkers office; [§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec)), San Juan La Laguna (21–23; [§2.3](#23-lake-atitlán-2124-dec)), Lanquín (24–26: ✅ El Retiro; [§2.4](#24-lanquín--semuc-champey-2427-dec)), Flores (27–28; [§2.5](#25-flores--tikal-2729-dec)), a river lodge in Río Dulce that collects guests from town, or a guesthouse in Livingston with the boat option (29; [§2.6](#26-río-dulce--back-to-the-airport-2931-dec)). Search [Booking.com](https://www.booking.com), [Hostelworld](https://www.hostelworld.com) or [Airbnb](https://www.airbnb.com). Choose places a shuttle can reach: in Flores, the island or the causeway.
 
 **Book 1–2 weeks ahead:**
 - [ ] **🚲 Antigua bike ride, 14 Dec morning** with Old Town Outfitters ([§2.1](#21-antigua--acatenango-1317-dec))
 - [ ] **Tikal ticket for 28 Dec** at [Ministry of Culture ticket portal](https://boletos.culturaguate.gob.gt/en/) (foreigner category) ([§2.5](#25-flores--tikal-2729-dec))
-- [ ] **Semuc / K'anba** with your Lanquín hostel ([§2.4](#24-lanquín--semuc-champey-2427-dec))
 - [ ] **Day room near the airport, afternoon and evening of 30 Dec** (Option 1 or 2; [Wed 30 Dec](#wed-30-dec--río-dulce--guatemala-city-by-pullman-fly-at-0230))
 
 **Book 3–7 days ahead** (through your hotel, an agency, or online), and confirm pickup times the evening before:
 - [ ] Shuttle Antigua → Xela, **17 Dec** (Monte Verde at 14:00, or a morning one)
 - [ ] Hot-springs shuttle, **18 Dec, 09:00** (Option 2)
 - [ ] Zipline at the Reserva Natural Atitlán, **22 Dec, 11:00** (Option 1)
-- [ ] Shuttle Lanquín → Flores, **27 Dec, 08:00**
 - [ ] Tikal + Yaxhá day tour or the early Tikal shuttle, **28 Dec**
 - [ ] Shuttle Flores → Río Dulce, **29 Dec, 06:00**
 - [ ] Pullman Río Dulce → Guatemala City, **30 Dec, ~09:30** (buy at the Litegua office in Río Dulce on the 29th), or Puerto Barrios → Guatemala City if you sleep in Livingston (buy online on [Busbud](https://www.busbud.com/en-za/bus-company/litegua) or at the Puerto Barrios terminal)
-- [ ] Optional: a private driver for **17 Dec** (Chichicastenango on the way to Xela) or for **27 Dec** with the Candelaria caves stop
+- [ ] Optional: a private driver for **17 Dec** (Chichicastenango on the way to Xela)
 
 **Ask ahead** (nothing to book, but the hours are uncertain), by WhatsApp a few days before:
 - [ ] **Las Cumbres, Zunil** (18 Dec, only if you pick it over Fuentes Georginas): phone for its day-visit hours, which aren't published ([18 Dec](#fri-18-dec--an-easy-day-in-xela-and-the-trek-briefing-at-1800)). Fuentes Georginas' ~09:00–18:00 comes only from unofficial listings, so the shuttle agency can confirm it too.
 - [ ] **Your San Juan lodge** (23 Dec): whether the Mirador Kaqasiiwaan gate is still staffed at 16:30 ([23 Dec](#wed-23-dec--san-juan-at-your-own-pace-or-one-more-climb)).
-- [ ] **Your Lanquín lodge** (25 Dec): whether the Grutas de Lanquín open on Christmas Day, and whether visitors can stay past the official 17:00 closing to see the bats (or where to watch from outside); also whether tubing runs and the lodge serves meals that day ([25 Dec](#fri-25-dec--christmas-in-lanquín-caves-and-river-tubing-)).
+- [ ] **El Retiro** (25–26 Dec): what time tubing starts on Christmas Day and whether it runs; whether they'll hold dinner if the shuttle arrives late on the 24th (the kitchen closes at 20:30); and the Semuc tour's times on the 26th ([El Retiro package](#booked-el-retiro-lodge-package-2427-dec)).
 - [ ] **Your Flores hotel** (28 Dec, Option 2): whether the Tayasal lookout on San Miguel has reopened before you cross ([28 Dec](#mon-28-dec--tikal-with-or-without-yaxhá)).
 - [ ] **Your Río Dulce lodge** (29 Dec): whether Finca El Paraíso closes at 16:00 or 17:00 (plan on 16:00) and when the last colectivo back passes ([29 Dec](#tue-29-dec--flores--río-dulce-by-shuttle--hot-waterfall-)).
 
@@ -198,7 +196,7 @@ The daily departures each operator lists, for every shuttle on this route. **Non
 
 - Xela and the trek ([§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec)): the trek balance if you haven't paid online; gear deposit Q100 (€12, returned); bag drop Q110 (€13) per bag; poles Q20 (€2.4) each; Laguna Chicabal Q20 (€2.4); Fuentes Georginas Q60 (€7.1) if you go by bus (the shuttle includes it)
 - Lake Atitlán ([§2.3](#23-lake-atitlán-2124-dec)): lanchas Q20–Q35 (€2.4–€4.2) each per ride; kayak (optional, 22 Dec) about US$10–20 (≈ Q76–Q153, €9.1–€18) an hour; zipline at the Reserva Natural Atitlán (optional, 22 Dec) Q310–Q450 (€37–€53) each, entry included; Cerro Tzankujil Q20 (€2.4); Mirador Kaqasiiwaan Q20–Q30 (€2.4–€3.6); San Pedro volcano (optional, 23 Dec) Q100 (€12) each + guide Q150–Q200 (€18–€24); Rostro Maya, also called Indian Nose (optional) Q25–Q50 (€3.0–€5.9) each + guide Q50–Q100 (€5.9–€12)
-- Lanquín ([§2.4](#24-lanquín--semuc-champey-2427-dec)): tubing ~Q65–Q100 (€7.7–€12); Grutas de Lanquín Q30 (€3.6); Semuc Champey Q110 (€13); K'anba cave Q100 (€12)
+- Lanquín ([§2.4](#24-lanquín--semuc-champey-2427-dec)): **the El Retiro package, Q3,255 (€386) for two**, paid at check-in on the 24th (room, both shuttles, tubing, the bat cave, Semuc with K'anba, entry fees and a lunch box); meals and drinks on top, ≈ Q100–Q130 (€12–€15) for dinner for two
 - Petén ([§2.5](#25-flores--tikal-2729-dec)): Tikal guide Q150–Q300 (€18–€36) per group if you go without a tour; Yaxhá entry Q80 (€9.5)
 - Río Dulce ([§2.6](#26-río-dulce--back-to-the-airport-2931-dec)): Finca El Paraíso Q15–Q20 (€1.8–€2.4)
 
@@ -208,21 +206,21 @@ A rough estimate for **the two of you, 13–31 Dec, excluding flights and travel
 
 | Item | 🐔 Chicken bus | Low | High | Notes |
 |---|---|---|---|---|
-| **Transport** | ≈ Q2,570 (€305) | ≈ Q3,180 (€377) | ≈ Q5,660 (€671) | Every leg in the table below |
+| **Transport** | ≈ Q2,470 (€293) | ≈ Q3,080 (€365) | ≈ Q5,320 (€631) | Every leg in the table below |
 | **Lodging**, 14 nights | ≈ Q4,900 (€581) | ≈ Q4,900 (€581) | ≈ Q9,800 (€1,163) | ≈ Q350–Q700 (€42–€83) a night for a double; Christmas week is dearer. Three nights are included in the tours (the Acatenango camp on the 15th, the trek homestays on the 19th and 20th), and you fly on the night of the 30th |
 | **Acatenango tour**, 2 people (booked) | Q1,320 (€157) | Q1,320 (€157) | Q1,820 (€216) | The range from Soy Tours to OX Expeditions; replace it with what you paid ([§2.1](#21-antigua--acatenango-1317-dec)) |
 | **Xela → Atitlán trek**, 2 people (booked) | Q2,720 (€323) | Q2,720 (€323) | Q2,800 (€332) | Q1,250 each, plus the bag drop (Q110 a bag) → and poles ([§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec)) |
-| **Entry fees, boats, local guides** | ≈ Q1,600 (€190) | ≈ Q1,600 (€190) | ≈ Q2,200 (€261) | The cash list in [§1.4](#14-booking-checklist), for two, plus ≈ Q50–Q100 for the pickup truck to Semuc. The optional San Pedro volcano adds ≈ Q500–Q600 (€59–€71) |
+| **Entry fees, boats, local guides** | ≈ Q1,900 (€225) | ≈ Q1,900 (€225) | ≈ Q2,500 (€297) | The cash list in [§1.4](#14-booking-checklist), for two, including El Retiro's tours (Q1,030). The optional San Pedro volcano adds ≈ Q500–Q600 (€59–€71) |
 | **Tips for guides** | Q500 (€59) | Q500 (€59) | Q1,000 (€119) | Q50–Q100 (€5.9–€12) per person per day on Acatenango and the trek, plus smaller tips ([§3.1](#31-getting-by-in-guatemala)) |
 | **Food and drink** | ≈ Q3,750 (€445) | ≈ Q3,750 (€445) | ≈ Q6,750 (€801) | ≈ Q250–Q450 (€30–€53) a day for two, for 15 days; meals on Acatenango and the trek are included |
 | **🚲 Antigua bike ride**, 14 Dec, 2 people | ≈ Q856 (€102) | ≈ Q856 (€102) | ≈ Q1,299 (€154) | US$56–85 per person ([§2.1](#21-antigua--acatenango-1317-dec)). The guided lake ride on 23 Dec (optional) is about Q1,025 (€122) more for two |
 | **SIM card, toilets, snacks, extras** | ≈ Q400 (€47) | ≈ Q400 (€47) | ≈ Q800 (€95) | |
-| **Total for two** | **≈ Q18,600 (€2,210)** | **≈ Q19,200 (€2,280)** | **≈ Q32,100 (€3,810)** | |
-| **Per person** | **≈ €1,100** | **≈ €1,140** | **≈ €1,900** | |
+| **Total for two** | **≈ Q18,800 (€2,230)** | **≈ Q19,400 (€2,300)** | **≈ Q32,100 (€3,810)** | |
+| **Per person** | **≈ €1,120** | **≈ €1,150** | **≈ €1,900** | |
 
-**Where the money goes:** lodging and food are about half of it, and both are in your hands day by day. The fixed costs are Acatenango and the trek (~€480–€550) and the transport (~€380–€670). There's no credit-card deposit to hold and no damage excess to worry about.
+**Where the money goes:** lodging and food are about half of it, and both are in your hands day by day. The fixed costs are Acatenango and the trek (~€480–€550) and the transport (~€365–€630). There's no credit-card deposit to hold and no damage excess to worry about.
 
-**Transport, leg by leg**, for the two of you. "→" separates the cheap option from the comfortable one; 🐔 describes the chicken-bus column where it differs from Low. Lanchas, the Semuc pickup truck, the volcano-tour transport and tuk-tuks around the lake are in the entry-fees line above.
+**Transport, leg by leg**, for the two of you. "→" separates the cheap option from the comfortable one; 🐔 describes the chicken-bus column where it differs from Low. Lanchas, the Semuc transport, the volcano-tour transport and tuk-tuks around the lake are in the entry-fees line above.
 
 | Day | Leg | 🐔 Chicken bus (Q) | Low (Q) | High (Q) | How |
 |---|---|---|---|---|---|
@@ -231,8 +229,8 @@ A rough estimate for **the two of you, 13–31 Dec, excluding flights and travel
 | 17–18 Dec | Taxis in Xela | Q50 (€6) | Q50 (€6) | Q150 (€18) | Evenings, and to the trek start at 06:00 (my estimate) |
 | 18 Dec | Laguna Chicabal or the hot springs | Q40 (€5) | Q40 (€5) | Q400 (€47) | Chicken bus to Chicabal, ~Q10 each way → a taxi that waits, or the hot-springs shuttle at US$25 each incl. entry (my estimate) |
 | 21 Dec | San Pedro → San Juan, with your bags | Q20 (€2) | Q20 (€2) | Q40 (€5) | Tuk-tuk |
-| 24 Dec | San Juan → Lanquín | Q670 (€79) | Q670 (€79) | Q830 (€98) | Early lancha to Panajachel, Q25–35 each, + direct shuttle, US$40–50 each. A private driver instead is ≈ Q1,900–Q3,060 ([below](#hiring-a-private-driver-for-some-legs)). 🐔 Not feasible: 12 h+ through Guatemala City |
-| 27 Dec | Lanquín → Flores | Q610 (€72) | Q610 (€72) | Q690 (€82) | Shared shuttle, US$40–45 each, + a tuk-tuk. 🐔 No published public route |
+| 24 Dec | San Juan → Lanquín | Q610 (€72) | Q610 (€72) | Q610 (€72) | Early lancha to Panajachel, Q25–35 each, + El Retiro's shuttle, Q550 for two (booked). 🐔 Not feasible: 12 h+ through Guatemala City |
+| 27 Dec | Lanquín → Flores | Q570 (€68) | Q570 (€68) | Q570 (€68) | El Retiro's shuttle, Q550 for two (booked), + a tuk-tuk. 🐔 No published public route |
 | 28 Dec | Tikal (and Yaxhá) | ≈ Q200 (€24) | Q300 (€36) | Q840 (€100) | Tikal shuttle, ≈ Q150 each return (my estimate) → Tikal + Yaxhá day tour, US$55 each, guide and transport included. 🐔 Public minibus from Santa Elena, ~US$7 each way (Rome2rio, unconfirmed) |
 | 29 Dec | Flores → Río Dulce | ≈ Q180 (€21) | Q350 (€42) | Q650 (€77) | Shared shuttle, US$23–36 each, + the lodge's boat if it charges. 🐔 A Petén–capital pullman, US$12–24 each, + the boat |
 | 29 Dec | Finca El Paraíso and back | Q60 (€7) | Q60 (€7) | Q350 (€42) | El Estor colectivo, ~Q15 each way → a taxi (my estimate) |
@@ -691,12 +689,12 @@ If the trek's sunrise viewpoint on the 21st wasn't the **[Rostro Maya](https://w
 #### Thu 24 Dec — Lake Atitlán → Lanquín, by shuttle or driver
 **The day's plan**
 - **The trip's longest travel day, on Christmas Eve.** Choose one:
-  - **Option 1:** 🚐 **the direct shuttle from Panajachel, ~06:15–~18:30.**
+  - **Option 1 (✅ booked through El Retiro):** 🚐 **the direct shuttle from Panajachel, ~06:15–~18:30.**
     - **06:15–07:00** ⛵ The first lancha from San Juan to Panajachel (≈ Q25–Q35 each; ask your lodge the evening before when it leaves).
-    - **07:30–~18:00** 🚐 **Shared shuttle Panajachel → Lanquín**, about US$40–50 (≈ Q306–Q383, €36–€45) each; AtitlanTour quotes ~9.5 h and Adrenalina ~12 h, via Guatemala City and Cobán ([Living in Guatemala: Lake Atitlán to Semuc Champey](https://livinginguatemala.com/transport/lake-atitlan-to-semuc-champey/)). It arrives after dark, but drops you in Lanquín village. Ask whether it runs on Christmas Eve.
+    - **07:30–~18:00** 🚐 **Shared shuttle Panajachel → Lanquín**, part of the El Retiro package (Q550 for two; on its own about US$40–50 (≈ Q306–Q383, €36–€45) each); AtitlanTour quotes ~9.5 h and Adrenalina ~12 h, via Guatemala City and Cobán ([Living in Guatemala: Lake Atitlán to Semuc Champey](https://livinginguatemala.com/transport/lake-atitlan-to-semuc-champey/)). It arrives after dark; El Retiro says it leaves every day at 07:30.
   - **Option 2:** 🚗 **a private driver from San Juan, 07:00–~15:30**, door to door (~8.5 h), ≈ US$250–400 (≈ Q1,900–Q3,060, €225–€365) for the car (my estimate from the per-kilometre rate; see [private drivers](#hiring-a-private-driver-for-some-legs)). Book it a week or more ahead: drivers want to be home for Nochebuena.
 - **No chicken-bus option today:** by public buses it means changing at Los Encuentros and crossing **Guatemala City** (where bus robberies are concentrated) for the Cobán pullman and a minibus on to Lanquín, 12 h or more with bags, on Christmas Eve. Not worth the ~Q500 (€59) it would save the two of you.
-- **Evening:** 🎄 **Nochebuena at your Lanquín lodge:** book Christmas Eve dinner with the lodge ahead (tamales and *ponche* if they do them), then the midnight fireworks.
+- **Evening:** 🎄 **Nochebuena at El Retiro:** check in and pay in cash, dinner at the lodge restaurant (open on the 24th; the kitchen closes at 20:30, so message them from the shuttle if you're running late), then the midnight fireworks.
 
 **Another way to do it: the night shuttle on the 23rd.** Turisteando and Adrenalina run a shuttle from San Pedro at **20:00** that reaches Lanquín at about **06:00** (US$45–60 (≈ Q344–Q459, €41–€54) each, ~10–11 h) ([Turisteando](https://turisteando.wetravel.com/trips/shuttle-from-san-pedro-la-laguna-to-lanquin-semuc-champey-turisteando-1021460833), [Living in Guatemala](https://livinginguatemala.com/transport/lake-atitlan-to-semuc-champey/)). You'd give up the last night at the lake and sleep sitting up, but you'd avoid travelling on Christmas Eve and gain a whole day in Lanquín. It's not in the calendar.
 
@@ -706,7 +704,8 @@ If the trek's sunrise viewpoint on the 21st wasn't the **[Rostro Maya](https://w
 >
 > - 🚶 **Distances (estimates):** 21 Dec: the trek's last ~15 km; 22 Dec 3–6 km (Tzankujil, village); 23 Dec 3–6 km, or 8–11 km with San Pedro volcano, or 12–20 km by bike; 24 Dec 0–2 km ([day table](#11-the-trip-at-a-glance)).
 > - 🛏️ **Sleep:** San Juan La Laguna, 3 nights (21, 22 and 23 Dec). **Book now** on [Booking.com](https://www.booking.com), [Hostelworld](https://www.hostelworld.com) or [Airbnb](https://www.airbnb.com) ([§1.4](#14-booking-checklist)). A lodge near the dock makes the boats easy.
-> - 📅 **Book now:** the 24 Dec transport to Lanquín (the shuttle, or a driver a week or more ahead) ([§1.4](#14-booking-checklist)).
+> - 📅 **Booked:** the 24 Dec shuttle to Lanquín, through El Retiro ([§1.4](#14-booking-checklist)).
+> - 💵 **Bring ≈ Q4,000 in cash for Lanquín** (the Q3,255 El Retiro package plus meals). Draw it in Xela before the trek or at a Panajachel ATM on the 24th; a single withdrawal is often capped at around Q2,000–Q3,000, so use two cards or two days.
 > - 💵 **Pay on the spot, in cash; there are no ATMs in San Juan or Santa Clara** (Panajachel has some) ([§1.4](#14-booking-checklist), [§3.1](#31-getting-by-in-guatemala)):
 > -   - Lanchas: Q20–Q35 (€2.4–€4.2) each per ride
 > -   - Kayak (optional, 22 Dec morning): about US$10 (≈ Q76, €9.1) an hour single, US$20 (≈ Q153, €18) double
@@ -743,45 +742,56 @@ If the trek's sunrise viewpoint on the 21st wasn't the **[Rostro Maya](https://w
 **The day's plan**
 - **08:00–12:30** 🛌 Free: a slow Christmas breakfast at the lodge after the night's fireworks; a hammock, the river, nothing planned. No travel today.
 - **12:30–13:00** Lunch.
-- **13:00–16:00** 🏊 River tubing on the Río Lanquín (arranged by your lodge, if it runs on Christmas Day).
-- **17:00–18:30** 🦇 Grutas de Lanquín at dusk, a short walk or tuk-tuk from town, to watch the bats stream out.
+- **13:00–16:00** 🏊 River tubing on the Río Lanquín (in the El Retiro package; ask them for the start time).
+- **17:00–18:30** 🦇 Grutas de Lanquín at dusk to watch the bats stream out: **meet at El Retiro's reception at 17:00**; transport and entry included.
 - **Evening:** dinner at the lodge.
 
-**River tubing** costs ~Q65–Q100 (€7.7–€12) each, arranged by your hostel. The **[Grutas de Lanquín](https://www.google.com/maps/search/?api=1&query=Grutas+de+Lanquin)** (Q30 (€3.6) for foreigners) are a cave where thousands of bats stream out of the mouth at dusk. **Hours:** officially 08:00–17:00 daily, but the bats come out after that (one visitor saw them start at 18:30), and sunset is ~17:30. Ask your lodge whether the guards let visitors stay, or watch from outside the entrance; and whether it opens on Christmas Day at all.
-> 🎄 It's Christmas Day, so some operators may not run, and the guidebook warns that most restaurants close. Message your lodge a few days ahead to check that tubing runs and that it serves lunch and dinner on the 25th.
+**River tubing** is Q100 (€12) each in the El Retiro package. The **[Grutas de Lanquín](https://www.google.com/maps/search/?api=1&query=Grutas+de+Lanquin)** (Q30 (€3.6) for foreigners; El Retiro's visit is Q90 each with transport) are a cave where thousands of bats stream out of the mouth at dusk. **Hours:** officially 08:00–17:00 daily, but the bats come out after that (one visitor saw them start at 18:30), and sunset is ~17:30. Ask your lodge whether the guards let visitors stay, or watch from outside the entrance; and whether it opens on Christmas Day at all.
+> 🎄 It's Christmas Day, and the guidebook warns that most restaurants close. El Retiro's restaurant is open as usual (06:00–20:30). Ask a few days ahead what time tubing starts that day.
 
 #### Sat 26 Dec — Semuc Champey 🏊
 **The day's plan**
-- **~07:30** 🛻 Lodge pickup truck from Lanquín to Semuc Champey.
-- **08:00–16:00** 🏊 At Semuc: K'anba cave first, then El Mirador, then the pools (early or late, to avoid the 10:30–15:00 crowds).
-- **~16:00** 🛻 Pickup back to Lanquín.
-- **Evening:** 🛌 free, at the lodge. Pack; the shuttle leaves at 08:00 tomorrow.
+- **08:20** 🛻 Meet at El Retiro's reception; the tour leaves at 08:30.
+- **09:15–17:00** 🏊 El Retiro's guided day: K'anba cave 09:15, waterfall and rope swing, lunch box at 12:30, Semuc entrance 13:30, El Mirador 14:30, the pools 15:30, back at the lodge ~17:00. These are the times on [El Retiro's tour page](https://www.elretirolodgelanquin.com/tours); confirm them when you arrive.
+- **Evening:** 🛌 free, at the lodge. Pack; the shuttle leaves at 07:30 tomorrow.
 
-- **Hours:** **Tuesday to Sunday, 08:00–16:00**, closed on Mondays (CONAP; [AGN](https://agn.gt/cual-es-el-protocolo-para-ingresar-a-semuc-champey/)). The 26th is a Saturday, so it's open; be out of the pools by 16:00.
-- **Park entry:** sources disagree. Q50 (€5.9) for foreigners is the older figure, and one current tour listing says Q110 (€13). **Bring Q110 (€13) each in cash.**
+- **Hours:** **Tuesday to Sunday, 08:00–16:00**, closed on Mondays (CONAP; [AGN](https://agn.gt/cual-es-el-protocolo-para-ingresar-a-semuc-champey/)). The 26th is a Saturday, so it's open. El Retiro's schedule has you in the pools from 15:30, after the crowds; I'm not sure how that fits the 16:00 closing, so ask the guide how long you get there.
+- **Park entry and K'anba:** both are included in the El Retiro tour, with a lunch box.
 - **Getting there:** the last ~10 km **from Lanquín to the Semuc Champey entrance** are very rough (about 30 minutes), so everyone takes the hostels' 4×4 pickup trucks, with benches in the back.
-- **Book through your lodge, not on the street:** every Lanquín lodge sells Semuc tours, and the guidebook warns that the town has plenty of scammers selling them in the street.
+- **✅ Booked with El Retiro** (Q650 for two, all fees included). Don't buy tours from street sellers in town; the guidebook warns about scammers.
 - **Suggested day:** start with the **K'anba cave** (candlelit, partly swimming, with a rope swing and waterfall). Then climb to **El Mirador** (30–40 min, steep) for the classic view from above. Finish by swimming in the pools, before the afternoon crowds or after them.
 
 | Option | Price | Rating / notes | Book |
 |---|---|---|---|
 | **[Greengos](https://www.google.com/maps/search/?api=1&query=Greengos+Hostel+Semuc+Champey)** (hostel by the park entrance) | K'anba cave Q100 (€12) (09:15–12:00); "Extreme Tubing" Q100 (€12) (14:00–17:00) | 10-minute walk to the pools, so visit them on your own | [Booking.com](https://www.booking.com/searchresults.html?ss=Greengos+Semuc+Champey) |
 | **Marvelus Travel**: Semuc + K'anba guided tour from Lanquín | Q268–Q275 (€32–€33; listed as US$35–36); park entry (Q110 (€13)) not included | 8.8–9.0/10 on Expedia/Travelocity; bilingual guide; transport from Lanquín included | [Marvelus on Expedia](https://www.expedia.com/things-to-do/from-lanquin-semuc-champey-park-and-kanba-cave-guided-tour.a4569960.activity-details) |
-| **[El Retiro](https://www.google.com/maps/search/?api=1&query=El+Retiro+Lodge+Lanquin)** (lodge on the river) | cave-and-pools itinerary; ask for the price | riverside lodge | [Booking.com](https://www.booking.com/searchresults.html?ss=El+Retiro+Lanquin) |
+| **[El Retiro](https://www.google.com/maps/search/?api=1&query=El+Retiro+Lodge+Lanquin)** (lodge on the river) ✅ **booked** | Q325 (€39) each, park and K'anba entry and a lunch box included | riverside lodge; pools mid-afternoon, after the crowds | WhatsApp +502 4638 3008 |
 
 🇪🇸 **Spanish tip:** you can buy the K'anba cave entry directly at the cave mouth and join a local guide group in Spanish. Tours leave every half hour.
 
-#### Where to stay in Lanquín (24–26 Dec)
-Book soon, because Christmas week is busy, and make sure the lodge knows you arrive on the evening of the 24th (after dark if you come by shuttle) and want Christmas Eve dinner. Look on [Booking.com](https://www.booking.com) and [Hostelworld](https://www.hostelworld.com) for "Lanquín" or "Semuc Champey". The guidebook's picks are **Zephyr Lodge** (a big, busy backpacker hostel), **Hostal Oasis** (bungalows on the riverbank) and **El Sueño de Tansú** (simple, stylish rooms with a balcony over the valley); ask each where it is relative to the town centre and the 08:00 shuttle on the 27th. **Pick a lodge in Lanquín town**, or one whose own shuttle meets the Flores shuttles: Adrenalina's Lanquín → Flores shuttle (27 Dec) collects only from central Lanquín hotels, not from those near Semuc. Staying by the park (Greengos) saves the pickup ride on the 26th but makes the 27th harder; ask the lodge whether it runs you into town for the 08:00 shuttle.
+#### Booked: El Retiro Lodge package (24–27 Dec)
+**[El Retiro Lodge](https://www.elretirolodgelanquin.com)**, on the river just outside Lanquín (WhatsApp +502 4638 3008), confirmed on 11 Dec. **Everything is paid in cash (quetzales) at check-in; no deposit.** Ask them to confirm the booking in writing on WhatsApp, since there's no deposit to show for it.
+
+| Item, for two | Price | Details |
+|---|---|---|
+| Private room, 3 nights (24, 25, 26 Dec) | Q1,125 (€133) | |
+| Shuttle Panajachel → Lanquín, 24 Dec | Q550 (€65) | Leaves Panajachel 07:30 |
+| River tubing, 25 Dec | Q200 (€24) | Start time to confirm |
+| Grutas de Lanquín (bat cave), 25 Dec | Q180 (€21) | Meet at reception 17:00; transport and entry included |
+| Semuc Champey + K'anba tour, 26 Dec | Q650 (€77) | Park and K'anba entry and a lunch box included |
+| Shuttle Lanquín → Flores, 27 Dec | Q550 (€65) | Leaves the lodge 07:30 |
+| **Total** | **Q3,255 (€386)** | |
+
+**Restaurant:** open on the 24th and 25th, 06:00–20:30. Lunch 12:00–17:00 and dinner 17:00–20:30 are à la carte, mains Q40–Q55 (€4.7–€6.5) ([menu](https://www.elretirolodgelanquin.com/restaurant-bar)). Budget ≈ Q200–Q300 (€24–€36) a day for two for food and drinks, so bring **≈ Q4,000 (€475) in cash** for the three days.
 
 #### Sun 27 Dec — Lanquín → Flores by driver or shuttle
 **The day's plan**
-- **08:00–16:00** (07:00–16:30 with Option 2) Choose one:
-  - **Option 1:** 🚐 **shared shuttle Lanquín → Flores** (~8 h, via the Sayaxché ferry), about US$40–45 (≈ Q306–Q344, €36–€41) each. It's **one departure a day, at 08:00** (Adrenalina, Guatemala Transportation and Turisteando all list it), so book 3+ days ahead in Christmas week. Adrenalina's stops at the "I ❤ Petén" letters at the entrance to Flores ([Living in Guatemala: Lanquín to Flores](https://livinginguatemala.com/transport/lanquin-to-flores/)).
-  - **Option 2:** 🚗 **a private driver with a stop at the Cuevas de Candelaria, 07:00–~16:30**, US$325 (≈ Q2,490, €295) for the car (same source; ask what two hours' stop adds), straight to your hotel ([private drivers](#hiring-a-private-driver-for-some-legs)). About 07:00–10:00 to the caves, 10:00–12:00 inside, then 12:00–16:30 on to Flores.
+- **07:30–~15:30** The shuttle to Flores (✅ Option 1, booked):
+  - **Option 1 (✅ booked):** 🚐 **shared shuttle Lanquín → Flores** (~8 h, via the Sayaxché ferry), **from El Retiro at 07:30**, part of the package (Q550 for two). On its own it's about US$40–45 (≈ Q306–Q344, €36–€41) each, at 08:00 from central Lanquín (Adrenalina, Guatemala Transportation and Turisteando all list it). Adrenalina's stops at the "I ❤ Petén" letters at the entrance to Flores ([Living in Guatemala: Lanquín to Flores](https://livinginguatemala.com/transport/lanquin-to-flores/)).
+  - **Option 2 (not chosen; you'd forfeit the package shuttle):** 🚗 **a private driver with a stop at the Cuevas de Candelaria, 07:00–~16:30**, US$325 (≈ Q2,490, €295) for the car (same source; ask what two hours' stop adds), straight to your hotel ([private drivers](#hiring-a-private-driver-for-some-legs)). About 07:00–10:00 to the caves, 10:00–12:00 inside, then 12:00–16:30 on to Flores.
     - **The caves:** a limestone system about 22 km long, with huge chambers and an underground river, just off the road between Chisec and Raxruhá. Community entrances such as Mucbilhá run walks and **tubing on the underground river** with a helmet and torch (bring swimwear). Fees aren't published: a 2021 report gave Q50 including the tube at Mucbilhá, so expect more; the park is listed as open 08:00–17:00 ([Living in Guatemala: Candelaria caves](https://livinginguatemala.com/activities/candelaria-caves/)). Ask the driver which entrance he or she knows.
 - **No chicken-bus option today:** Living in Guatemala found no published public bus on this route, only chains of minibuses (via Cobán or Raxruhá and Sayaxché) with unknown times, on a Sunday after Christmas ([Living in Guatemala: Lanquín to Flores](https://livinginguatemala.com/transport/lanquin-to-flores/)). Take the shuttle.
-- **16:00–16:30** 🛺 Tuk-tuk onto the island, check in (with Option 2 the driver drops you at the hotel).
+- **~15:30–16:30** 🛺 Tuk-tuk onto the island, check in.
 - **16:30–17:45** 🚶 Free: walk round the island's lakeside promenade at sunset, and 💵 **draw cash** for Tikal (no ATMs there). It's a Sunday and the banks are shut, so look for an ATM in a shopping centre or supermarket.
 - **18:00–21:00** 🍽 Dinner in Flores. Confirm tomorrow's pickup time. Early night.
 
@@ -790,14 +800,11 @@ The road goes north via Raxruhá and Sayaxché, where a small **ferry crosses th
 > **📋 Practical notes for this stop**
 >
 > - 🚶 **Distances (estimates):** 24 Dec 0–1 km; 25 Dec 1–3 km (caves; tubing is floating); 26 Dec 4–7 km (K'anba cave, El Mirador, the pools); 27 Dec 1–3 km (the Flores promenade), plus 1–2 km in the caves with Option 2 ([day table](#11-the-trip-at-a-glance)).
-> - 🛏️ **Sleep:** Lanquín town, 3 nights (24, 25 and 26 Dec). **Book now**; Christmas week is busy ([§1.4](#14-booking-checklist)).
-> - 📅 **Book 1–2 weeks ahead:** Semuc Champey and K'anba with your Lanquín hostel, and ask whether tubing runs on Christmas Day. **Book 3–7 days ahead:** the 27 Dec shuttle to Flores ([§1.4](#14-booking-checklist)).
-> - 💵 **Cash: bring it with you.** I'm not sure Lanquín has a reliable ATM, so don't count on one; draw enough in Xela or Panajachel for these three days ([§3.1](#31-getting-by-in-guatemala)). **Pay on the spot, in cash** ([§1.4](#14-booking-checklist)):
-> -   - River tubing: ~Q65–Q100 (€7.7–€12) each
-> -   - Grutas de Lanquín: Q30 (€3.6) each
-> -   - Semuc Champey: bring Q110 (€13) each
-> -   - K'anba cave: Q100 (€12) each
-> -   - The hostel pickup truck from Lanquín to Semuc: ask your hostel for the fare
+> - 🛏️ **Sleep:** El Retiro Lodge, 3 nights (24, 25 and 26 Dec), ✅ booked ([El Retiro package](#booked-el-retiro-lodge-package-2427-dec)).
+> - 📅 **Booked:** tubing, the bat cave, Semuc + K'anba, and the 07:30 shuttle to Flores on the 27th, all with El Retiro. Still to ask: what time tubing starts on Christmas Day.
+> - 💵 **Cash: bring ≈ Q4,000 (€475) with you.** I'm not sure Lanquín has a reliable ATM, so don't count on one; draw it in Xela or Panajachel ([§3.1](#31-getting-by-in-guatemala)). **Pay in cash at check-in** ([§1.4](#14-booking-checklist)):
+> -   - The El Retiro package: Q3,255 (€386) for two, all entry fees included
+> -   - Meals and drinks: ≈ Q200–Q300 (€24–€36) a day for two
 > - 🏊 **Swimming:** river tubing (25 Dec), and the Semuc pools and K'anba cave (26 Dec); see [§3.6](#36-swimming-spots-on-the-route).
 > - 🌙 **After dark:** stay at your lodge. The roads are dark and unlit, and there's nothing to walk to ([§3.4](#34-safety--where-to-be-careful-at-night)).
 > - 🦟 **Mosquitoes:** you're in the lowlands now, where dengue mosquitoes bite **by day**. Use DEET or picaridin repellent ([§3.3](#33-health)).
@@ -944,7 +951,7 @@ Search all: [Booking.com: Río Dulce hotels](https://www.booking.com/pool/city/g
 
 #### Money
 - **The currency is the quetzal (Q).** At the time of writing, €1 ≈ Q8.43. Carry **small notes** (Q5–Q50). Tuk-tuks, chicken buses, boats, market stalls and park gates often can't change a Q200 note.
-- **Cash is essential:** San Juan and Santa Clara have no ATMs ([§2.3](#23-lake-atitlán-2124-dec)), Tikal has none ([§2.5](#25-flores--tikal-2729-dec)), Lanquín may not have a reliable one ([§2.4](#24-lanquín--semuc-champey-2427-dec)), and many park gates, lanchas, buses and tuk-tuks take cash only. Draw money in Antigua ([§2.1](#21-antigua--acatenango-1317-dec)), Xela ([§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec)) and Flores ([§2.5](#25-flores--tikal-2729-dec)). Panajachel has ATMs too. I'm about 80 % sure Río Dulce town has bank ATMs ([§2.6](#26-río-dulce--back-to-the-airport-2931-dec)). Shuttles booked online are paid by card; those booked at an agency usually in cash.
+- **Cash is essential:** San Juan and Santa Clara have no ATMs ([§2.3](#23-lake-atitlán-2124-dec)), Tikal has none ([§2.5](#25-flores--tikal-2729-dec)), Lanquín may not have a reliable one ([§2.4](#24-lanquín--semuc-champey-2427-dec)), and many park gates, lanchas, buses and tuk-tuks take cash only. Lanquín is the biggest cash bill of the trip (≈ Q4,000 for El Retiro and meals, paid at check-in). Draw money in Antigua ([§2.1](#21-antigua--acatenango-1317-dec)), Xela ([§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec)) and Flores ([§2.5](#25-flores--tikal-2729-dec)). Panajachel has ATMs too. I'm about 80 % sure Río Dulce town has bank ATMs ([§2.6](#26-río-dulce--back-to-the-airport-2931-dec)). Shuttles booked online are paid by card; those booked at an agency usually in cash.
 - **Use ATMs inside banks or shopping centres** during opening hours (banks are usually open 09:00–17:00 Monday to Friday and 09:00–13:00 on Saturday), not stand-alone street machines, where card skimming is more common. Cover the keypad as you type your PIN.
 - **Tipping:** about 10 % in sit-down restaurants (check whether *propina* is already on the bill). For hiking guides (Acatenango [§2.1](#21-antigua--acatenango-1317-dec), the trek's volunteer guides [§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec)), Q50–Q100 (€5.9–€12) per person per day is usual. Round up for drivers, and a few quetzales for whoever lifts your bags onto a shuttle roof.
 
@@ -1086,8 +1093,8 @@ Guatemala has high violent-crime rates overall, but most of it is gang-related a
 | 2 | Temascal (Maya sweat bath) on the trek | 19 or 20 Dec | Steam bath | Hot | included | [§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec) |
 | 3 | Lake Atitlán around San Juan / San Pedro | 21–23 Dec | Lake | Cool | – | [§2.3](#23-lake-atitlán-2124-dec) |
 | 4 | Cerro Tzankujil, Lake Atitlán | 22 Dec | Lake, 12 m jump platform, lifeguard | Cool, clear | Q20 (€2.4) | [§2.3](#23-lake-atitlán-2124-dec) |
-| 5 | Río Lanquín / Cahabón | 25 Dec | River tubing | Cool | ~Q65–Q100 (€7.7–€12) | [§2.4](#24-lanquín--semuc-champey-2427-dec) |
-| 6 | Semuc Champey + K'anba cave | 26 Dec | Turquoise limestone pools, cave swim | Cool, clear | ~Q110 (€13) + Q100 (€12) | [§2.4](#24-lanquín--semuc-champey-2427-dec) |
+| 5 | Río Lanquín / Cahabón | 25 Dec | River tubing | Cool | Q100 (€12), in the El Retiro package | [§2.4](#24-lanquín--semuc-champey-2427-dec) |
+| 6 | Semuc Champey + K'anba cave | 26 Dec | Turquoise limestone pools, cave swim | Cool, clear | In the El Retiro tour | [§2.4](#24-lanquín--semuc-champey-2427-dec) |
 | 7 | Lake Petén Itzá: Jorge's Rope Swing at San Miguel, or a dock in Flores | 28 Dec (Option 2) | Lake, rope swing into deep water | Warm | about Q20–Q25 (€2.4–€3.0); hours not published | [§2.5](#25-flores--tikal-2729-dec) |
 | 8 | Finca El Paraíso | 29 Dec | Hot waterfall into a cool river | Hot and cold | ~Q15–Q20 (€1.8–€2.4) | [§2.5](#25-flores--tikal-2729-dec) |
 | 9 | Río Dulce lodge docks/pools | 29–30 Dec | River or pool | Warm | – | [§2.6](#26-río-dulce--back-to-the-airport-2931-dec) |
@@ -1130,6 +1137,7 @@ Naturist-specific sites such as [Naturist BnB](https://naturistbnb.com) list few
 
 Versions follow [semantic versioning](https://semver.org): the **first number** changes when the plan or the shape of the guide changes, the **second** when content is added, the **third** for corrections and clarifications.
 
+- **3.7.0** · Lanquín is booked: the El Retiro Lodge package for 24–27 Dec ([El Retiro package](#booked-el-retiro-lodge-package-2427-dec)), with its prices, times and restaurant hours. The 24 Dec and 27 Dec shuttles are booked through the lodge (the Flores one leaves at 07:30), the Semuc day follows El Retiro's schedule, and the cash, budget and booking checklist are updated.
 - **3.6.0** · A recommended-equipment section ([§1.7](#17-recommended-equipment)): temperatures to pack for at each stop, and what to bring, borrow or rent for bags and theft, clothes, footwear, hiking, caves and water, and electronics, with what the Acatenango operators and Quetzaltrekkers lend.
 - **3.5.3** · The booking checklist is in order of lead time: book now, then 1–2 weeks ahead, then 3–7 days ahead.
 - **3.5.2** · An "Ask ahead" list in the booking checklist for the uncertain hours: Las Cumbres, Mirador Kaqasiiwaan, the Grutas de Lanquín on Christmas Day, the Tayasal lookout and Finca El Paraíso.
