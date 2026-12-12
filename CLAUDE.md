@@ -3,6 +3,11 @@
 Trip guide for two hikers, **13–31 Dec 2026**, rental car picked up and returned at
 Guatemala City airport (GUA). Published at https://toldry.github.io/guatemala-trip-2026/
 
+> **The car-free guide (`src/public-transport.md`, `/public-transport/`) is THE
+> main version from 12 Dec 2026.** Put all new changes there (and in
+> `src/calendar_public_transport.py`). Don't update the car guide
+> (`src/versions/*.md`, `src/calendar.py`) any more; its last version is 7.4.1.
+
 ## Repo layout
 
 - `src/versions/<semver>.md` — one markdown source per guide version. Latest is the

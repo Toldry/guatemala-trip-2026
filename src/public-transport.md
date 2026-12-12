@@ -1,7 +1,7 @@
 # Guatemala by shuttle, bus and boat · 13–31 December 2026
 ### Two hikers, no car, lots of swimming
 
-> **Version 3.7.0, 11 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
+> **Version 3.8.0, 12 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
 > Photos load from Wikimedia Commons; once you've opened the guide online, they're saved for [offline use](#keep-the-guide-on-your-phones-offline).
 > 📅 [Add the trip to your calendar](#16-add-the-trip-to-your-calendar).
 
@@ -51,6 +51,7 @@ gantt
     axisFormat %d
     tickInterval 1day
     section Highlands
+    Early arrival, one of you      :e1, 2026-12-11, 2d
     Land 21h25, transfer → Antigua  :a1, 2026-12-13, 2d
     Acatenango overnight            :crit, a2, 2026-12-15, 2d
     Shuttle → Xela, trek briefing   :a3, 2026-12-17, 2d
@@ -71,7 +72,9 @@ gantt
 
 | Date | Where you sleep | Main activity | 🏊 Swim? | Getting there | 🚶 Walk (km) | 🚲 Bike (km) | Details |
 |---|---|---|---|---|---|---|---|
-| Sun 13 | Antigua | Land at 21:25 → transfer to Antigua | – | private transfer, ~1 h | 0–1 | – | [§2.1 · 13 Dec](#sun-13-dec--land-2125-transfer-to-antigua) |
+| Fri 11 | Antigua | ⚡ **Early arrival, one of you:** land 11:00 → Antigua; bouldering | – | 🚐 shuttle or 🚕 Uber, ~1–1.5 h | 1–3 | – | [§2.1 · 11 Dec](#fri-11-dec--early-arrival-land-1100-get-to-antigua-) |
+| Sat 12 | Antigua | ⚡ One of you: Pacaya volcano, outdoor climbing, or farms | – | tour transport or tuk-tuk | 3–6 | – | [§2.1 · 12 Dec](#sat-12-dec--early-arrival-pacaya-or-real-rock-) |
+| Sun 13 | Antigua | ⚡ Day: coffee or chocolate (one of you). Land at 21:25 → transfer to Antigua | – | private transfer, ~1 h | 0–1 | – | [§2.1 · 13 Dec](#sun-13-dec--land-2125-transfer-to-antigua) |
 | Mon 14 | Antigua | 🚲 Morning bike ride; Cerro de la Cruz | – | on foot | 5–9 | 15–20 | [§2.1 · 14 Dec](#mon-14-dec--antigua-with-a-morning-bike-ride-) |
 | Tue 15 | Acatenango camp | Overnight volcano hike | – | tour transport | 6–13 | – | [§2.1 · 15 Dec](#tue-15-dec--acatenango-day-1-hike-up-to-camp-) |
 | Wed 16 | Antigua | Summit at sunrise, descend | – | tour transport | 8–11 | – | [§2.1 · 16 Dec](#wed-16-dec--acatenango-day-2-summit-at-sunrise-back-to-antigua-) |
@@ -165,6 +168,7 @@ The daily departures each operator lists, for every shuttle on this route. **Non
 
 **Book now** (peak season, Christmas week):
 
+- [ ] **Early arrival, one of you, 11–13 Dec:** the Antigua hotel for 11 and 12 Dec too, ideally the one you keep from 13 Dec; the 14:30 airport shuttle on 11 Dec ([Fri 11 Dec](#fri-11-dec--early-arrival-land-1100-get-to-antigua-)); Pacaya or the Amatitlán climbing day on 12 Dec ([Sat 12 Dec](#sat-12-dec--early-arrival-pacaya-or-real-rock-)); a coffee tour or the ChocoMuseo workshop on 13 Dec ([Sun 13 Dec](#sun-13-dec--land-2125-transfer-to-antigua)).
 - [ ] **Airport → Antigua private transfer, 13 Dec at ~22:30** (Option 1 on [13 Dec](#sun-13-dec--land-2125-transfer-to-antigua)). Give them your flight number.
 - [x] **Acatenango, 15–16 Dec: booked.** Pre-trip meeting with the operator on **14 Dec at 17:00**. Check the pick-up time and place in your confirmation, and whether warm gear is included or needs renting on the 14th ([§2.1](#21-antigua--acatenango-1317-dec)).
 - [x] **Xela → Lake Atitlán trek, 19–21 Dec**, Quetzaltrekkers: **booked**. Watch for the confirmation email; the briefing is at 18:00 on the 18th ([§2.2](#22-xela--the-trek-to-lake-atitlán-1721-dec)).
@@ -421,9 +425,69 @@ All times are Guatemala time (UTC−6).
 
 ![Map of Antigua, the volcanoes and the airport]({{ "/maps/nocar-04-antigua.png" | relative_url }})
 
+#### Fri 11 Dec — early arrival: land 11:00, get to Antigua 🧗
+> ⚡ **Only one of you.** One traveller lands on **Fri 11 Dec at 11:00**, two and a half days early. The other lands on Sun 13 Dec at 21:25 as planned. Until then, getting around is by Uber, tuk-tuk and tours that pick you up at the hotel. Stay in **Antigua** the whole time: it has everything below within 20 minutes, and the two extra days at 1,530 m help with acclimatising for Acatenango ([§3.3](#33-health)).
+
+**The day's plan**
+- **11:00–12:30** ✈ Land at GUA, immigration and bags.
+- **12:30–16:30** Get to Antigua (~1–1.5 h, more in Friday traffic). Choose one:
+  - **Option 1:** 🚐 a **shared shuttle**, the cheapest: [Guatemala Transportation](https://livinginguatemala.com/transport/guatemala-city-airport-to-antigua/) leaves the airport at **14:30** for **US$18 (≈ Q137, €16)**, and takes solo travellers on that run. **Book and prepay online in advance.** Gray Line's daytime shared transfer is ~US$16, but resellers list a 2-person minimum, so alone you'd pay for two. There are also shuttle desks in the arrivals hall. You reach Antigua around 16:00–16:30.
+  - **Option 2:** 🚕 an [Uber](https://www.uber.com/gt/en/) from arrivals, about Q320 (€38) in May 2026, more with surge. The quickest: in Antigua by ~14:00. Use only in-app drivers, not people offering rides inside the terminal.
+  - **Option 3:** 🚗 a private transfer: Ixchel charges US$55 (≈ Q420, €50) for one passenger and waits if the flight is late ([Living in Guatemala](https://livinginguatemala.com/transport/guatemala-city-airport-to-antigua/)); others are ~US$65–67 ([Civitatis](https://www.civitatis.com/en/guatemala-city/transfers)). Or the official 24-hour taxi desk in arrivals; agree the price before you get in.
+- **14:00–15:30** Check in, lunch (later with the shuttle).
+- **16:00–18:30** Choose one:
+  - **Option 1:** 🧗 bouldering at **Tacaná Climbing** (below).
+  - **Option 2:** 🚶 Free: rest, or wander the centre and get your bearings.
+- **Evening:** dinner in Antigua. Take a tuk-tuk or Uber after 22:00 ([§3.4](#34-safety--where-to-be-careful-at-night)).
+
+##### 🧗 Bouldering: Tacaná Climbing, Antigua
+[Tacaná Climbing](https://www.google.com/maps/search/?api=1&query=Tacan%C3%A1+Climbing+Antigua+Guatemala) calls itself the largest bouldering gym in Guatemala: about 200 m² of walls up to 4 m high, a moonboard, a café and a garden. It's at Calle de la Finca El Portal #11 (green door), and you **register online** before your first visit.
+
+| | |
+|---|---|
+| Day pass, with shoes | **Q85 (€10)**; off-peak (Mon–Fri 09:00–15:00) Q70 (€8.3); chalk Q15 (€1.8) |
+| Hours | Mon–Sat 09:00–21:00, Sun and holidays 09:00–18:00 (sources disagree slightly; ask) |
+| Contact | [tacanaclimbing.com](https://tacanaclimbing.com), Instagram @tacanaclimbing, +502 4151 0585 |
+
+Prices were read from the gym's website on 2 October 2026 ([Living in Guatemala](https://livinginguatemala.com/activities/rock-climbing-guatemala/), [Qué Pasa](https://quepasa.gt/discover-tacana-climbing-the-new-paradise-for-climbing-and-wellness-in-antigua-guatemala)).
+
+> **Bouldering in Guatemala City instead?** It isn't worth the trip. **Casa Boulder**, reportedly in Mixco on the city's western edge, has no confirmed address, prices or hours, and may not be open. **El Muro Vértika** in Ciudad Cayalá is an outdoor roped wall rather than a bouldering gym (day pass with shoes Q120, €14). If you go anyway: you don't have to avoid the whole city, but go by **Uber door to door, in daylight**. Zones 10, 14, 15 and 16 (Cayalá) and Zone 13 by the airport are the usual visitor areas. **Avoid Zones 18, 3 and 6 and Villa Nueva entirely**, and don't walk around after dark even in Zone 10 ([Food Travel Explore](https://foodtravelexplore.com/central-america/guatemala/where-to-stay-guatemala-city/), [§3.4](#34-safety--where-to-be-careful-at-night)).
+
+##### ☕ Easy extras near Antigua (11–13 Dec)
+Each fills a morning or an afternoon and is within about 20 minutes of the centre. Prices are from third-party pages, mostly checked in September–October 2026; confirm before you go.
+
+| What | Price | When | Notes |
+|---|---|---|---|
+| ☕ **[De La Gente](https://www.doubleskinnymacchiato.com/2026/01/coffee-farm-tour-antigua-guatemala.html) coffee co-op tour**, San Miguel Escobar | ~US$38 (≈ Q290, €35) with shuttle and a bag of coffee | ~4 h, mornings | Small farmers at the foot of Volcán de Agua; from picking to roasting. **Alone, you may only get a confirmed place close to the date**, or pay ~US$20 extra for a private tour: book early. |
+| ☕ **[Finca Filadelfia](https://livinginguatemala.com/activities/finca-filadelfia-coffee-tour/)** | ~US$20–25 at the farm; ~US$60 with hotel pickup through an agency | ~2 h; an English tour ran at 14:00 in Aug 2026 | Bigger, more polished estate; ride in a Unimog truck. Its website is dead: phone +502 7728 0800. |
+| 🍫 **[ChocoMuseo](https://livinginguatemala.com/activities/antigua-chocolate-workshop/) bean-to-bar workshop**, by the Arco | ~US$30 (≈ Q230, €27) | 2 h, daily at 11:00 and 15:00 | Roast, grind and mould your own bar. In town, no transport needed. |
+| 🥞 **[Valhalla macadamia farm](https://livinginguatemala.com/activities/valhalla-macadamia-farm/)**, road to San Miguel Dueñas | Free farm tour; pancakes Q80–85 (€9.5–€10) | From 08:00 daily | ~15 min by tuk-tuk. A good breakfast before anything else on this list. |
+| 🏡 **[Hobbitenango](https://www.backpackerswanderlust.com/visiting-hobbitenango-from-antigua/)** | ~US$8 (≈ Q61, €7) + Q45–60 (€5.3–€7.1) return shuttle from their Antigua office | Go before ~10:00, before the clouds | Hobbit-style houses on a ridge with a wide view of the valley and volcanoes. A photo stop more than a hike. |
+
+> **A bit of linguistics:** *cacao* and *chocolate* reached Spanish from Nahuatl, like *avocado* ([§1.2](#12-guatemala-in-brief)). *Cacao* is from *cacahuatl*; *chocolate* is disputed, and the popular "bitter water" (*xocolatl*) only shows up in writing after the conquest.
+
+#### Sat 12 Dec — early arrival: Pacaya or real rock 🌋
+> ⚡ **Only one of you**; see [Fri 11 Dec](#fri-11-dec--early-arrival-land-1100-get-to-antigua-).
+
+**The day's plan**
+- **Morning to early afternoon:** choose one:
+  - **Option 1:** 🌋 **Pacaya volcano**, a half-day tour from Antigua, **06:00–14:00** (also offered at 14:00, back after dark). About 1.5 h up through farmland to fresh lava fields at ~2,500 m, then back down. Tours cost about **US$23–60** (≈ Q175–Q460, €21–€55) with hotel pickup, plus the **Q100 (€12) park entry** where it isn't included ([Brothers Expeditions](https://www.wetravel.com/trips/pacaya-volcano-tour-brothers-expeditions-6720066499), [Pelago](https://www.pelago.com/en/activity/pcmqd9dwe-hike-to-pacaya-volcano-from-antigua-antigua)). Good acclimatisation, and it repeats nothing in the plan.
+  - **Option 2:** 🧗 **Outdoor sport climbing at Lake Amatitlán** with [Old Town Outfitters](https://adventureguatemala.com/tour/rock-climbing-amatitlan) (the company of the 14 Dec bike ride), about **07:00–15:00**: top-rope on volcanic rock, with 20+ routes for experienced climbers. No published price; ask (+502 7832 4171). **Go only with the guide**: the crag is next to Villa Nueva, which this guide says to avoid ([§3.2](#32-what-to-avoid)).
+  - **Option 3:** 🥞 **Valhalla pancakes, then Hobbitenango** for the view, about 08:00–12:00 (both in the table above).
+- **14:00–17:30** 🚶 Free: rest, Tacaná, or rent Acatenango gear now, which frees up the afternoon of 14 Dec for both of you.
+- **Evening:** dinner in Antigua.
+
 #### Sun 13 Dec — land 21:25, transfer to Antigua
 **The day's plan**
-- **Before 21:25:** nothing in Guatemala; you're on the plane.
+- **Daytime, the early traveller only** ([Fri 11 Dec](#fri-11-dec--early-arrival-land-1100-get-to-antigua-)); the other is still on the plane:
+  - **Morning:** choose one:
+    - **Option 1:** ☕ De La Gente coffee co-op tour (~4 h).
+    - **Option 2:** ☕ Finca Filadelfia coffee tour (~2 h).
+    - **Option 3:** 🍫 ChocoMuseo bean-to-bar workshop, 11:00–13:00.
+  - **14:00–18:00** 🚶 Free: Tacaná, Valhalla, or rest. An early night helps.
+  - **Evening:** choose one:
+    - **Option 1:** 🛌 wait at the Antigua hotel and make sure someone will open the door around midnight. **I'd lean to this one.**
+    - **Option 2:** 🚕 Uber to GUA at ~19:45 (~1 h) to meet the flight, then ride back together in the booked transfer. It adds a crossing of the city after dark ([§3.4](#34-safety--where-to-be-careful-at-night)).
 - **21:25–22:30** ✈ Land at GUA, immigration and bags.
 - **22:30–00:00** Choose one (book ahead):
   - **Option 1:** 🚐 a **private transfer**, about US$67 plus a ~US$5 night surcharge (≈ Q550, €65) for the car ([Civitatis](https://www.civitatis.com/en/guatemala-city/transfers), [Viator](https://www.viator.com/en-AU/tours/Guatemala-City/Private-Trasport-Guatemala-City-Airport-to-Antigua/d4595-140323P9)). The driver waits in arrivals with your name and leaves as soon as you're out; you're in Antigua by about 23:30.
@@ -1137,6 +1201,7 @@ Naturist-specific sites such as [Naturist BnB](https://naturistbnb.com) list few
 
 Versions follow [semantic versioning](https://semver.org): the **first number** changes when the plan or the shape of the guide changes, the **second** when content is added, the **third** for corrections and clarifications.
 
+- **3.8.0** · Early arrival: one of you lands on 11 Dec at 11:00. New sections for [Fri 11](#fri-11-dec--early-arrival-land-1100-get-to-antigua-) and [Sat 12 Dec](#sat-12-dec--early-arrival-pacaya-or-real-rock-) and the daytime of 13 Dec, in the guide and the calendar: the 14:30 shared airport shuttle (US$18), bouldering at Tacaná in Antigua (and why not to bother with Guatemala City's gyms), Pacaya, outdoor climbing at Amatitlán, coffee and chocolate tours, Valhalla and Hobbitenango, as Option 1/2/3.
 - **3.7.0** · Lanquín is booked: the El Retiro Lodge package for 24–27 Dec ([El Retiro package](#booked-el-retiro-lodge-package-2427-dec)), with its prices, times and restaurant hours. The 24 Dec and 27 Dec shuttles are booked through the lodge (the Flores one leaves at 07:30), the Semuc day follows El Retiro's schedule, and the cash, budget and booking checklist are updated.
 - **3.6.0** · A recommended-equipment section ([§1.7](#17-recommended-equipment)): temperatures to pack for at each stop, and what to bring, borrow or rent for bags and theft, clothes, footwear, hiking, caves and water, and electronics, with what the Acatenango operators and Quetzaltrekkers lend.
 - **3.5.3** · The booking checklist is in order of lead time: book now, then 1–2 weeks ahead, then 3–7 days ahead.
