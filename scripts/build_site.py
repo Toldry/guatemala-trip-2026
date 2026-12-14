@@ -687,21 +687,39 @@ if ("serviceWorker" in navigator) {
     setTimeout(function () { placeMarker(link); keepVisible(link); }, 420);
   }
 
+  // While the page scrolls to a heading you clicked in the sidebar, keep
+  // that entry highlighted instead of stepping through (and unfolding)
+  // every section scrolled past on the way.
+  var jumping = false, jumpTimer;
+  function settleJump() {
+    clearTimeout(jumpTimer);
+    jumpTimer = setTimeout(function () { jumping = false; update(); }, 180);
+  }
+  toc.addEventListener("click", function (event) {
+    var a = event.target.closest("a[href^='#']");
+    var index = links.indexOf(a);
+    if (index < 0) return;
+    jumping = true;
+    setActive(index);
+    settleJump();
+  });
+
   var ticking = false;
   function update() {
     ticking = false;
+    var doc = document.documentElement;
+    var max = doc.scrollHeight - window.innerHeight;
+    var fraction = max > 0 ? Math.min(1, window.scrollY / max) : 0;
+    progress.style.width = (fraction * 100).toFixed(1) + "%";
+    if (jumping) { settleJump(); return; }
     var line = headerOffset() + 8;
     var index = -1;
     for (var i = 0; i < targets.length; i++) {
       if (targets[i] && targets[i].getBoundingClientRect().top <= line) index = i;
       else if (targets[i]) break;
     }
-    var doc = document.documentElement;
-    var max = doc.scrollHeight - window.innerHeight;
     if (max > 0 && window.scrollY >= max - 2) index = targets.length - 1;
     setActive(index);
-    var fraction = max > 0 ? Math.min(1, window.scrollY / max) : 0;
-    progress.style.width = (fraction * 100).toFixed(1) + "%";
   }
   window.addEventListener("scroll", function () {
     if (!ticking) { ticking = true; requestAnimationFrame(update); }
@@ -1007,7 +1025,7 @@ def build_ics(source="calendar.py", output="trip.ics", name="Guatemala 2026",
 # ------------------------------------------------------------ car-free page
 PT_DIR = "public-transport"
 PT_ICS = "public-transport.ics"
-PT_VERSION = "3.8.1"
+PT_VERSION = "3.8.2"
 PT_TITLE = "Guatemala by shuttle, bus and boat · 13–31 December 2026"
 PT_NAV = ('<strong>Guatemala by shuttle, bus and boat</strong> · '
           'version {version} · <a href="../{ics}">calendar feed</a>')

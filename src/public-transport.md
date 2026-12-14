@@ -1,7 +1,7 @@
 # Guatemala by shuttle, bus and boat · 13–31 December 2026
 ### Two hikers, no car, lots of swimming
 
-> **Version 3.8.1, 14 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
+> **Version 3.8.2, 14 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
 > Photos load from Wikimedia Commons; once you've opened the guide online, they're saved for [offline use](#keep-the-guide-on-your-phones-offline).
 > 📅 [Add the trip to your calendar](#16-add-the-trip-to-your-calendar).
 
@@ -1201,6 +1201,7 @@ Naturist-specific sites such as [Naturist BnB](https://naturistbnb.com) list few
 
 Versions follow [semantic versioning](https://semver.org): the **first number** changes when the plan or the shape of the guide changes, the **second** when content is added, the **third** for corrections and clarifications.
 
+- **3.8.2** · On desktop, clicking a contents entry keeps it highlighted while the page scrolls there, instead of the sidebar flicking through every section on the way.
 - **3.8.1** · Section and contents links land on the right heading on desktop: photos and maps now reserve their space before they load, so the page no longer shifts under you while it scrolls.
 - **3.8.0** · Early arrival: one of you lands on 11 Dec at 11:00. New sections for [Fri 11](#fri-11-dec--early-arrival-land-1100-get-to-antigua-) and [Sat 12 Dec](#sat-12-dec--early-arrival-pacaya-or-real-rock-) and the daytime of 13 Dec, in the guide and the calendar: the 14:30 shared airport shuttle (US$18), bouldering at Tacaná in Antigua (and why not to bother with Guatemala City's gyms), Pacaya, outdoor climbing at Amatitlán, coffee and chocolate tours, Valhalla and Hobbitenango, as Option 1/2/3.
 - **3.7.0** · Lanquín is booked: the El Retiro Lodge package for 24–27 Dec ([El Retiro package](#booked-el-retiro-lodge-package-2427-dec)), with its prices, times and restaurant hours. The 24 Dec and 27 Dec shuttles are booked through the lodge (the Flores one leaves at 07:30), the Semuc day follows El Retiro's schedule, and the cash, budget and booking checklist are updated.
