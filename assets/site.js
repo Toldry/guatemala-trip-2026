@@ -1,16 +1,38 @@
-// ---- links with #section (e.g. from calendar events): re-align after
-// images above the section have loaded and shifted the layout ----
+// ---- #section links: re-align once the scroll has settled, in case
+// something above the section (an image without a size, a font) changed
+// height while the page scrolled to it ----
 (function () {
-  if (!location.hash) return;
+  function target() {
+    return location.hash &&
+      document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  }
   function align() {
-    var el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
-    if (el && Math.abs(el.getBoundingClientRect().top) > 40) {
-      el.scrollIntoView({ block: "start" });
+    var el = target();
+    var margin = parseFloat(getComputedStyle(el || document.body).scrollMarginTop) || 0;
+    if (el && Math.abs(el.getBoundingClientRect().top - margin) > 40) {
+      el.scrollIntoView({ block: "start", behavior: "instant" });
     }
   }
-  window.addEventListener("load", function () {
-    align(); setTimeout(align, 600); setTimeout(align, 1500);
-  });
+  function alignWhenSettled() {
+    var timer;
+    function settled() {
+      clearTimeout(timer);
+      timer = setTimeout(function () {
+        window.removeEventListener("scroll", settled);
+        align();
+      }, 150);
+    }
+    window.addEventListener("scroll", settled, { passive: true });
+    settled();
+    // stop listening after a few seconds so later scrolling is untouched
+    setTimeout(function () { window.removeEventListener("scroll", settled); }, 4000);
+  }
+  window.addEventListener("hashchange", alignWhenSettled);
+  if (location.hash) {
+    window.addEventListener("load", function () {
+      align(); setTimeout(align, 600); setTimeout(align, 1500);
+    });
+  }
 })();
 
 // ---- offline: register the service worker (scope = site root) ----

@@ -147,6 +147,83 @@ def normalise_lists(text):
     return "\n".join(out)
 
 
+# Image sizes, written into <img width height> so the browser reserves the
+# space before a lazy image loads. Without them, images that load while an
+# anchor link scrolls past them push the target heading down the page.
+# Remote (Wikimedia) sizes are looked up once and cached in this file.
+IMAGE_SIZE_CACHE = OUT / "src" / "image_sizes.json"
+_image_sizes = None
+
+
+def image_size(src):
+    global _image_sizes
+    if _image_sizes is None:
+        _image_sizes = (json.loads(IMAGE_SIZE_CACHE.read_text())
+                        if IMAGE_SIZE_CACHE.exists() else {})
+    from PIL import Image
+    if not src.startswith(("http://", "https://")):
+        local = OUT / re.sub(r"^(\.\./)+", "", src)
+        if not local.exists():
+            return None
+        with Image.open(local) as image:
+            return image.size
+    if src not in _image_sizes:
+        size = commons_thumb_size(src)
+        if not size:
+            return None
+        _image_sizes[src] = size
+        IMAGE_SIZE_CACHE.write_text(
+            json.dumps(_image_sizes, indent=1, sort_keys=True) + "\n")
+    return tuple(_image_sizes[src])
+
+
+def commons_thumb_size(src):
+    """Size of a Special:FilePath/<name>?width=N thumbnail, from the
+    Wikimedia Commons API (one small JSON request, not the image)."""
+    import time
+    import urllib.parse
+    import urllib.request
+    match = re.match(r"https://commons\.wikimedia\.org/wiki/Special:FilePath/"
+                     r"([^?]+)(?:\?width=(\d+))?$", src)
+    if not match:
+        print(f"warning: no size for {src}: not a Commons FilePath URL")
+        return None
+    name = urllib.parse.unquote(match.group(1))
+    query = urllib.parse.urlencode({
+        "action": "query", "format": "json", "prop": "imageinfo",
+        "iiprop": "size", "iiurlwidth": match.group(2) or "1280",
+        "titles": "File:" + name})
+    request = urllib.request.Request(
+        "https://commons.wikimedia.org/w/api.php?" + query,
+        headers={"User-Agent": "trip-guide-build/1.0"})
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                pages = json.load(response)["query"]["pages"]
+            info = next(iter(pages.values()))["imageinfo"][0]
+            width = info.get("thumbwidth") or info["width"]
+            height = info.get("thumbheight") or info["height"]
+            return [width, height]
+        except Exception as error:  # offline or rate-limited: no size
+            last_error = error
+            time.sleep(2 * (attempt + 1))
+    print(f"warning: no size for {src}: {last_error}")
+    return None
+
+
+def add_image_sizes(body):
+    def add(match):
+        tag = match.group(0)
+        if " width=" in tag:
+            return tag
+        src = re.search(r'src="([^"]+)"', tag)
+        size = image_size(html.unescape(src.group(1))) if src else None
+        if not size:
+            return tag
+        return tag.replace("<img ", f'<img width="{size[0]}" height="{size[1]}" ', 1)
+    return re.sub(r"<img [^>]*>", add, body)
+
+
 def render(md_text, depth):
     prefix = "../" * depth
     md_text = re.sub(r'\{\{\s*"/maps/([^"]+)\.png"\s*\|\s*relative_url\s*\}\}',
@@ -164,6 +241,7 @@ def render(md_text, depth):
     toc_html = sidebar_toc(converter.toc_tokens)
     # the in-page "Contents" list is only needed when there's no sidebar
     body = wrap_inline_toc(body)
+    body = add_image_sizes(body)
     body = body.replace("<img ", '<img loading="lazy" ')
     body = re.sub(r'<a href="(https?://[^"]+)"',
                   r'<a href="\1" target="_blank" rel="noopener"', body)
@@ -501,19 +579,41 @@ h2, h3, h4, h5 { scroll-margin-top: 1rem; }
 JS = r"""
 
 
-// ---- links with #section (e.g. from calendar events): re-align after
-// images above the section have loaded and shifted the layout ----
+// ---- #section links: re-align once the scroll has settled, in case
+// something above the section (an image without a size, a font) changed
+// height while the page scrolled to it ----
 (function () {
-  if (!location.hash) return;
+  function target() {
+    return location.hash &&
+      document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  }
   function align() {
-    var el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
-    if (el && Math.abs(el.getBoundingClientRect().top) > 40) {
-      el.scrollIntoView({ block: "start" });
+    var el = target();
+    var margin = parseFloat(getComputedStyle(el || document.body).scrollMarginTop) || 0;
+    if (el && Math.abs(el.getBoundingClientRect().top - margin) > 40) {
+      el.scrollIntoView({ block: "start", behavior: "instant" });
     }
   }
-  window.addEventListener("load", function () {
-    align(); setTimeout(align, 600); setTimeout(align, 1500);
-  });
+  function alignWhenSettled() {
+    var timer;
+    function settled() {
+      clearTimeout(timer);
+      timer = setTimeout(function () {
+        window.removeEventListener("scroll", settled);
+        align();
+      }, 150);
+    }
+    window.addEventListener("scroll", settled, { passive: true });
+    settled();
+    // stop listening after a few seconds so later scrolling is untouched
+    setTimeout(function () { window.removeEventListener("scroll", settled); }, 4000);
+  }
+  window.addEventListener("hashchange", alignWhenSettled);
+  if (location.hash) {
+    window.addEventListener("load", function () {
+      align(); setTimeout(align, 600); setTimeout(align, 1500);
+    });
+  }
 })();
 
 // ---- offline: register the service worker (scope = site root) ----
@@ -907,7 +1007,7 @@ def build_ics(source="calendar.py", output="trip.ics", name="Guatemala 2026",
 # ------------------------------------------------------------ car-free page
 PT_DIR = "public-transport"
 PT_ICS = "public-transport.ics"
-PT_VERSION = "3.8.0"
+PT_VERSION = "3.8.1"
 PT_TITLE = "Guatemala by shuttle, bus and boat · 13–31 December 2026"
 PT_NAV = ('<strong>Guatemala by shuttle, bus and boat</strong> · '
           'version {version} · <a href="../{ics}">calendar feed</a>')
