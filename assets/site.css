@@ -188,8 +188,108 @@ h2, h3, h4, h5 { scroll-margin-top: 1rem; }
   0% { background: var(--flash); }
   100% { background: transparent; }
 }
+/* phones and tablets: a section bar that slides up when you scroll up,
+   with previous/next and a contents sheet (the sidebar takes over >=1200px) */
+.secbar, .secsheet, .secshade { display: none; }
+@media (max-width: 1199.98px) {
+  .secbar {
+    display: flex; align-items: center; gap: .4rem;
+    position: fixed; left: .6rem; right: .6rem; z-index: 40;
+    bottom: calc(.8rem + env(safe-area-inset-bottom, 0px));
+    max-width: 560px; margin: 0 auto; padding: .45rem;
+    background: var(--surface); color: var(--ink);
+    border: 1px solid var(--line); border-radius: 16px;
+    box-shadow: 0 8px 28px rgba(0,0,0,.22);
+    transform: translateY(calc(100% + 2rem)); visibility: hidden;
+    transition: transform .25s ease, visibility 0s linear .25s;
+  }
+  .secbar.show {
+    transform: none; visibility: visible;
+    transition: transform .25s ease, visibility 0s;
+  }
+  .secbar button, .secsheet button {
+    font: inherit; color: inherit; background: none; border: 0; cursor: pointer;
+  }
+  .secbar .sb-btn {
+    flex: none; width: 2.6rem; height: 2.6rem; border-radius: 12px;
+    display: grid; place-items: center; font-size: 1.3rem; line-height: 1;
+    color: var(--toc-strong); background: rgba(127,127,127,.12);
+  }
+  .secbar .sb-btn:disabled { opacity: .3; cursor: default; }
+  .secbar .sb-where {
+    flex: 1; min-width: 0; text-align: center; line-height: 1.25;
+    padding: .1rem .2rem;
+  }
+  .secbar .sb-chapter, .secbar .sb-title {
+    display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .secbar .sb-chapter { font-size: .75rem; color: var(--muted); }
+  .secbar .sb-title { font-size: .95rem; font-weight: 700; color: var(--toc-strong); }
+  .secbar .sb-progress {
+    position: absolute; left: 1rem; right: 1rem; bottom: 0; height: 3px;
+    border-radius: 3px; overflow: hidden; background: var(--line);
+  }
+  .secbar .sb-progress span {
+    display: block; height: 100%; width: 0; background: var(--accent);
+  }
+  .secshade {
+    display: block; position: fixed; inset: 0; z-index: 41;
+    background: rgba(15,23,42,.4); opacity: 0; visibility: hidden;
+    transition: opacity .25s, visibility 0s linear .25s;
+  }
+  .secsheet {
+    display: flex; flex-direction: column;
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 42;
+    max-width: 640px; margin: 0 auto; max-height: 78vh; max-height: 78dvh;
+    background: var(--surface); color: var(--ink);
+    border-radius: 20px 20px 0 0; box-shadow: 0 -10px 30px rgba(0,0,0,.25);
+    transform: translateY(105%); visibility: hidden;
+    transition: transform .28s cubic-bezier(.2,.8,.2,1), visibility 0s linear .28s;
+  }
+  body.sheet-open .secshade { opacity: 1; visibility: visible; transition: opacity .25s; }
+  body.sheet-open .secsheet {
+    transform: none; visibility: visible;
+    transition: transform .28s cubic-bezier(.2,.8,.2,1);
+  }
+  body.sheet-open { overflow: hidden; }
+  .secsheet .ss-head {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: .9rem 1.1rem .5rem; border-bottom: 1px solid var(--line);
+    font-size: .78rem; letter-spacing: .06em; text-transform: uppercase;
+    color: var(--muted);
+  }
+  .secsheet .ss-close { font-size: 1.4rem; padding: 0 .3rem; color: var(--muted); }
+  .secsheet .ss-list {
+    overflow-y: auto; overscroll-behavior: contain;
+    padding: .4rem .7rem calc(1.2rem + env(safe-area-inset-bottom, 0px));
+  }
+  .secsheet a {
+    display: block; padding: .55rem .7rem; border-radius: 10px;
+    color: var(--toc-link); text-decoration: none; font-size: .95rem;
+  }
+  .secsheet a[data-level="2"] {
+    color: var(--toc-strong); font-weight: 700; margin-top: .4rem;
+  }
+  .secsheet a[data-level="4"] { padding-left: 1.7rem; font-size: .88rem; }
+  .secsheet a.ss-today {
+    margin: .3rem 0 .5rem; background: rgba(34,197,94,.12);
+    color: var(--toc-strong); font-weight: 600;
+  }
+  .secsheet a.ss-today small {
+    display: block; font-weight: 400; font-size: .75rem; color: var(--muted);
+  }
+  .secsheet a.current {
+    background: var(--hover-bg); color: var(--accent); font-weight: 700;
+  }
+  .secsheet a.in-path:not(.current) { color: var(--toc-strong); font-weight: 600; }
+  .secsheet li.closed > ul { display: none; }
+  .secsheet ul { list-style: none; margin: 0; padding: 0; }
+  body.embed .secbar, body.embed .secsheet, body.embed .secshade { display: none; }
+}
+@media print { .secbar, .secsheet, .secshade { display: none !important; } }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .secbar, .secsheet, .secshade { transition: none !important; }
   .toc-marker, .toc .toc-l4, #toc-progress-bar { transition: none; }
   .flash { animation: none; }
 }

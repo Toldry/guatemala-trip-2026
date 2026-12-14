@@ -1,7 +1,7 @@
 # Guatemala by shuttle, bus and boat · 13–31 December 2026
 ### Two hikers, no car, lots of swimming
 
-> **Version 3.8.3, 14 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
+> **Version 3.9.0, 14 December 2026** ([version history](#41-version-history)). Prices and opening hours were checked online in September–November 2026 and change often. Prices are shown in **quetzales (Q) and euros (€)** at the mid-market rate of 15 Nov 2026 (**€1 ≈ Q8.43**); dollar prices are converted at US$1 ≈ Q7.65, and the original is noted. Card and cash rates will be a few % worse. My own estimates are marked ≈.
 > Photos load from Wikimedia Commons; once you've opened the guide online, they're saved for [offline use](#keep-the-guide-on-your-phones-offline).
 > 📅 [Add the trip to your calendar](#16-add-the-trip-to-your-calendar).
 
@@ -1201,6 +1201,7 @@ Naturist-specific sites such as [Naturist BnB](https://naturistbnb.com) list few
 
 Versions follow [semantic versioning](https://semver.org): the **first number** changes when the plan or the shape of the guide changes, the **second** when content is added, the **third** for corrections and clarifications.
 
+- **3.9.0** · Easier navigation on phones: scroll up and a bar shows the chapter and day you're in, with ‹ › to step between chapters and days and ☰ for the contents (with a "Today" shortcut during the trip).
 - **3.8.3** · On phones, long web addresses wrap onto the next line, so the page no longer slides sideways or opens zoomed out.
 - **3.8.2** · On desktop, clicking a contents entry keeps it highlighted while the page scrolls there, instead of the sidebar flicking through every section on the way.
 - **3.8.1** · Section and contents links land on the right heading on desktop: photos and maps now reserve their space before they load, so the page no longer shifts under you while it scrolls.

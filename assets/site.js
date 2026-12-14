@@ -159,3 +159,233 @@ if ("serviceWorker" in navigator) {
     target.classList.add("flash");
   });
 })();
+
+// ---- phones and tablets: section bar + contents sheet, built from the
+// sidebar contents. It slides up when you scroll up and hides when you
+// scroll down; the arrows step through chapters and days. ----
+(function () {
+  var toc = document.getElementById("toc");
+  if (!toc || document.body.classList.contains("embed")) return;
+  var wide = window.matchMedia("(min-width: 1200px)");
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var DAY = /^(Mon|Tue|Wed|Thu|Fri|Sat|Sun) (\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b/;
+
+  var entries = Array.prototype.slice.call(toc.querySelectorAll("a[href^='#']"))
+    .map(function (a) {
+      return {
+        link: a, level: a.dataset.level, text: a.textContent.trim(),
+        target: document.getElementById(decodeURIComponent(a.hash.slice(1)))
+      };
+    })
+    .filter(function (e) { return e.target; });
+  if (!entries.length) return;
+  // prev/next steps: every chapter (level 3) and every dated day (level 4)
+  var steps = entries.filter(function (e) {
+    return e.level === "3" || (e.level === "4" && DAY.test(e.text));
+  });
+
+  function el(tag, cls, html) {
+    var node = document.createElement(tag);
+    if (cls) node.className = cls;
+    if (html) node.innerHTML = html;
+    return node;
+  }
+
+  var bar = el("nav", "secbar");
+  bar.setAttribute("aria-label", "Section navigation");
+  bar.innerHTML =
+    '<button class="sb-btn sb-prev" type="button" aria-label="Previous section">‹</button>' +
+    '<button class="sb-where" type="button" aria-label="Open contents">' +
+    '<span class="sb-chapter"></span><span class="sb-title"></span></button>' +
+    '<button class="sb-btn sb-next" type="button" aria-label="Next section">›</button>' +
+    '<button class="sb-btn sb-menu" type="button" aria-label="Open contents">☰</button>' +
+    '<span class="sb-progress"><span></span></span>';
+  var shade = el("div", "secshade");
+  var sheet = el("div", "secsheet");
+  sheet.setAttribute("role", "dialog");
+  sheet.setAttribute("aria-label", "Contents");
+  sheet.innerHTML =
+    '<div class="ss-head"><span>Contents</span>' +
+    '<button class="ss-close" type="button" aria-label="Close contents">×</button></div>' +
+    '<div class="ss-list"></div>';
+  var list = sheet.querySelector(".ss-list");
+  var tree = toc.querySelector("ul").cloneNode(true);
+  list.appendChild(tree);
+  document.body.appendChild(bar);
+  document.body.appendChild(shade);
+  document.body.appendChild(sheet);
+
+  var sheetLinks = Array.prototype.slice.call(tree.querySelectorAll("a[href^='#']"));
+  var chapter = bar.querySelector(".sb-chapter");
+  var title = bar.querySelector(".sb-title");
+  var prev = bar.querySelector(".sb-prev");
+  var next = bar.querySelector(".sb-next");
+  var progress = bar.querySelector(".sb-progress span");
+
+  // "Today" shortcut at the top of the sheet, while the trip is on
+  (function () {
+    var now = new Date();
+    var month = now.toLocaleString("en-GB", { month: "short" }).slice(0, 3);
+    var today = entries.filter(function (e) {
+      var m = DAY.exec(e.text);
+      return m && +m[2] === now.getDate() && m[3] === month;
+    })[0];
+    if (!today) return;
+    var a = el("a", "ss-today");
+    a.href = today.link.getAttribute("href");
+    a.innerHTML = "<small>Today</small>";
+    a.appendChild(document.createTextNode(today.text));
+    list.insertBefore(a, tree);
+  })();
+
+  var currentIndex = -1;
+  function locate() {
+    var line = 80, index = -1;
+    for (var i = 0; i < entries.length; i++) {
+      if (entries[i].target.getBoundingClientRect().top <= line) index = i;
+      else break;
+    }
+    return index;
+  }
+
+  function render(index) {
+    if (index === currentIndex) return;
+    currentIndex = index;
+    var here = entries[index];
+    var chap = null;
+    for (var i = index; i >= 0; i--) {
+      if (entries[i].level === "3") { chap = entries[i]; break; }
+    }
+    if (!here) {
+      chapter.textContent = "";
+      title.textContent = "Contents";
+    } else if (here.level === "4" && chap) {
+      chapter.textContent = chap.text;
+      title.textContent = here.text;
+    } else {
+      var part = null;
+      for (var j = index; j >= 0; j--) {
+        if (entries[j].level === "2") { part = entries[j]; break; }
+      }
+      chapter.textContent = part && part !== here ? part.text : "";
+      title.textContent = here.text;
+    }
+  }
+
+  function stepAfter() {
+    for (var i = 0; i < steps.length; i++) {
+      if (steps[i].target.getBoundingClientRect().top > 81) return steps[i];
+    }
+    return null;
+  }
+  function stepBefore() {
+    // the step that starts the section you're in counts as "here": go to
+    // the one before it, unless you're well into the section
+    var last = null, beforeLast = null;
+    for (var i = 0; i < steps.length; i++) {
+      var top = steps[i].target.getBoundingClientRect().top;
+      if (top <= 81) { beforeLast = last; last = steps[i]; } else break;
+    }
+    if (!last) return null;
+    return last.target.getBoundingClientRect().top < -window.innerHeight * 0.5
+      ? last : beforeLast;
+  }
+
+  function go(entry) {
+    if (!entry) return;
+    holdBar();
+    if (location.hash === entry.link.hash) {
+      entry.target.scrollIntoView({ behavior: reduced ? "auto" : "smooth" });
+    } else {
+      location.hash = entry.link.hash;
+    }
+  }
+  prev.addEventListener("click", function () { go(stepBefore()); });
+  next.addEventListener("click", function () { go(stepAfter()); });
+
+  // ---- the sheet ----
+  function openSheet() {
+    var here = entries[currentIndex], match = null;
+    sheetLinks.forEach(function (a) { a.classList.remove("current", "in-path"); });
+    tree.querySelectorAll("li").forEach(function (li) {
+      if (li.querySelector(":scope > ul.toc-l4")) li.classList.add("closed");
+    });
+    if (here) {
+      match = tree.querySelector("a[href='" + here.link.getAttribute("href") + "']");
+      if (match) {
+        match.classList.add("current");
+        var li = match.parentElement;
+        li.classList.remove("closed");
+        for (var up = li.parentElement.closest("li"); up; up = up.parentElement.closest("li")) {
+          up.classList.remove("closed");
+          var a = up.querySelector(":scope > a");
+          if (a) a.classList.add("in-path");
+        }
+      }
+    }
+    document.body.classList.add("sheet-open");
+    if (match) {
+      var box = list.getBoundingClientRect();
+      list.scrollTop += match.getBoundingClientRect().top - box.top - box.height / 3;
+    }
+    sheet.querySelector(".ss-close").focus({ preventScroll: true });
+  }
+  function closeSheet() { document.body.classList.remove("sheet-open"); }
+  bar.querySelector(".sb-menu").addEventListener("click", openSheet);
+  bar.querySelector(".sb-where").addEventListener("click", openSheet);
+  sheet.querySelector(".ss-close").addEventListener("click", closeSheet);
+  shade.addEventListener("click", closeSheet);
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") closeSheet();
+  });
+  // a chapter with days: first tap opens it, a second tap goes there
+  tree.addEventListener("click", function (event) {
+    var a = event.target.closest("a");
+    if (!a) return;
+    var li = a.parentElement;
+    if (li.classList.contains("closed")) {
+      event.preventDefault();
+      li.classList.remove("closed");
+      return;
+    }
+    holdBar();
+    closeSheet();
+  });
+  list.addEventListener("click", function (event) {
+    if (event.target.closest(".ss-today")) { holdBar(); closeSheet(); }
+  });
+
+  // ---- show on scroll up, hide on scroll down ----
+  var lastY = window.scrollY, held = false, holdTimer, ticking = false;
+  function holdBar() {
+    // keep the bar as it is while a jump scrolls the page
+    held = true;
+    clearTimeout(holdTimer);
+    holdTimer = setTimeout(function () { held = false; lastY = window.scrollY; }, 900);
+  }
+  function update() {
+    ticking = false;
+    if (wide.matches) { bar.classList.remove("show"); return; }
+    var y = window.scrollY;
+    var doc = document.documentElement;
+    var max = doc.scrollHeight - window.innerHeight;
+    progress.style.width = (max > 0 ? Math.min(100, y / max * 100) : 0).toFixed(1) + "%";
+    render(locate());
+    prev.disabled = !stepBefore();
+    next.disabled = !stepAfter();
+    if (held) {
+      clearTimeout(holdTimer);
+      holdTimer = setTimeout(function () { held = false; lastY = window.scrollY; }, 200);
+      return;
+    }
+    var delta = y - lastY;
+    if (y < 300) bar.classList.remove("show");
+    else if (delta < -6) bar.classList.add("show");
+    else if (delta > 6) bar.classList.remove("show");
+    if (Math.abs(delta) > 6) lastY = y;
+  }
+  window.addEventListener("scroll", function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  update();
+})();
