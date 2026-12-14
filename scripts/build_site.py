@@ -423,6 +423,8 @@ body {
   font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 a { color: var(--link); text-underline-offset: 2px; }
+/* long bare URLs wrap instead of widening the page on phones */
+.content a { overflow-wrap: anywhere; }
 a:hover { color: var(--accent); }
 .site-header {
   position: sticky; top: 0; z-index: 10; background: var(--head); color: #fff;
@@ -1025,7 +1027,7 @@ def build_ics(source="calendar.py", output="trip.ics", name="Guatemala 2026",
 # ------------------------------------------------------------ car-free page
 PT_DIR = "public-transport"
 PT_ICS = "public-transport.ics"
-PT_VERSION = "3.8.2"
+PT_VERSION = "3.8.3"
 PT_TITLE = "Guatemala by shuttle, bus and boat · 13–31 December 2026"
 PT_NAV = ('<strong>Guatemala by shuttle, bus and boat</strong> · '
           'version {version} · <a href="../{ics}">calendar feed</a>')
